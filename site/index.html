@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rink Radar · Find public ice time near you</title>
+<meta name="description" content="Enter a ZIP code and see public skate, stick & puck, pickup hockey and freestyle sessions at every nearby ice rink on one page, updated automatically from each rink's own schedule.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%231546c8'/%3E%3Ccircle cx='24' cy='24' r='13' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M24 24L39 11' stroke='%23ff5a6e' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="./">
+      <svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="24" cy="24" r="14" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/><circle cx="24" cy="24" r="6" fill="none" stroke="#fff" stroke-width="2" opacity=".5"/><path d="M24 24 L40 10" stroke="#ff5a6e" stroke-width="3" stroke-linecap="round"/><circle cx="33" cy="30" r="3" fill="#ff5a6e"/></svg>
+      <span><b>Rink Radar</b><small>Every rink's public ice time, one page</small></span>
+    </a>
+    <form id="search" class="search" role="search">
+      <label for="zip" class="sr">ZIP code</label>
+      <input id="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="ZIP code" pattern="\d{5}">
+      <label for="radius" class="sr">Distance</label>
+      <select id="radius"><option value="10">10 mi</option><option value="15">15 mi</option><option value="25" selected>25 mi</option><option value="40">40 mi</option><option value="60">60 mi</option></select>
+      <button class="go" type="submit">Find ice</button>
+      <button class="loc" type="button" id="locate" title="Use my location" aria-label="Use my location"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button>
+    </form>
+  </div>
+  <div class="redline"></div>
+</header>
+
+<section class="bar" id="bar" hidden>
+  <div class="wrap">
+    <div class="days" id="days" aria-label="Choose a day"></div>
+    <div class="filters">
+      <div class="chips" id="types" aria-label="Session types"></div>
+      <label class="tog"><input type="checkbox" id="indoor"> Indoor rinks only</label>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="intro" class="intro">
+    <h1>Find ice time near you</h1>
+    <p>Enter your ZIP code to see public skate, stick &amp; puck, pickup hockey and freestyle sessions at every nearby rink, side by side. Schedules are re-read from each rink's own website several times a day.</p>
+    <ul class="how">
+      <li><b>1</b> Enter a ZIP code and how far you'll drive</li>
+      <li><b>2</b> Pick a day and the kind of ice you want</li>
+      <li><b>3</b> Book or show up, using the rink's own link</li>
+    </ul>
+  </section>
+
+  <section id="results" hidden>
+    <div class="split">
+      <div class="mapcol">
+        <div id="map" aria-label="Map of rinks near you"></div>
+        <p class="hint">Tap a rink to see only its sessions. <button id="clearFocus" hidden>Show all rinks</button></p>
+      </div>
+      <div>
+        <div class="tabs" role="tablist">
+          <button role="tab" id="tabS" aria-selected="true">Sessions</button>
+          <button role="tab" id="tabR" aria-selected="false">Rinks <span id="rinkCount"></span></button>
+        </div>
+        <div id="panelS">
+          <div class="listhead"><h2 id="dayTitle"></h2><p id="dayCount"></p></div>
+          <div id="list"></div>
+        </div>
+        <div id="panelR" hidden>
+          <p class="sub" id="rinkSummary"></p>
+          <div id="rinkList"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <p id="msg" class="msg" role="status"></p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Rink Radar</b> started as a high school project to make DMV ice time easier to find. Times come from each rink's own published schedule and can change for holidays, tournaments and rentals, so confirm with the rink before you go.</p>
+    <p>Coming later: rink reviews and listings for local coaches and trainers.</p>
+    <p>Rink locations © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. ZIP locations: U.S. Census Bureau. <a id="repoLink" href="#">Report a problem or request a rink</a>.</p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+[
+ {
+  "rinkId": "skatequest",
+  "adapter": "daysmart",
+  "company": "skatequest"
+ },
+ {
+  "rinkId": "capitals",
+  "adapter": "daysmart",
+  "company": "capitals"
+ },
+ {
+  "rinkId": "ashburn",
+  "adapter": "daysmart",
+  "company": "ashburn"
+ },
+ {
+  "rinkId": "cabin-john",
+  "adapter": "page",
+  "urls": [
+   "https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sessions/",
+   "https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/hockey/"
+  ]
+ },
+ {
+  "rinkId": "wheaton",
+  "adapter": "page",
+  "urls": [
+   "https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedules-fees/"
+  ]
+ },
+ {
+  "rinkId": "rockville",
+  "adapter": "page",
+  "urls": [
+   "https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-time-ice-schedules"
+  ]
+ },
+ {
+  "rinkId": "herbert-wells",
+  "adapter": "page",
+  "urls": [
+   "https://www.pgparks.com/4588/Herbert-Wells-Ice-Rink"
+  ]
+ },
+ {
+  "rinkId": "gardens",
+  "adapter": "page",
+  "render": true,
+  "urls": [
+   "https://campscui.active.com/orgs/TheGardensIceHouse"
+  ]
+ },
+ {
+  "rinkId": "bowie",
+  "adapter": "page",
+  "urls": [
+   "https://www.cityofbowie.org/650/Public-Skating-Sessions",
+   "https://www.cityofbowie.org/681/Monthly-Calendars"
+  ]
+ },
+ {
+  "rinkId": "frederick",
+  "adapter": "page",
+  "urls": [
+   "https://skatefrederick.com/public-session-calendar/",
+   "https://skatefrederick.com/ice-hockey/stick-shoot/"
+  ]
+ },
+ {
+  "rinkId": "fairfax",
+  "adapter": "page",
+  "urls": [
+   "https://www.fairfaxicearena.com/public-ice-skating.html"
+  ]
+ },
+ {
+  "rinkId": "st-james",
+  "adapter": "page",
+  "urls": [
+   "https://www.thestjames.com/activities/springfield/ice-house"
+  ]
+ },
+ {
+  "rinkId": "haymarket",
+  "adapter": "page",
+  "urls": [
+   "https://www.haymarketiceplex.com/page/show/297414-public-skating",
+   "https://www.haymarketiceplex.com/page/show/1944868-hockey"
+  ]
+ }
+]
