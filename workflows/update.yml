@@ -1,0 +1,67 @@
+name: Update schedules and publish site
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-read every rink now (ignores the once-a-day limit for page sources)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["site/**", "config/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: rink-radar-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install headless browser (only used by sources marked "render": true)
+        run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
+      - name: Read every rink's schedule
+        run: node scripts/update-schedules.mjs ${{ inputs.force && '--force' || '' }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RR_MODEL: ${{ vars.RR_MODEL }}
+          RR_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+      - name: Save new data
+        run: |
+          git config user.name "rink-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data config
+          git diff --cached --quiet || git commit -m "Update schedules $(date -u +%F' '%H:%M)"
+          git pull --rebase --autostash && git push
+
+  deploy:
+    needs: update
+    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
