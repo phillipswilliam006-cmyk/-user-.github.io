@@ -1,10 +1,10 @@
 {
 const CFG = window.RR_CONFIG || {};
 const TYPES = [
-  { id: "skate", name: "Public Skate", color: "#1546c8" },
-  { id: "snp", name: "Stick & Puck", color: "#d7263d" },
-  { id: "pickup", name: "Pickup Hockey", color: "#0f7b5c" },
-  { id: "freestyle", name: "Freestyle", color: "#7a3fc4" },
+  { id: "skate", name: "Public Skate", color: "#42e3ff" },
+  { id: "snp", name: "Stick & Puck", color: "#ff2d4a" },
+  { id: "pickup", name: "Pickup Hockey", color: "#3dff9e" },
+  { id: "freestyle", name: "Freestyle", color: "#c48cff" },
 ];
 const TYPE = Object.fromEntries(TYPES.map((t) => [t.id, t]));
 const DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
@@ -57,7 +57,10 @@ async function load() {
     .filter((r) => r.dist <= S.radius)
     .sort((a, b) => a.dist - b.dist)
     .slice(0, MAX_RINKS);
-  const tracked = S.near.filter((r) => S.status.rinks[r.id] && !S.sessions[r.id]);
+  // Normally only rinks listed in status.json have schedule files. If status.json is missing or
+  // was reset, try every nearby rink so saved schedules still show.
+  const noStatus = !Object.keys(S.status.rinks || {}).length;
+  const tracked = S.near.filter((r) => (noStatus || S.status.rinks[r.id]) && !(r.id in S.sessions));
   await Promise.all(tracked.map(async (r) => { try { S.sessions[r.id] = await getJson(`data/sessions/${r.id}.json`); } catch { S.sessions[r.id] = null; } }));
 }
 
@@ -88,7 +91,7 @@ function renderDays() {
   $("days").innerHTML = out.join("");
 }
 function renderTypes() {
-  $("types").innerHTML = TYPES.map((t) => `<button class="chip" data-type="${t.id}" aria-pressed="${S.types.has(t.id)}"><span class="dot" style="background:${t.color}"></span>${t.name}</button>`).join("");
+  $("types").innerHTML = TYPES.map((t) => `<button class="chip" data-type="${t.id}" aria-pressed="${S.types.has(t.id)}" style="--c:${t.color}"><span class="dot" style="background:${t.color};color:${t.color}"></span><span>${t.name}</span></button>`).join("");
   $("indoor").checked = S.indoor;
 }
 function stateOf(r) { return S.status.rinks[r.id]?.state; }
@@ -102,18 +105,27 @@ function renderList() {
   $("dayCount").textContent = `${list.length} session${list.length === 1 ? "" : "s"} · ${trackedCount} of ${visibleRinks().length} nearby rinks have live schedules`;
   const now = new Date(), nowM = now.getHours() * 60 + now.getMinutes();
   if (!list.length) {
-    $("list").innerHTML = `<div class="empty"><h3>Nothing on ice${S.focus ? " at this rink" : ""}</h3><p>${trackedCount ? "Try another day, more session types, or a bigger radius." : "None of the rinks in range have a live schedule yet. Check the Rinks tab for their own websites, or request a rink."}</p></div>`;
+    $("list").innerHTML = `<div class="empty"><h3>No ice${S.focus ? " at this rink" : ""}</h3><p>${trackedCount ? "Try another day, more session types, or a bigger radius." : "None of the rinks in range have a live schedule yet. Check the Rinks tab for their own websites, or request a rink."}</p></div>`;
     return;
   }
+  const PERIODS = [[0, "1st period", "Morning"], [720, "2nd period", "Afternoon"], [1020, "3rd period", "Evening"], [1290, "OT", "Late night"]];
+  let lastP = -1;
   $("list").innerHTML = list.map((o) => {
     const t = TYPE[o.s.type], past = today && o.b < nowM;
+    const p = PERIODS.reduce((k, x, i) => (o.a >= x[0] ? i : k), 0);
+    const head = p !== lastP ? `<div class="period"><b><span>${PERIODS[p][1]}</span></b>${PERIODS[p][2]}</div>` : "";
+    lastP = p;
     const link = okUrl(o.s.url) || okUrl(o.file.sourceUrl) || okUrl(o.r.website);
     const stale = isStale(o.r);
-    return `<article class="slot${past ? " past" : ""}">
-      <div class="when"><b>${fmt(o.a)}–${fmt(o.b)}</b><span>${ampm(o.a) === ampm(o.b) ? ampm(o.a) : ampm(o.a) + "–" + ampm(o.b)} · ${o.b - o.a} min</span></div>
-      <div class="what"><h3>${esc(o.r.name)} <span class="pill" style="background:${t.color}">${esc(o.s.title && o.s.title.length < 34 ? o.s.title : t.name)}</span></h3>
-        <p class="meta">${o.r.city ? esc(o.r.city) + " · " : ""}<b>${o.r.dist < 1 ? "<1" : Math.round(o.r.dist)} mi</b>${o.s.price ? " · " + esc(o.s.price) : ""} · ${stale ? `<span class="warn">May be out of date (checked ${ago(o.file.updatedAt)})</span>` : `Checked ${ago(o.file.updatedAt)}`}${o.s.notes ? "<br>" + esc(o.s.notes) : ""}</p>
-        <div class="acts">${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">Rink's schedule ↗</a>` : ""}<a href="${esc(gcal(o))}" target="_blank" rel="noopener">Add to calendar ↗</a><a href="${esc(issue(`Wrong time at ${o.r.name}`, `Session: ${o.s.date} ${o.s.start}-${o.s.end} ${t.name}\nRink: ${o.r.name} (${o.r.id})\nWhat's wrong:`))}" target="_blank" rel="noopener">Report a problem</a></div>
+    const label = o.s.title && o.s.title.length < 34 && o.s.title.toLowerCase() !== t.name.toLowerCase() ? o.s.title : "";
+    return `${head}<article class="card${past ? " past" : ""}" style="--c:${t.color}">
+      <div class="clock"><b>${fmt(o.a)}<small>${ampm(o.a)}</small></b><span>to ${fmt(o.b)} ${ampm(o.b)} · ${o.b - o.a}m</span></div>
+      <div class="body">
+        <div class="row1"><span class="badge"><span>${t.name}</span></span>${label ? `<span class="sub">${esc(label)}</span>` : ""}${o.s.price ? `<span class="price">${esc(o.s.price)}</span>` : ""}</div>
+        <h3>${esc(o.r.name)}</h3>
+        <p class="meta"><span class="dist">${o.r.dist < 1 ? "<1" : Math.round(o.r.dist)} mi</span>${o.r.city ? `<span>${esc(o.r.city)}${o.r.st ? ", " + esc(o.r.st) : ""}</span>` : ""}<span class="fresh${stale ? " warn" : ""}">${stale ? "May be out of date · " : "Checked "}${ago(o.file.updatedAt)}</span></p>
+        ${o.s.notes ? `<p class="note">${esc(o.s.notes)}</p>` : ""}
+        <div class="acts">${link ? `<a class="btn primary" href="${esc(link)}" target="_blank" rel="noopener"><span>Rink schedule ↗</span></a>` : ""}<a class="btn" href="${esc(gcal(o))}" target="_blank" rel="noopener"><span>Add to calendar</span></a><a class="btn ghost" href="${esc(issue(`Wrong time at ${o.r.name}`, `Session: ${o.s.date} ${o.s.start}-${o.s.end} ${t.name}\nRink: ${o.r.name} (${o.r.id})\nWhat's wrong:`))}" target="_blank" rel="noopener"><span>Report</span></a></div>
       </div></article>`;
   }).join("");
 }
@@ -126,11 +138,11 @@ function renderRinks() {
   $("rinkList").innerHTML = rs.map((r) => {
     const f = S.sessions[r.id];
     const week = f ? f.sessions.filter((s) => S.types.has(s.type)).length : 0;
-    const tag = r.closed ? `<span class="tag not">${esc(r.closed)}</span>` : f ? (isStale(r) ? `<span class="tag stale">Live · may be out of date</span>` : `<span class="tag live">Live schedule</span>`) : `<span class="tag not">Not tracked yet</span>`;
+    const tag = r.closed ? `<span class="tag not">${esc(r.closed)}</span>` : f ? (isStale(r) ? `<span class="tag stale">Live · may be stale</span>` : `<span class="tag live">● Live</span>`) : `<span class="tag not">Not tracked yet</span>`;
     const q = encodeURIComponent([r.name, r.addr, r.city, r.st].filter(Boolean).join(", "));
     return `<div class="rink"><div><h3>${esc(r.name)}</h3>
-      <p class="meta">${[r.addr, r.city, r.st].filter(Boolean).map(esc).join(", ")}${r.addr || r.city ? " · " : ""}<b>${Math.round(r.dist)} mi</b>${f ? ` · ${week} sessions in the next 2 weeks` : ""}</p>
-      <div class="acts">${okUrl(r.website) ? `<a href="${esc(r.website)}" target="_blank" rel="noopener">Rink website ↗</a>` : ""}<a href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">Directions ↗</a>${f ? `<a href="#" data-focus="${esc(r.id)}">See sessions</a>` : r.closed ? "" : `<a href="${esc(issue(`Add ${r.name}`, `Please track ${r.name} (${r.id}).\nSchedule page (if you know it):`))}" target="_blank" rel="noopener">Request this rink</a>`}</div></div>${tag}</div>`;
+      <p class="meta"><span class="dist">${Math.round(r.dist)} mi</span><span>${[r.addr, r.city, r.st].filter(Boolean).map(esc).join(", ")}</span>${f ? `<span>${week} sessions in the next 2 weeks</span>` : ""}</p>
+      <div class="acts">${f ? `<a class="btn primary" href="#" data-focus="${esc(r.id)}"><span>See sessions</span></a>` : ""}${okUrl(r.website) ? `<a class="btn" href="${esc(r.website)}" target="_blank" rel="noopener"><span>Website ↗</span></a>` : ""}<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener"><span>Directions ↗</span></a>${!f && !r.closed ? `<a class="btn ghost" href="${esc(issue(`Add ${r.name}`, `Please track ${r.name} (${r.id}).\nSchedule page (if you know it):`))}" target="_blank" rel="noopener"><span>Request this rink</span></a>` : ""}</div></div>${tag}</div>`;
   }).join("") || `<div class="empty"><h3>No rinks in range</h3><p>Try a bigger radius.</p></div>`;
 }
 
@@ -143,14 +155,14 @@ function renderMap() {
   }
   layer.clearLayers();
   const o = S.origin;
-  const circle = L.circle([o.lat, o.lng], { radius: S.radius * 1609.34, color: "#d7263d", weight: 2, fillOpacity: 0.04 }).addTo(layer);
+  const circle = L.circle([o.lat, o.lng], { radius: S.radius * 1609.34, color: "#42e3ff", weight: 1.5, dashArray: "6 6", fillColor: "#42e3ff", fillOpacity: 0.05 }).addTo(layer);
   L.marker([o.lat, o.lng], { icon: L.divIcon({ className: "", html: '<div class="you"></div>', iconSize: [18, 18] }), interactive: false }).addTo(layer);
   const counts = {};
   for (const x of occ(S.day, { ignoreFocus: true })) (counts[x.r.id] ??= []).push(x.s.type);
   for (const r of visibleRinks()) {
     const c = counts[r.id] || [], n = c.length, sz = n ? 26 + Math.min(n, 8) * 2 : 18;
-    const col = n ? TYPE[c[0]].color : "#8b95a8";
-    const html = `<div class="pin${n ? "" : " off"}${S.focus === r.id ? " focus" : ""}" style="width:${sz}px;height:${sz}px;background:${col}">${n || ""}</div>`;
+    const col = n ? TYPE[c[0]].color : "#3a4a70";
+    const html = `<div class="pin${n ? "" : " off"}${S.focus === r.id ? " focus" : ""}" style="width:${sz}px;height:${sz}px;background:${col};color:${col}"><span style="color:#04112a">${n || ""}</span></div>`;
     L.marker([r.lat, r.lng], { icon: L.divIcon({ className: "", html, iconSize: [sz, sz] }), title: r.name, keyboard: true })
       .on("click", () => { S.focus = S.focus === r.id ? null : r.id; S.tab = "S"; render(); })
       .bindTooltip(`${esc(r.name)}${n ? ` · ${n} today` : S.sessions[r.id] ? "" : " · not tracked yet"}`)
@@ -187,6 +199,7 @@ async function search(origin) {
   try { await load(); } catch (e) { $("msg").textContent = "Couldn't load rink data. Try again in a minute."; return; }
   $("msg").textContent = "";
   $("intro").hidden = true; $("results").hidden = false; $("bar").hidden = false;
+  if ($("searchSlot").firstChild !== $("search")) { $("searchSlot").append($("search"), $("msg")); }
   const q = new URLSearchParams(origin.zip ? { zip: origin.zip, r: S.radius } : { ll: `${origin.lat.toFixed(3)},${origin.lng.toFixed(3)}`, r: S.radius });
   history.replaceState(null, "", "?" + q);
   render();
@@ -217,6 +230,7 @@ document.addEventListener("click", (e) => {
   else if (b.dataset.type) { const t = b.dataset.type; S.types.has(t) ? S.types.delete(t) : S.types.add(t); if (!S.types.size) S.types.add(t); store.set("types", [...S.types]); render(); }
   else if (b.dataset.focus) { e.preventDefault(); S.focus = b.dataset.focus; S.tab = "S"; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
   else if (b.id === "clearFocus") { S.focus = null; render(); }
+  else if (b.dataset.start) { S.types = new Set([b.dataset.start]); store.set("types", [...S.types]); if (/^\d{5}$/.test($("zip").value.trim())) $("search").requestSubmit(); else { $("zip").focus(); $("msg").textContent = "Enter your ZIP code to find " + TYPE[b.dataset.start].name.toLowerCase() + " nearby."; } }
   else if (b.id === "tabS" || b.id === "tabR") { S.tab = b.id.slice(3); renderTabs(); }
 });
 $("indoor").addEventListener("change", (e) => { S.indoor = e.target.checked; store.set("indoor", S.indoor); render(); });

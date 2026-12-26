@@ -5,75 +5,99 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rink Radar · Find public ice time near you</title>
 <meta name="description" content="Enter a ZIP code and see public skate, stick & puck, pickup hockey and freestyle sessions at every nearby ice rink on one page, updated automatically from each rink's own schedule.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%231546c8'/%3E%3Ccircle cx='24' cy='24' r='13' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M24 24L39 11' stroke='%23ff5a6e' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#050a18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23050a18'/%3E%3Ccircle cx='24' cy='24' r='15' fill='none' stroke='%2342e3ff' stroke-width='3'/%3E%3Cpath d='M24 24L37 13' stroke='%23ff2d4a' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800;1,900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <div class="wrap top">
-    <a class="brand" href="./">
-      <svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="24" cy="24" r="14" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/><circle cx="24" cy="24" r="6" fill="none" stroke="#fff" stroke-width="2" opacity=".5"/><path d="M24 24 L40 10" stroke="#ff5a6e" stroke-width="3" stroke-linecap="round"/><circle cx="33" cy="30" r="3" fill="#ff5a6e"/></svg>
-      <span><b>Rink Radar</b><small>Every rink's public ice time, one page</small></span>
+<header class="top">
+  <div class="wrap topin">
+    <a class="brand" href="./" aria-label="Rink Radar home">
+      <svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="24" r="12" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/><circle cx="24" cy="24" r="4.5" fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/><path class="sweep" d="M24 24 L39 11" stroke="#ff2d4a" stroke-width="3.5" stroke-linecap="round"/><circle cx="33" cy="30" r="3" fill="#ff2d4a"/></svg>
+      <span class="word">Rink<b>Radar</b></span>
     </a>
+    <div id="searchSlot" class="slot"></div>
+  </div>
+</header>
+
+<section class="hero" id="intro">
+  <svg class="rinkart" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#42e3ff" stop-opacity=".22"/><stop offset="1" stop-color="#42e3ff" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect x="60" y="40" width="1080" height="480" rx="170" fill="none" stroke="#9fdcff" stroke-opacity=".22" stroke-width="3"/>
+    <line x1="600" y1="40" x2="600" y2="520" stroke="#ff2d4a" stroke-opacity=".55" stroke-width="7"/>
+    <line x1="430" y1="40" x2="430" y2="520" stroke="#2f6bff" stroke-opacity=".55" stroke-width="7"/>
+    <line x1="770" y1="40" x2="770" y2="520" stroke="#2f6bff" stroke-opacity=".55" stroke-width="7"/>
+    <line x1="150" y1="58" x2="150" y2="502" stroke="#ff2d4a" stroke-opacity=".35" stroke-width="2"/>
+    <line x1="1050" y1="58" x2="1050" y2="502" stroke="#ff2d4a" stroke-opacity=".35" stroke-width="2"/>
+    <circle cx="600" cy="280" r="76" fill="none" stroke="#2f6bff" stroke-opacity=".5" stroke-width="3"/>
+    <circle cx="270" cy="160" r="64" fill="none" stroke="#ff2d4a" stroke-opacity=".3" stroke-width="3"/>
+    <circle cx="270" cy="400" r="64" fill="none" stroke="#ff2d4a" stroke-opacity=".3" stroke-width="3"/>
+    <circle cx="930" cy="160" r="64" fill="none" stroke="#ff2d4a" stroke-opacity=".3" stroke-width="3"/>
+    <circle cx="930" cy="400" r="64" fill="none" stroke="#ff2d4a" stroke-opacity=".3" stroke-width="3"/>
+    <path d="M150 250 a30 30 0 0 1 0 60" fill="#2f6bff" fill-opacity=".18" stroke="#ff2d4a" stroke-opacity=".35" stroke-width="2"/>
+    <path d="M1050 250 a30 30 0 0 0 0 60" fill="#2f6bff" fill-opacity=".18" stroke="#ff2d4a" stroke-opacity=".35" stroke-width="2"/>
+    <circle cx="600" cy="280" r="260" fill="url(#glow)"/>
+    <g class="radar"><path d="M600 280 L860 280 A260 260 0 0 0 825 150 Z" fill="#42e3ff" fill-opacity=".10"/><line x1="600" y1="280" x2="860" y2="280" stroke="#42e3ff" stroke-opacity=".6" stroke-width="2"/></g>
+    <g class="blips"><circle cx="455" cy="190" r="6"/><circle cx="742" cy="350" r="6"/><circle cx="820" cy="215" r="6"/><circle cx="350" cy="330" r="6"/></g>
+  </svg>
+  <div class="wrap heroin">
+    <p class="kicker"><span class="live"></span>Live ice times · updated every 6 hours</p>
+    <h1>Find ice<br><span>near you.</span></h1>
+    <p class="lede">Public skate, stick &amp; puck, pickup and freestyle at every nearby rink, on one screen. No more digging through a dozen rink websites.</p>
     <form id="search" class="search" role="search">
       <label for="zip" class="sr">ZIP code</label>
       <input id="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="ZIP code" pattern="\d{5}">
       <label for="radius" class="sr">Distance</label>
       <select id="radius"><option value="10">10 mi</option><option value="15">15 mi</option><option value="25" selected>25 mi</option><option value="40">40 mi</option><option value="60">60 mi</option></select>
-      <button class="go" type="submit">Find ice</button>
+      <button class="go" type="submit"><span>Find ice</span></button>
       <button class="loc" type="button" id="locate" title="Use my location" aria-label="Use my location"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button>
     </form>
-  </div>
-  <div class="redline"></div>
-</header>
-
-<section class="bar" id="bar" hidden>
-  <div class="wrap">
-    <div class="days" id="days" aria-label="Choose a day"></div>
-    <div class="filters">
-      <div class="chips" id="types" aria-label="Session types"></div>
-      <label class="tog"><input type="checkbox" id="indoor"> Indoor rinks only</label>
+    <p id="msg" class="msg" role="status"></p>
+    <div class="modes" aria-label="Pick what you want to do">
+      <button class="mode" data-start="skate" style="--c:#42e3ff"><b>Public skate</b><span>Open ice for everyone</span></button>
+      <button class="mode" data-start="snp" style="--c:#ff2d4a"><b>Stick &amp; puck</b><span>Shoot, pass, practice</span></button>
+      <button class="mode" data-start="pickup" style="--c:#3dff9e"><b>Pickup hockey</b><span>Drop in and play</span></button>
+      <button class="mode" data-start="freestyle" style="--c:#c48cff"><b>Freestyle</b><span>Figure practice ice</span></button>
     </div>
   </div>
 </section>
 
-<main class="wrap">
-  <section id="intro" class="intro">
-    <h1>Find ice time near you</h1>
-    <p>Enter your ZIP code to see public skate, stick &amp; puck, pickup hockey and freestyle sessions at every nearby rink, side by side. Schedules are re-read from each rink's own website several times a day.</p>
-    <ul class="how">
-      <li><b>1</b> Enter a ZIP code and how far you'll drive</li>
-      <li><b>2</b> Pick a day and the kind of ice you want</li>
-      <li><b>3</b> Book or show up, using the rink's own link</li>
-    </ul>
-  </section>
+<section class="bar" id="bar" hidden>
+  <div class="wrap barin">
+    <div class="days" id="days" aria-label="Choose a day"></div>
+    <div class="filters">
+      <div class="chips" id="types" aria-label="Session types"></div>
+      <label class="tog"><input type="checkbox" id="indoor"><span>Indoor only</span></label>
+    </div>
+  </div>
+</section>
 
-  <section id="results" hidden>
-    <div class="split">
-      <div class="mapcol">
-        <div id="map" aria-label="Map of rinks near you"></div>
-        <p class="hint">Tap a rink to see only its sessions. <button id="clearFocus" hidden>Show all rinks</button></p>
+<main class="wrap" id="results" hidden>
+  <div class="split">
+    <div class="mapcol">
+      <div class="mapframe"><div id="map" aria-label="Map of rinks near you"></div></div>
+      <p class="hint">Tap a rink to see only its sessions. <button id="clearFocus" hidden>Show all rinks</button></p>
+    </div>
+    <div class="listcol">
+      <div class="tabs" role="tablist">
+        <button role="tab" id="tabS" aria-selected="true">Sessions</button>
+        <button role="tab" id="tabR" aria-selected="false">Rinks <span id="rinkCount"></span></button>
       </div>
-      <div>
-        <div class="tabs" role="tablist">
-          <button role="tab" id="tabS" aria-selected="true">Sessions</button>
-          <button role="tab" id="tabR" aria-selected="false">Rinks <span id="rinkCount"></span></button>
-        </div>
-        <div id="panelS">
-          <div class="listhead"><h2 id="dayTitle"></h2><p id="dayCount"></p></div>
-          <div id="list"></div>
-        </div>
-        <div id="panelR" hidden>
-          <p class="sub" id="rinkSummary"></p>
-          <div id="rinkList"></div>
-        </div>
+      <div id="panelS">
+        <div class="listhead"><h2 id="dayTitle"></h2><p id="dayCount"></p></div>
+        <div id="list"></div>
+      </div>
+      <div id="panelR" hidden>
+        <p class="sub" id="rinkSummary"></p>
+        <div id="rinkList"></div>
       </div>
     </div>
-  </section>
-  <p id="msg" class="msg" role="status"></p>
+  </div>
 </main>
 
 <footer>
