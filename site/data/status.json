@@ -1,1 +1,96 @@
-{"generatedAt": null, "rinks": {}}
+{
+ "generatedAt": "2026-12-26T03:58:48.154Z",
+ "rinks": {
+  "skatequest": {
+   "adapter": "daysmart",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "ok",
+   "lastSuccess": "2026-12-26T03:58:48.154Z",
+   "count": 170
+  },
+  "capitals": {
+   "adapter": "daysmart",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "ok",
+   "lastSuccess": "2026-12-26T03:58:48.154Z",
+   "count": 0
+  },
+  "ashburn": {
+   "adapter": "daysmart",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "ok",
+   "lastSuccess": "2026-12-26T03:58:48.154Z",
+   "count": 9
+  },
+  "cabin-john": {
+   "adapter": "page",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "ok",
+   "lastSuccess": "2026-12-26T03:58:48.154Z",
+   "count": 47
+  },
+  "wheaton": {
+   "adapter": "page",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "ok",
+   "lastSuccess": "2026-12-26T03:58:48.154Z",
+   "count": 3
+  },
+  "rockville": {
+   "adapter": "page",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "ok",
+   "lastSuccess": "2026-12-26T03:58:48.154Z",
+   "count": 16
+  },
+  "herbert-wells": {
+   "adapter": "page",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "ok",
+   "lastSuccess": "2026-12-26T03:58:48.154Z",
+   "count": 0
+  },
+  "gardens": {
+   "adapter": "page",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "error",
+   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://campscui.active.com/orgs/TheGardensIceHouse\", waiting until \"networkidle\"\n"
+  },
+  "bowie": {
+   "adapter": "page",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "empty",
+   "lastSuccess": "2026-12-26T03:58:48.154Z",
+   "count": 0,
+   "note": "no_schedule_found, no_schedule_found"
+  },
+  "frederick": {
+   "adapter": "page",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "ok",
+   "lastSuccess": "2026-12-26T03:58:48.154Z",
+   "count": 4
+  },
+  "fairfax": {
+   "adapter": "page",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "error",
+   "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.fairfaxicearena.com/public-skate-hours.html\", waiting until \"networkidle\"\n"
+  },
+  "st-james": {
+   "adapter": "page",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "empty",
+   "lastSuccess": "2026-12-26T03:58:48.154Z",
+   "count": 0,
+   "note": "no_schedule_found"
+  },
+  "haymarket": {
+   "adapter": "page",
+   "lastAttempt": "2026-12-26T03:58:48.154Z",
+   "state": "ok",
+   "lastSuccess": "2026-12-26T03:58:48.154Z",
+   "count": 3
+  }
+ }
+}
