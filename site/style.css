@@ -206,3 +206,12 @@ footer b{color:var(--mute)}
   .slot .go{padding:0 12px}
   .slot .go span{font-size:15px;white-space:nowrap}
 }
+
+/* ---------- outdoor rinks + venue switch ---------- */
+.seg{display:inline-flex;gap:0;border:1px solid var(--edge2);transform:skewX(var(--skew))}
+.seg button{border:0;background:var(--panel);color:var(--mute);padding:8px 14px;min-height:40px;font:italic 800 15px "Saira Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.seg button+button{border-left:1px solid var(--edge2)}
+.seg button[aria-pressed=true]{background:var(--ice);color:#04112a}
+.out{display:inline-block;font:italic 800 12px "Saira Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:#dff6ff;border:1px solid #7fd8ff;background:rgba(127,216,255,.12);padding:1px 8px;transform:skewX(var(--skew))}
+.out span{display:inline-block;transform:skewX(10deg)}
+.note.wx{color:#9fd8ff;font-size:13px}
