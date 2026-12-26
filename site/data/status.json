@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-26T07:13:21.715Z",
+ "generatedAt": "2026-12-26T13:00:25.969Z",
  "rinks": {
   "skatequest": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-26T07:13:21.715Z",
+   "lastAttempt": "2026-12-26T13:00:25.969Z",
    "state": "ok",
-   "lastSuccess": "2026-12-26T07:13:21.715Z",
+   "lastSuccess": "2026-12-26T13:00:25.969Z",
    "count": 195
   },
   "capitals": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-26T07:13:21.715Z",
+   "lastAttempt": "2026-12-26T13:00:25.969Z",
    "state": "ok",
-   "lastSuccess": "2026-12-26T07:13:21.715Z",
+   "lastSuccess": "2026-12-26T13:00:25.969Z",
    "count": 0
   },
   "ashburn": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-26T07:13:21.715Z",
+   "lastAttempt": "2026-12-26T13:00:25.969Z",
    "state": "ok",
-   "lastSuccess": "2026-12-26T07:13:21.715Z",
+   "lastSuccess": "2026-12-26T13:00:25.969Z",
    "count": 9
   },
   "cabin-john": {
@@ -52,7 +52,7 @@
   },
   "gardens": {
    "adapter": "page",
-   "lastAttempt": "2026-12-26T07:13:21.715Z",
+   "lastAttempt": "2026-12-26T13:00:25.969Z",
    "state": "error",
    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://campscui.active.com/orgs/TheGardensIceHouse\", waiting until \"networkidle\"\n"
   },
@@ -73,7 +73,7 @@
   },
   "fairfax": {
    "adapter": "page",
-   "lastAttempt": "2026-12-26T07:13:21.715Z",
+   "lastAttempt": "2026-12-26T13:00:25.969Z",
    "state": "error",
    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.fairfaxicearena.com/public-skate-hours.html\", waiting until \"networkidle\"\n"
   },
