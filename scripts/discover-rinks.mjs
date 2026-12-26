@@ -49,6 +49,7 @@ export function toRink(el) {
     st: st || undefined,
     website: website && /^https?:\/\//.test(website) ? website.replace(/^http:/, "https:") : undefined,
     indoor: indoor || undefined,
+    outdoor: !indoor && (t.indoor === "no" || t.covered === "no" || el.type === "node" && !t.building) ? true : undefined,
     seasonal: t.seasonal && t.seasonal !== "no" ? true : undefined,
     tz: STATE_TZ[st] || tzFromLng(lng, lat),
   };

@@ -16,7 +16,7 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { normalizeSession, dedupe } from "./lib/validate.mjs";
-import { todayIn, STATE_TZ } from "./lib/time.mjs";
+import { todayIn, addDays, STATE_TZ } from "./lib/time.mjs";
 import * as daysmart from "./adapters/daysmart.mjs";
 import * as ics from "./adapters/ics.mjs";
 import * as page from "./adapters/page.mjs";
@@ -39,11 +39,22 @@ export async function updateOne({ source, rink, prev, prevStatus, now = new Date
     return { status: prevStatus, data: prev, skipped: true };
   }
   const today = todayIn(rink.tz, now);
+  // Seasonal (outdoor) rinks: don't spend requests outside their season.
+  if (rink.season && !force) {
+    if (rink.season.until && today > rink.season.until) {
+      return { status: { ...status, state: "off-season", count: 0, error: undefined, note: `season ended ${rink.season.until}` }, data: { rinkId: rink.id, updatedAt: now.toISOString(), adapter: source.adapter, sourceUrl: sourceLink(source), sessions: [] } };
+    }
+    if (rink.season.from && addDays(today, WINDOW_DAYS) < rink.season.from) {
+      return { status: { ...status, state: "off-season", count: 0, error: undefined, note: `season starts ${rink.season.from}` }, data: { rinkId: rink.id, updatedAt: now.toISOString(), adapter: source.adapter, sourceUrl: sourceLink(source), sessions: [] } };
+    }
+  }
   try {
     let timer;
     const limit = new Promise((_, rej) => { timer = setTimeout(() => rej(new Error("timed out after 5 minutes")), 300000); });
     const out = await Promise.race([adapter.run({ source, rink, today, days: WINDOW_DAYS, fetchImpl, env }), limit]).finally(() => clearTimeout(timer));
-    const sessions = dedupe((out.sessions || []).map((s) => normalizeSession(s, { today, days: WINDOW_DAYS })).filter(Boolean));
+    const maxMinutes = source.maxMinutes || (rink.outdoor ? 900 : 360);
+    const inSeason = (s) => !rink.season || ((!rink.season.from || s.date >= rink.season.from) && (!rink.season.until || s.date <= rink.season.until));
+    const sessions = dedupe((out.sessions || []).map((s) => normalizeSession(s, { today, days: WINDOW_DAYS, maxMinutes })).filter((s) => s && inSeason(s)));
     const prevFuture = (prev?.sessions || []).filter((s) => s.date >= today);
     const suspicious = source.adapter === "page" && prevFuture.length >= 6 && sessions.length < prevFuture.length * 0.25 && prevStatus?.state !== "suspect";
     if (suspicious) {
@@ -51,7 +62,7 @@ export async function updateOne({ source, rink, prev, prevStatus, now = new Date
     }
     const data = { rinkId: rink.id, updatedAt: now.toISOString(), adapter: source.adapter, sourceUrl: sourceLink(source), sessions };
     const state = sessions.length ? "ok" : out.note ? "empty" : "ok";
-    return { status: { ...status, state, lastSuccess: now.toISOString(), count: sessions.length, note: out.note, dropped: out.dropped || undefined, error: undefined }, data };
+    return { status: { ...status, state, lastSuccess: now.toISOString(), count: sessions.length, fetched: out.fetched, note: out.note, dropped: out.dropped || undefined, error: undefined }, data };
   } catch (err) {
     const stale = !!prevStatus?.lastSuccess && hoursSince(prevStatus.lastSuccess, now) > STALE_HOURS;
     return { status: { ...status, state: stale ? "stale" : "error", error: String(err.message || err).slice(0, 300) }, data: prev };
@@ -78,7 +89,18 @@ async function main() {
   const force = args.includes("--force");
   const only = (args.find((a) => a.startsWith("--only")) ? args[args.indexOf("--only") + 1] || "" : "").split(",").filter(Boolean);
   const sources = await readJson(path.join(ROOT, "config/sources.json"), []);
-  const rinks = await readJson(path.join(ROOT, "site/data/rinks.json"), []);
+  const rinksPath = path.join(ROOT, "site/data/rinks.json");
+  const rinks = await readJson(rinksPath, []);
+  // Hand-entered rinks (config/rinks.manual.json) always win and appear right away,
+  // without waiting for the weekly discovery run.
+  const manual = await readJson(path.join(ROOT, "config/rinks.manual.json"), []);
+  let rinksChanged = false;
+  for (const m of manual) {
+    const i = rinks.findIndex((r) => r.id === m.id);
+    const merged = i >= 0 ? { ...rinks[i], ...m } : { ...m };
+    if (i < 0 || JSON.stringify(rinks[i]) !== JSON.stringify(merged)) { rinksChanged = true; if (i >= 0) rinks[i] = merged; else rinks.push(merged); }
+  }
+  if (rinksChanged) { rinks.sort((a, b) => a.id.localeCompare(b.id)); await writeFile(rinksPath, JSON.stringify(rinks)); }
   const byId = Object.fromEntries(rinks.map((r) => [r.id, r]));
   const sessDir = path.join(ROOT, "site/data/sessions");
   await mkdir(sessDir, { recursive: true });
