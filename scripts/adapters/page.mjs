@@ -21,8 +21,9 @@ export async function loadPage(url, { fetchImpl, render } = {}) {
     const browser = await pw.chromium.launch();
     try {
       const page = await browser.newPage({ userAgent: (await import("../lib/net.mjs")).USER_AGENT });
-      await page.goto(url, { waitUntil: "networkidle", timeout: 45000 });
-      await page.waitForTimeout(2000);
+      await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });
+      // booking widgets keep the network busy forever, so wait a fixed time for them to draw
+      await page.waitForTimeout(8000);
       return { kind: "text", text: (await page.innerText("body")).slice(0, MAX_CHARS), url };
     } finally { await browser.close(); }
   }
@@ -84,15 +85,19 @@ Rules:
 - If the page gives a weekly pattern ("Saturdays 1-3pm"), expand it onto the matching dates only when it clearly covers those dates. Respect season start/end dates and listed holiday changes or closures.
 - Times in 24-hour HH:MM local time. Dates as YYYY-MM-DD from this calendar: ${cal.join(", ")}.
 - evidence must be copied word for word from the page, under 100 characters.
-- If the page has no schedule (or it is clearly loaded by JavaScript and missing), say so with page_status and return no sessions.${hint ? `\nNote about this rink: ${hint}` : ""}`;
+- If the page has no schedule (or it is clearly loaded by JavaScript and missing), say so with page_status and return no sessions.${rink.outdoor ? `
+- This is a seasonal outdoor rink.${rink.season ? ` Its season runs ${rink.season.from || "?"} to ${rink.season.until || "?"}.` : ""} If the page lists separate skating sessions, report each one. If it only gives daily public skating hours, report each open day's hours as one "skate" session. Leave out days the page says are closed.` : ""}${hint ? `\nNote about this rink: ${hint}` : ""}`;
 }
 
 export async function askClaude({ page, prompt, apiKey, model, fetchImpl = globalThis.fetch }) {
   const content = page.kind === "pdf"
     ? [{ type: "document", source: { type: "base64", media_type: "application/pdf", data: page.data } }, { type: "text", text: prompt }]
     : [{ type: "text", text: `<page url="${page.url}">\n${page.text}\n</page>` }, { type: "text", text: prompt }];
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 120000);
   const res = await fetchImpl("https://api.anthropic.com/v1/messages", {
     method: "POST",
+    signal: ctrl.signal,
     headers: { "x-api-key": apiKey, "anthropic-version": "2023-06-01", "content-type": "application/json" },
     body: JSON.stringify({
       model: model || "claude-haiku-5-5",
@@ -102,6 +107,7 @@ export async function askClaude({ page, prompt, apiKey, model, fetchImpl = globa
       messages: [{ role: "user", content }],
     }),
   });
+  clearTimeout(timer);
   if (!res.ok) throw new Error(`Anthropic API ${res.status}: ${(await res.text()).slice(0, 300)}`);
   const body = await res.json();
   const use = (body.content || []).find((c) => c.type === "tool_use");
