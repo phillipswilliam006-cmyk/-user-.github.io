@@ -163,5 +163,181 @@
   "indoor": true,
   "website": "https://www.haymarketiceplex.com/",
   "tz": "America/New_York"
+ },
+ {
+  "id": "nga-sculpture-garden",
+  "name": "National Gallery of Art Sculpture Garden Ice Rink",
+  "city": "Washington",
+  "st": "DC",
+  "addr": "Constitution Ave NW & 7th St NW",
+  "lat": 38.8913,
+  "lng": -77.0231,
+  "website": "https://www.nga.gov/icerink",
+  "season": {
+   "from": "2026-11-23",
+   "until": "2027-03-07"
+  },
+  "tz": "America/New_York",
+  "outdoor": true
+ },
+ {
+  "id": "washington-harbour",
+  "name": "Washington Harbour Ice Rink",
+  "city": "Washington",
+  "st": "DC",
+  "addr": "3050 K St NW",
+  "lat": 38.9022,
+  "lng": -77.0597,
+  "website": "https://thewashingtonharbour.com/ice-skating/",
+  "season": {
+   "until": "2027-02-28"
+  },
+  "tz": "America/New_York",
+  "outdoor": true
+ },
+ {
+  "id": "wharf-ice-rink",
+  "name": "The Wharf Ice Rink",
+  "city": "Washington",
+  "st": "DC",
+  "addr": "970 Wharf St SW",
+  "lat": 38.8786,
+  "lng": -77.0233,
+  "website": "https://www.wharfdc.com/wharf-ice-rink/",
+  "season": {
+   "until": "2027-02-28"
+  },
+  "tz": "America/New_York",
+  "outdoor": true
+ },
+ {
+  "id": "canal-park",
+  "name": "Canal Park Ice Rink",
+  "city": "Washington",
+  "st": "DC",
+  "addr": "200 M St SE",
+  "lat": 38.8766,
+  "lng": -77.0036,
+  "website": "https://capitolriverfront.org/canal-park/ice-rink",
+  "season": {
+   "until": "2027-03-01"
+  },
+  "tz": "America/New_York",
+  "outdoor": true
+ },
+ {
+  "id": "westpost",
+  "name": "Westpost Outdoor Ice Skating at National Landing",
+  "city": "Arlington",
+  "st": "VA",
+  "addr": "1201 S Joyce St",
+  "lat": 38.8628,
+  "lng": -77.0633,
+  "season": {
+   "from": "2026-10-30",
+   "until": "2027-03-15"
+  },
+  "tz": "America/New_York",
+  "outdoor": true
+ },
+ {
+  "id": "cameron-run",
+  "name": "Cameron Run Ice Skating",
+  "city": "Alexandria",
+  "st": "VA",
+  "addr": "4001 Eisenhower Ave",
+  "lat": 38.803,
+  "lng": -77.095,
+  "website": "https://www.novaparks.com/IceSkating",
+  "tz": "America/New_York",
+  "outdoor": true
+ },
+ {
+  "id": "reston-town-center",
+  "name": "Reston Town Center Ice Skating Pavilion",
+  "city": "Reston",
+  "st": "VA",
+  "addr": "1818 Discovery St",
+  "lat": 38.9585,
+  "lng": -77.3594,
+  "website": "https://restontowncenter.com/skating",
+  "season": {
+   "from": "2026-11-10",
+   "until": "2027-03-15"
+  },
+  "tz": "America/New_York",
+  "outdoor": true
+ },
+ {
+  "id": "one-loudoun",
+  "name": "The Rink at One Loudoun",
+  "city": "Ashburn",
+  "st": "VA",
+  "addr": "20626 Easthampton Plaza",
+  "lat": 39.053,
+  "lng": -77.4612,
+  "season": {
+   "from": "2026-11-20",
+   "until": "2027-02-16"
+  },
+  "tz": "America/New_York",
+  "outdoor": true
+ },
+ {
+  "id": "harris-pavilion",
+  "name": "Harris Pavilion Ice Rink",
+  "city": "Manassas",
+  "st": "VA",
+  "addr": "9201 Center St",
+  "lat": 38.7505,
+  "lng": -77.4735,
+  "season": {
+   "until": "2027-01-03"
+  },
+  "tz": "America/New_York",
+  "outdoor": true
+ },
+ {
+  "id": "rockville-town-square",
+  "name": "Rockville Town Square Ice Rink",
+  "city": "Rockville",
+  "st": "MD",
+  "addr": "131 Gibbs St",
+  "lat": 39.0843,
+  "lng": -77.1522,
+  "website": "https://www.rockvilleiceskating.com/",
+  "season": {
+   "until": "2027-03-15"
+  },
+  "tz": "America/New_York",
+  "outdoor": true
+ },
+ {
+  "id": "silver-spring-veterans-plaza",
+  "name": "Silver Spring Ice Skating at Veterans Plaza",
+  "city": "Silver Spring",
+  "st": "MD",
+  "addr": "8523 Fenton St",
+  "lat": 38.9971,
+  "lng": -77.0266,
+  "website": "https://www.silverspringiceskating.com/",
+  "season": {
+   "until": "2027-03-25"
+  },
+  "tz": "America/New_York",
+  "outdoor": true
+ },
+ {
+  "id": "color-burst",
+  "name": "Color Burst Ice Rink",
+  "city": "Columbia",
+  "st": "MD",
+  "lat": 39.2155,
+  "lng": -76.8621,
+  "season": {
+   "until": "2027-01-31"
+  },
+  "tz": "America/New_York",
+  "outdoor": true
  }
 ]

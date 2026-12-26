@@ -96,5 +96,73 @@
    "https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedule"
   ],
   "hint": "The page gives a weekly public skate pattern with an 'As of' date; use it for the requested dates unless a holiday change is listed."
+ },
+ {
+  "rinkId": "nga-sculpture-garden",
+  "adapter": "page",
+  "urls": [
+   "https://www.nga.gov/icerink"
+  ],
+  "hint": "Public skating runs during the listed rink hours; sessions start on the hour. The rink is closed December 25 and January 1, and in heavy rain, snow or extreme temperatures."
+ },
+ {
+  "rinkId": "washington-harbour",
+  "adapter": "page",
+  "render": true,
+  "urls": [
+   "https://thewashingtonharbour.com/ice-skating/"
+  ],
+  "hint": "Open skating is sold in 90-minute sessions with breaks between them; report each listed session."
+ },
+ {
+  "rinkId": "wharf-ice-rink",
+  "adapter": "page",
+  "urls": [
+   "https://www.wharfdc.com/wharf-ice-rink/"
+  ],
+  "hint": "First come, first served. Report each open day's hours as one public skate session; the rink is closed on the weekdays the page lists as closed."
+ },
+ {
+  "rinkId": "canal-park",
+  "adapter": "page",
+  "render": true,
+  "urls": [
+   "https://capitolriverfront.org/canal-park/ice-rink"
+  ],
+  "hint": "Public sessions are 90 minutes with an ice-resurfacing break."
+ },
+ {
+  "rinkId": "cameron-run",
+  "adapter": "page",
+  "render": true,
+  "urls": [
+   "https://www.novaparks.com/IceSkating"
+  ],
+  "hint": "Tickets are for one-hour sessions bought online; report listed sessions or open hours."
+ },
+ {
+  "rinkId": "reston-town-center",
+  "adapter": "page",
+  "render": true,
+  "urls": [
+   "https://restontowncenter.com/skating"
+  ]
+ },
+ {
+  "rinkId": "rockville-town-square",
+  "adapter": "page",
+  "render": true,
+  "urls": [
+   "https://www.rockvilleiceskating.com/"
+  ],
+  "hint": "Tickets are good for up to two hours during open hours; report each open day's public skating hours."
+ },
+ {
+  "rinkId": "silver-spring-veterans-plaza",
+  "adapter": "page",
+  "render": true,
+  "urls": [
+   "https://www.silverspringiceskating.com/"
+  ]
  }
 ]
