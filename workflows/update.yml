@@ -32,7 +32,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Install headless browser (only used by sources marked "render": true)
+      - name: Install headless browser for JavaScript-heavy rink pages
         run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
       - name: Read every rink's schedule
         run: node scripts/update-schedules.mjs ${{ inputs.force && '--force' || '' }}

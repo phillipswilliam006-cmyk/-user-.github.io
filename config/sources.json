@@ -40,8 +40,9 @@
   "rinkId": "herbert-wells",
   "adapter": "page",
   "urls": [
-   "https://www.pgparks.com/4588/Herbert-Wells-Ice-Rink"
-  ]
+   "https://www.pgparks.com/?p=1625"
+  ],
+  "hint": "Semi-enclosed rink with a six-month season. The page lists weekly public skating hours."
  },
  {
   "rinkId": "gardens",
@@ -49,11 +50,13 @@
   "render": true,
   "urls": [
    "https://campscui.active.com/orgs/TheGardensIceHouse"
-  ]
+  ],
+  "hint": "Public skating sessions are booked online here; each listing is a dated session."
  },
  {
   "rinkId": "bowie",
   "adapter": "page",
+  "render": true,
   "urls": [
    "https://www.cityofbowie.org/650/Public-Skating-Sessions",
    "https://www.cityofbowie.org/681/Monthly-Calendars"
@@ -62,6 +65,7 @@
  {
   "rinkId": "frederick",
   "adapter": "page",
+  "render": true,
   "urls": [
    "https://skatefrederick.com/public-session-calendar/",
    "https://skatefrederick.com/ice-hockey/stick-shoot/"
@@ -70,23 +74,27 @@
  {
   "rinkId": "fairfax",
   "adapter": "page",
+  "render": true,
   "urls": [
-   "https://www.fairfaxicearena.com/public-ice-skating.html"
-  ]
+   "https://www.fairfaxicearena.com/public-skate-hours.html",
+   "https://www.fairfaxicearena.com/"
+  ],
+  "hint": "Winter public skate hours run November 1 to March 31. Holiday hours replace the regular hours on the dates they list, and the rink is closed on Christmas Day."
  },
  {
   "rinkId": "st-james",
   "adapter": "page",
   "urls": [
-   "https://www.thestjames.com/activities/springfield/ice-house"
-  ]
+   "https://thestjames.com/sports/ice-skating"
+  ],
+  "hint": "Only report drop-in public skate times the page states; stick and puck there is by reservation and not listed with times."
  },
  {
   "rinkId": "haymarket",
   "adapter": "page",
   "urls": [
-   "https://www.haymarketiceplex.com/page/show/297414-public-skating",
-   "https://www.haymarketiceplex.com/page/show/1944868-hockey"
-  ]
+   "https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedule"
+  ],
+  "hint": "The page gives a weekly public skate pattern with an 'As of' date; use it for the requested dates unless a holiday change is listed."
  }
 ]

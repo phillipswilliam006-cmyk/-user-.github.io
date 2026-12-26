@@ -21,8 +21,9 @@ export async function loadPage(url, { fetchImpl, render } = {}) {
     const browser = await pw.chromium.launch();
     try {
       const page = await browser.newPage({ userAgent: (await import("../lib/net.mjs")).USER_AGENT });
-      await page.goto(url, { waitUntil: "networkidle", timeout: 45000 });
-      await page.waitForTimeout(2000);
+      await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });
+      // booking widgets keep the network busy forever, so wait a fixed time for them to draw
+      await page.waitForTimeout(8000);
       return { kind: "text", text: (await page.innerText("body")).slice(0, MAX_CHARS), url };
     } finally { await browser.close(); }
   }
@@ -91,8 +92,11 @@ export async function askClaude({ page, prompt, apiKey, model, fetchImpl = globa
   const content = page.kind === "pdf"
     ? [{ type: "document", source: { type: "base64", media_type: "application/pdf", data: page.data } }, { type: "text", text: prompt }]
     : [{ type: "text", text: `<page url="${page.url}">\n${page.text}\n</page>` }, { type: "text", text: prompt }];
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 120000);
   const res = await fetchImpl("https://api.anthropic.com/v1/messages", {
     method: "POST",
+    signal: ctrl.signal,
     headers: { "x-api-key": apiKey, "anthropic-version": "2023-06-01", "content-type": "application/json" },
     body: JSON.stringify({
       model: model || "claude-haiku-5-5",
@@ -102,6 +106,7 @@ export async function askClaude({ page, prompt, apiKey, model, fetchImpl = globa
       messages: [{ role: "user", content }],
     }),
   });
+  clearTimeout(timer);
   if (!res.ok) throw new Error(`Anthropic API ${res.status}: ${(await res.text()).slice(0, 300)}`);
   const body = await res.json();
   const use = (body.content || []).find((c) => c.type === "tool_use");

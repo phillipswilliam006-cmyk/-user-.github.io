@@ -40,7 +40,9 @@ export async function updateOne({ source, rink, prev, prevStatus, now = new Date
   }
   const today = todayIn(rink.tz, now);
   try {
-    const out = await adapter.run({ source, rink, today, days: WINDOW_DAYS, fetchImpl, env });
+    let timer;
+    const limit = new Promise((_, rej) => { timer = setTimeout(() => rej(new Error("timed out after 5 minutes")), 300000); });
+    const out = await Promise.race([adapter.run({ source, rink, today, days: WINDOW_DAYS, fetchImpl, env }), limit]).finally(() => clearTimeout(timer));
     const sessions = dedupe((out.sessions || []).map((s) => normalizeSession(s, { today, days: WINDOW_DAYS })).filter(Boolean));
     const prevFuture = (prev?.sessions || []).filter((s) => s.date >= today);
     const suspicious = source.adapter === "page" && prevFuture.length >= 6 && sessions.length < prevFuture.length * 0.25 && prevStatus?.state !== "suspect";
@@ -51,7 +53,7 @@ export async function updateOne({ source, rink, prev, prevStatus, now = new Date
     const state = sessions.length ? "ok" : out.note ? "empty" : "ok";
     return { status: { ...status, state, lastSuccess: now.toISOString(), count: sessions.length, note: out.note, dropped: out.dropped || undefined, error: undefined }, data };
   } catch (err) {
-    const stale = hoursSince(prevStatus?.lastSuccess, now) > STALE_HOURS;
+    const stale = !!prevStatus?.lastSuccess && hoursSince(prevStatus.lastSuccess, now) > STALE_HOURS;
     return { status: { ...status, state: stale ? "stale" : "error", error: String(err.message || err).slice(0, 300) }, data: prev };
   }
 }
@@ -114,4 +116,4 @@ async function main() {
   }
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) main().catch((e) => { console.error(e); process.exit(1); });
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) main().then(() => process.exit(0), (e) => { console.error(e); process.exit(1); });
