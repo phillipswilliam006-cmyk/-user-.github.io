@@ -127,18 +127,18 @@
   "adapter": "page",
   "render": true,
   "urls": [
-   "https://capitolriverfront.org/canal-park/ice-rink"
+   "https://www.capitolriverfront.org/canal-park/ice-rink"
   ],
-  "hint": "Public sessions are 90 minutes with an ice-resurfacing break."
+  "hint": "The page lists daily operating hours for the ice rink. Report each open day's hours as one public skate session."
  },
  {
   "rinkId": "cameron-run",
   "adapter": "page",
   "render": true,
   "urls": [
-   "https://www.novaparks.com/IceSkating"
+   "https://www.novaparks.com/events/ice-lights"
   ],
-  "hint": "Tickets are for one-hour sessions bought online; report listed sessions or open hours."
+  "hint": "Bright Nights winter village with an ice rink. The listed opening hours are when nighttime skating runs; report each open evening's hours as one public skate session. The season ends on the last date the page lists."
  },
  {
   "rinkId": "reston-town-center",

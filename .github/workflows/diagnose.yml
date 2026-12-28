@@ -1,0 +1,20 @@
+name: Diagnose page sources (temporary)
+on:
+  workflow_dispatch:
+    inputs:
+      rinks:
+        default: wharf-ice-rink
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
+      - run: node scripts/debug-page.mjs ${{ inputs.rinks }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RR_MODEL: ${{ vars.RR_MODEL }}
