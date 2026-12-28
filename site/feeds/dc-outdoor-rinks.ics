@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:washington-harbour-20261228-1100-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261228T110000
 DTEND;TZID=America/New_York:20261228T123000
 SUMMARY:Public Skate · Washington Harbour Ice Rink
@@ -22,7 +22,7 @@ URL:https://thewashingtonharbour.com/ice-skating/
 END:VEVENT
 BEGIN:VEVENT
 UID:reston-town-center-20261228-1130-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261228T113000
 DTEND;TZID=America/New_York:20261228T210000
 SUMMARY:Public Skate · Reston Town Center Ice Skating Pavilion
@@ -35,7 +35,7 @@ URL:https://restontowncenter.com/skating
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20261228-1200-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -48,7 +48,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-harbour-20261228-1300-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261228T130000
 DTEND;TZID=America/New_York:20261228T143000
 SUMMARY:Public Skate · Washington Harbour Ice Rink
@@ -61,7 +61,7 @@ URL:https://thewashingtonharbour.com/ice-skating/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-harbour-20261228-1500-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261228T150000
 DTEND;TZID=America/New_York:20261228T163000
 SUMMARY:Public Skate · Washington Harbour Ice Rink
@@ -74,7 +74,7 @@ URL:https://thewashingtonharbour.com/ice-skating/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-harbour-20261228-1700-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261228T170000
 DTEND;TZID=America/New_York:20261228T183000
 SUMMARY:Public Skate · Washington Harbour Ice Rink
@@ -87,7 +87,7 @@ URL:https://thewashingtonharbour.com/ice-skating/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-harbour-20261228-1900-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T203000
 SUMMARY:Public Skate · Washington Harbour Ice Rink
@@ -100,7 +100,7 @@ URL:https://thewashingtonharbour.com/ice-skating/
 END:VEVENT
 BEGIN:VEVENT
 UID:reston-town-center-20261229-1130-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261229T113000
 DTEND;TZID=America/New_York:20261229T210000
 SUMMARY:Public Skate · Reston Town Center Ice Skating Pavilion
@@ -113,7 +113,7 @@ URL:https://restontowncenter.com/skating
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20261229-1200-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -126,7 +126,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:cameron-run-20261229-1700-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T220000
 SUMMARY:Public Skate · Cameron Run Ice Skating
@@ -139,7 +139,7 @@ URL:https://www.novaparks.com/events/ice-lights
 END:VEVENT
 BEGIN:VEVENT
 UID:reston-town-center-20261230-1130-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261230T113000
 DTEND;TZID=America/New_York:20261230T210000
 SUMMARY:Public Skate · Reston Town Center Ice Skating Pavilion
@@ -152,7 +152,7 @@ URL:https://restontowncenter.com/skating
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20261230-1200-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -165,7 +165,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:cameron-run-20261230-1700-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T220000
 SUMMARY:Public Skate · Cameron Run Ice Skating
@@ -178,7 +178,7 @@ URL:https://www.novaparks.com/events/ice-lights
 END:VEVENT
 BEGIN:VEVENT
 UID:reston-town-center-20261231-1130-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261231T113000
 DTEND;TZID=America/New_York:20261231T210000
 SUMMARY:Public Skate · Reston Town Center Ice Skating Pavilion
@@ -191,7 +191,7 @@ URL:https://restontowncenter.com/skating
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20261231-1200-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -204,7 +204,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:cameron-run-20261231-1700-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T220000
 SUMMARY:Public Skate · Cameron Run Ice Skating
@@ -217,7 +217,7 @@ URL:https://www.novaparks.com/events/ice-lights
 END:VEVENT
 BEGIN:VEVENT
 UID:reston-town-center-20270101-1130-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20270101T113000
 DTEND;TZID=America/New_York:20270101T230000
 SUMMARY:Public Skate · Reston Town Center Ice Skating Pavilion
@@ -230,7 +230,7 @@ URL:https://restontowncenter.com/skating
 END:VEVENT
 BEGIN:VEVENT
 UID:cameron-run-20270101-1700-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T220000
 SUMMARY:Public Skate · Cameron Run Ice Skating
@@ -243,7 +243,7 @@ URL:https://www.novaparks.com/events/ice-lights
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270102-1000-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20270102T100000
 DTEND;TZID=America/New_York:20270102T230000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -256,7 +256,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:reston-town-center-20270102-1130-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20270102T113000
 DTEND;TZID=America/New_York:20270102T230000
 SUMMARY:Public Skate · Reston Town Center Ice Skating Pavilion
@@ -269,7 +269,7 @@ URL:https://restontowncenter.com/skating
 END:VEVENT
 BEGIN:VEVENT
 UID:cameron-run-20270102-1700-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20270102T170000
 DTEND;TZID=America/New_York:20270102T220000
 SUMMARY:Public Skate · Cameron Run Ice Skating
@@ -282,7 +282,7 @@ URL:https://www.novaparks.com/events/ice-lights
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270103-1000-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -295,7 +295,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:reston-town-center-20270103-1130-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20270103T113000
 DTEND;TZID=America/New_York:20270103T210000
 SUMMARY:Public Skate · Reston Town Center Ice Skating Pavilion
@@ -308,7 +308,7 @@ URL:https://restontowncenter.com/skating
 END:VEVENT
 BEGIN:VEVENT
 UID:cameron-run-20270103-1700-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20270103T170000
 DTEND;TZID=America/New_York:20270103T220000
 SUMMARY:Public Skate · Cameron Run Ice Skating
@@ -321,7 +321,7 @@ URL:https://www.novaparks.com/events/ice-lights
 END:VEVENT
 BEGIN:VEVENT
 UID:reston-town-center-20270104-1130-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20270104T113000
 DTEND;TZID=America/New_York:20270104T210000
 SUMMARY:Public Skate · Reston Town Center Ice Skating Pavilion
@@ -334,7 +334,7 @@ URL:https://restontowncenter.com/skating
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270104-1200-skate@rinkradar
-DTSTAMP:20261228T224205Z
+DTSTAMP:20261228T224945Z
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
