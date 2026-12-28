@@ -23,15 +23,18 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 1. Read every rink's schedule and save the results (skipped when you just edit files)
   update:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
         with:
-          node-version: 20
+          ref: main   # always the latest code, even when an old run is re-run
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
       - name: Install headless browser for JavaScript-heavy rink pages
         run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
       - name: Read every rink's schedule
@@ -40,28 +43,40 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           RR_MODEL: ${{ vars.RR_MODEL }}
           RR_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+      - name: Build rink pages, area pages and calendar feeds
+        run: node scripts/build-pages.mjs
+        env:
+          RR_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
       - name: Save new data
         run: |
           git config user.name "rink-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data config
+          git add site config
           git diff --cached --quiet || git commit -m "Update schedules $(date -u +%F' '%H:%M)"
           git pull --rebase --autostash && git push
 
-  deploy:
+  # 2. Package the site (always from the newest commit on main)
+  build:
     needs: update
     if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  # 3. Publish it to GitHub Pages
+  deploy:
+    needs: build
+    if: always() && needs.build.result == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
       - id: deployment
         uses: actions/deploy-pages@v4
