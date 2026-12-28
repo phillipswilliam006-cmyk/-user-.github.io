@@ -1,0 +1,15 @@
+{
+  "name": "Rink Radar",
+  "short_name": "Rink Radar",
+  "description": "Public skate, stick & puck, pickup hockey and freestyle times at every nearby rink.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#16171a",
+  "theme_color": "#16171a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

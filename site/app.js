@@ -28,7 +28,7 @@ const getJson = async (url) => { const r = await fetch(url, { cache: "no-cache" 
 const S = {
   origin: null, radius: CFG.defaultRadius || 25, day: ymd(new Date()),
   types: new Set(store.get("types", TYPES.map((t) => t.id))),
-  venue: store.get("venue", "all"), focus: null,
+  venue: store.get("venue", "all"), focus: null, favs: new Set(store.get("favs", [])), onlyFav: false,
   rinks: [], status: { rinks: {} }, near: [], sessions: {}, tab: "S",
 };
 let allRinks = null, map = null, layer = null;
@@ -64,7 +64,7 @@ async function load() {
   await Promise.all(tracked.map(async (r) => { try { S.sessions[r.id] = await getJson(`data/sessions/${r.id}.json`); } catch { S.sessions[r.id] = null; } }));
 }
 
-function visibleRinks() { return S.near.filter((r) => S.venue === "all" || (S.venue === "outdoor" ? r.outdoor : !r.outdoor)); }
+function visibleRinks() { return S.near.filter((r) => (S.venue === "all" || (S.venue === "outdoor" ? r.outdoor : !r.outdoor)) && (!S.onlyFav || S.favs.has(r.id))); }
 const fmtDay = (ymdStr) => { const d = fromYmd(ymdStr); return `${MON[d.getMonth()]} ${d.getDate()}`; };
 /** Season label for outdoor rinks: null when not seasonal, else {open, text}. */
 function seasonOf(r) {
@@ -102,6 +102,7 @@ function renderDays() {
 function renderTypes() {
   $("types").innerHTML = TYPES.map((t) => `<button class="chip" data-type="${t.id}" aria-pressed="${S.types.has(t.id)}" style="--c:${t.color}"><span class="dot" style="background:${t.color};color:${t.color}"></span><span>${t.name}</span></button>`).join("");
   document.querySelectorAll("#venue button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.venue === S.venue));
+  $("favChip").setAttribute("aria-pressed", S.onlyFav);
 }
 function stateOf(r) { return S.status.rinks[r.id]?.state; }
 function isStale(r) { const f = S.sessions[r.id]; const st = stateOf(r); return st === "stale" || (f && (Date.now() - new Date(f.updatedAt)) / 3600000 > 36); }
@@ -134,7 +135,7 @@ function renderList() {
         <h3>${esc(o.r.name)}</h3>
         <p class="meta"><span class="dist">${o.r.dist < 1 ? "<1" : Math.round(o.r.dist)} mi</span>${o.r.city ? `<span>${esc(o.r.city)}${o.r.st ? ", " + esc(o.r.st) : ""}</span>` : ""}<span class="fresh${stale ? " warn" : ""}">${stale ? "May be out of date · " : "Checked "}${ago(o.file.updatedAt)}</span></p>
         ${o.s.notes ? `<p class="note">${esc(o.s.notes)}</p>` : ""}${o.r.outdoor ? `<p class="note wx">Outdoor rink: rain, snow or warm weather can close it. Check before you go.</p>` : ""}
-        <div class="acts">${link ? `<a class="btn primary" href="${esc(link)}" target="_blank" rel="noopener"><span>Rink schedule ↗</span></a>` : ""}<a class="btn" href="${esc(gcal(o))}" target="_blank" rel="noopener"><span>Add to calendar</span></a><a class="btn ghost" href="${esc(issue(`Wrong time at ${o.r.name}`, `Session: ${o.s.date} ${o.s.start}-${o.s.end} ${t.name}\nRink: ${o.r.name} (${o.r.id})\nWhat's wrong:`))}" target="_blank" rel="noopener"><span>Report</span></a></div>
+        <div class="acts">${link ? `<a class="btn primary" href="${esc(link)}" target="_blank" rel="noopener" data-out><span>Rink schedule ↗</span></a>` : ""}<a class="btn" href="${esc(gcal(o))}" target="_blank" rel="noopener"><span>Add to calendar</span></a><a class="btn ghost" href="${esc(issue(`Wrong time at ${o.r.name}`, `Session: ${o.s.date} ${o.s.start}-${o.s.end} ${t.name}\nRink: ${o.r.name} (${o.r.id})\nWhat's wrong:`))}" target="_blank" rel="noopener"><span>Report</span></a></div>
       </div></article>`;
   }).join("");
 }
@@ -150,9 +151,10 @@ function renderRinks() {
     const sea = seasonOf(r);
     const tag = r.closed ? `<span class="tag not">${esc(r.closed)}</span>` : sea && !sea.open ? `<span class="tag not">${sea.text}</span>` : f ? (isStale(r) ? `<span class="tag stale">Live · may be stale</span>` : `<span class="tag live">Live</span>`) : `<span class="tag not">Not tracked yet</span>`;
     const q = encodeURIComponent([r.name, r.addr, r.city, r.st].filter(Boolean).join(", "));
-    return `<div class="rink"><div><h3>${esc(r.name)}</h3>
+    const fav = S.favs.has(r.id);
+    return `<div class="rink"><div><h3><button class="star" data-fav="${esc(r.id)}" aria-pressed="${fav}" aria-label="${fav ? "Remove from" : "Add to"} my rinks">${fav ? "★" : "☆"}</button>${esc(r.name)}</h3>
       <p class="meta"><span class="dist">${Math.round(r.dist)} mi</span>${r.outdoor ? `<span class="out"><span>Outdoor</span></span>` : ""}${sea && sea.open ? `<span>${sea.text}</span>` : ""}<span>${[r.addr, r.city, r.st].filter(Boolean).map(esc).join(", ")}</span>${f ? `<span>${week} sessions in the next 2 weeks</span>` : ""}</p>
-      <div class="acts">${f ? `<a class="btn primary" href="#" data-focus="${esc(r.id)}"><span>See sessions</span></a>` : ""}${okUrl(r.website) ? `<a class="btn" href="${esc(r.website)}" target="_blank" rel="noopener"><span>Website ↗</span></a>` : ""}<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener"><span>Directions ↗</span></a>${!f && !r.closed ? `<a class="btn ghost" href="${esc(issue(`Add ${r.name}`, `Please track ${r.name} (${r.id}).\nSchedule page (if you know it):`))}" target="_blank" rel="noopener"><span>Request this rink</span></a>` : ""}</div></div>${tag}</div>`;
+      <div class="acts">${f ? `<a class="btn primary" href="#" data-focus="${esc(r.id)}"><span>See sessions</span></a><a class="btn" href="rinks/${esc(r.id)}.html"><span>Rink page &amp; calendar feed</span></a>` : ""}${okUrl(r.website) ? `<a class="btn" href="${esc(r.website)}" target="_blank" rel="noopener" data-out><span>Website ↗</span></a>` : ""}<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener"><span>Directions ↗</span></a>${!f && !r.closed ? `<a class="btn ghost" href="${esc(issue(`Add ${r.name}`, `Please track ${r.name} (${r.id}).\nSchedule page (if you know it):`))}" target="_blank" rel="noopener"><span>Request this rink</span></a>` : ""}</div></div>${tag}</div>`;
   }).join("") || `<div class="empty"><h3>No rinks in range</h3><p>Try a bigger radius.</p></div>`;
 }
 
@@ -244,6 +246,8 @@ function renderTabs() {
 
 function render() { renderDays(); renderTypes(); renderList(); renderRinks(); renderMap(); renderTabs(); }
 
+function alertFav() { const p = document.createElement("p"); p.className = "sub"; p.style.margin = "0 0 10px"; p.textContent = "Tap ☆ next to a rink to add it to My rinks."; const box = $("panelR"); if (!box.querySelector(".favhelp")) { p.classList.add("favhelp"); box.prepend(p); } }
+
 /* ---------- links ---------- */
 function gcal(o) {
   const stamp = (m) => { const d = new Date(fromYmd(o.s.date).getTime() + m * 60000); return `${ymd(d).replace(/-/g, "")}T${pad(d.getHours())}${pad(d.getMinutes())}00`; };
@@ -274,7 +278,7 @@ $("search").addEventListener("submit", async (e) => {
   const zip = $("zip").value.trim();
   S.radius = Number($("radius").value);
   if (!/^\d{5}$/.test(zip)) { $("msg").textContent = "Enter a 5-digit ZIP code."; $("zip").focus(); return; }
-  try { const p = await zipToLatLng(zip); store.set("zip", zip); store.set("radius", S.radius); search({ ...p, zip }); }
+  try { const p = await zipToLatLng(zip); store.set("zip", zip); (window.rrTrack || (() => {}))("search/" + zip.slice(0, 3)); store.set("radius", S.radius); search({ ...p, zip }); }
   catch { $("msg").textContent = `Couldn't find ZIP ${zip}.`; }
 });
 $("locate").addEventListener("click", () => {
@@ -293,6 +297,8 @@ document.addEventListener("click", (e) => {
   else if (b.dataset.type) { const t = b.dataset.type; S.types.has(t) ? S.types.delete(t) : S.types.add(t); if (!S.types.size) S.types.add(t); store.set("types", [...S.types]); render(); }
   else if (b.dataset.focus) { e.preventDefault(); S.focus = b.dataset.focus; S.tab = "S"; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
   else if (b.id === "clearFocus") { S.focus = null; render(); }
+  else if (b.dataset.fav) { const id = b.dataset.fav; S.favs.has(id) ? S.favs.delete(id) : S.favs.add(id); store.set("favs", [...S.favs]); if (S.onlyFav && !S.favs.size) S.onlyFav = false; render(); }
+  else if (b.id === "favChip") { if (!S.favs.size) { S.tab = "R"; renderTabs(); $("msg").textContent = ""; alertFav(); return; } S.onlyFav = !S.onlyFav; S.focus = null; render(); }
   else if (b.dataset.nav) {
     if (b.dataset.nav === "home") { location.href = location.pathname; return; }
     if ($("results").hidden) { $("zip").focus(); $("msg").textContent = "Enter your ZIP code first."; return; }
@@ -303,7 +309,7 @@ document.addEventListener("click", (e) => {
   else if (b.id === "tabS" || b.id === "tabR") { S.tab = b.id.slice(3); renderTabs(); }
 });
 document.getElementById("venue").addEventListener("click", (e) => { const b = e.target.closest("button[data-venue]"); if (!b) return; S.venue = b.dataset.venue; store.set("venue", S.venue); S.focus = null; render(); });
-if (CFG.repo && !/YOUR-GITHUB/.test(CFG.repo)) $("repoLink").href = `https://github.com/${CFG.repo}/issues`;
+if (CFG.repo && !/YOUR-GITHUB/.test(CFG.repo)) { $("repoLink").href = `https://github.com/${CFG.repo}/issues/new/choose`; $("coachLink").href = `https://github.com/${CFG.repo}/issues/new?template=coach-listing.yml`; $("coachLink").hidden = false; }
 
 /* ---------- start ---------- */
 const qs = new URLSearchParams(location.search);

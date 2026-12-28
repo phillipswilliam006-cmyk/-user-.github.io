@@ -226,3 +226,28 @@ main{padding-top:20px;padding-bottom:56px}
 footer{border-top:1px solid var(--line);background:rgba(22,23,26,.9);padding:26px 0 34px;font-size:14px;color:var(--dim)}
 footer p{margin:0 0 6px;max-width:85ch}
 footer b{color:var(--mute)}
+
+/* ---------- favorites ---------- */
+.star{border:0;background:none;color:var(--dim);font-size:22px;line-height:1;padding:4px 6px;min-width:40px;min-height:40px}
+.star[aria-pressed=true]{color:#f4c542}
+.favchip[aria-pressed=false]{opacity:.6}
+
+/* ---------- generated pages (rink pages, area pages, directory) ---------- */
+.topnav a{color:var(--mute);text-decoration:none;font:400 22px "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px 6px;border-bottom:2px solid transparent}
+.topnav a:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.staticmain{padding-top:26px;padding-bottom:56px;max-width:880px}
+.crumbs{color:var(--dim);font-size:14px;margin:0 0 6px}.crumbs a{color:var(--mute)}
+.pagetitle{font:300 clamp(38px,6vw,64px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 8px}
+.lead{color:var(--mute);font-size:17px;margin:0 0 16px}
+.top-acts{margin:0 0 18px}
+.dayhead{font:800 22px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;margin:26px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+a.plain{color:inherit;text-decoration:none}a.plain:hover{text-decoration:underline}
+.areanav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.areanav a{border:1px solid var(--line2);padding:6px 12px;color:var(--ink);text-decoration:none;font:600 15px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.areanav a:hover{border-color:#fff}
+.subscribe{margin:30px 0 0;padding:18px;background:var(--panel);border-left:4px solid var(--blue)}
+.subscribe .acts{margin-top:10px}
+.rinklinks{list-style:none;padding:0;margin:0;columns:2 280px;column-gap:28px}
+.rinklinks li{break-inside:avoid;padding:6px 0;border-bottom:1px solid var(--line)}
+.rinklinks a{color:var(--ink);font-weight:600;text-decoration:none}.rinklinks a:hover{text-decoration:underline}
+.rinklinks span{display:block;color:var(--dim);font-size:13px}
