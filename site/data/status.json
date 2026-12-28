@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-28T19:52:30.826Z",
+ "generatedAt": "2026-12-28T20:08:57.925Z",
  "rinks": {
   "skatequest": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-28T19:52:30.826Z",
+   "lastAttempt": "2026-12-28T20:08:57.925Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T19:52:30.826Z",
+   "lastSuccess": "2026-12-28T20:08:57.925Z",
    "count": 175,
    "fetched": 437
   },
   "capitals": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-28T19:52:30.826Z",
+   "lastAttempt": "2026-12-28T20:08:57.925Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T19:52:30.826Z",
+   "lastSuccess": "2026-12-28T20:08:57.925Z",
    "count": 0,
    "fetched": 679
   },
   "ashburn": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-28T19:52:30.826Z",
+   "lastAttempt": "2026-12-28T20:08:57.925Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T19:52:30.826Z",
+   "lastSuccess": "2026-12-28T20:08:57.925Z",
    "count": 9,
    "fetched": 735
   },
@@ -99,7 +99,7 @@
   },
   "nga-sculpture-garden": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T19:52:30.826Z",
+   "lastAttempt": "2026-12-28T20:08:57.925Z",
    "state": "error",
    "error": "robots.txt disallows /icerink"
   },
@@ -149,7 +149,7 @@
   },
   "silver-spring-veterans-plaza": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T19:52:30.826Z",
+   "lastAttempt": "2026-12-28T20:08:57.925Z",
    "state": "error",
    "error": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.silverspringiceskating.com/\nCall log:\n  - navigating to \"https://www.silverspringiceskating.com/\", waiting until \"domcontentloaded\"\n"
   }
