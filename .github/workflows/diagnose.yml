@@ -1,0 +1,15 @@
+name: Diagnose a DaySmart rink (temporary)
+on:
+  workflow_dispatch:
+    inputs:
+      company:
+        default: capitals
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node scripts/daysmart-types.mjs ${{ inputs.company }}
