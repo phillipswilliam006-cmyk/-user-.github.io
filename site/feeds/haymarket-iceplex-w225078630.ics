@@ -1,0 +1,868 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rink Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Haymarket IcePlex · Rink Radar
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261228-1330-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261228T133000
+DTEND;TZID=America/New_York:20261228T145000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261228-1400-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261228T140000
+DTEND;TZID=America/New_York:20261228T154000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skating. Confirm with the rink before you go. https://a
+ pps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on
+  Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261228-1530-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261228T153000
+DTEND;TZID=America/New_York:20261228T165000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261228-1550-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261228T155000
+DTEND;TZID=America/New_York:20261228T165000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261228-1650-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261228T165000
+DTEND;TZID=America/New_York:20261228T175000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261228-1700-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261228T170000
+DTEND;TZID=America/New_York:20261228T182000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261228-1800-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T193000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate Session. Confirm with the rink before you go. htt
+ ps://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261228-1830-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T195000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261229-1330-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261229T133000
+DTEND;TZID=America/New_York:20261229T145000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261229-1400-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261229T140000
+DTEND;TZID=America/New_York:20261229T154000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skating. Confirm with the rink before you go. https://a
+ pps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on
+  Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261229-1530-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261229T153000
+DTEND;TZID=America/New_York:20261229T165000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261229-1550-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261229T155000
+DTEND;TZID=America/New_York:20261229T165000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261229-1650-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261229T165000
+DTEND;TZID=America/New_York:20261229T175000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261229-1700-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T182000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261229-1800-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T195000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261229-1830-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T195000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261230-1330-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261230T133000
+DTEND;TZID=America/New_York:20261230T145000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261230-1400-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T154000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skating. Confirm with the rink before you go. https://a
+ pps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on
+  Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261230-1530-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261230T153000
+DTEND;TZID=America/New_York:20261230T165000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261230-1550-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261230T155000
+DTEND;TZID=America/New_York:20261230T165000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261230-1650-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261230T165000
+DTEND;TZID=America/New_York:20261230T175000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261230-1700-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T182000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261230-1800-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T195000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate Session. Confirm with the rink before you go. htt
+ ps://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261231-1000-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T115000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261231-1200-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261231T120000
+DTEND;TZID=America/New_York:20261231T133000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261231-1230-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261231T123000
+DTEND;TZID=America/New_York:20261231T135000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1330-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T133000
+DTEND;TZID=America/New_York:20270101T145000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1400-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T140000
+DTEND;TZID=America/New_York:20270101T154000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1530-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T153000
+DTEND;TZID=America/New_York:20270101T165000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1550-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T155000
+DTEND;TZID=America/New_York:20270101T165000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Frestyle. Confirm with the rink before you go. https://apps.da
+ ysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink 
+ Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1650-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T165000
+DTEND;TZID=America/New_York:20270101T175000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1700-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T182000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1800-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T192000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skating. Confirm with the rink before you go. https://a
+ pps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on
+  Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1830-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T183000
+DTEND;TZID=America/New_York:20270101T195000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1930-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T193000
+DTEND;TZID=America/New_York:20270101T210000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skating. Confirm with the rink before you go. https://a
+ pps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on
+  Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1030-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T103000
+DTEND;TZID=America/New_York:20270102T115000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1100-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T110000
+DTEND;TZID=America/New_York:20270102T124000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1200-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T120000
+DTEND;TZID=America/New_York:20270102T132000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1250-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T125000
+DTEND;TZID=America/New_York:20270102T135000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1330-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T133000
+DTEND;TZID=America/New_York:20270102T145000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1350-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T135000
+DTEND;TZID=America/New_York:20270102T145000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1500-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T163000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skating. Confirm with the rink before you go. https://a
+ pps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on
+  Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1500-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T162000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1630-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T163000
+DTEND;TZID=America/New_York:20270102T175000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1645-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T164500
+DTEND;TZID=America/New_York:20270102T174500
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1800-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T180000
+DTEND;TZID=America/New_York:20270102T193000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1800-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T180000
+DTEND;TZID=America/New_York:20270102T192000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:12U Stick and Shoot. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270103-1030-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270103T103000
+DTEND;TZID=America/New_York:20270103T115000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270103-1100-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T124000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skating. Confirm with the rink before you go. https://a
+ pps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on
+  Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270103-1200-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270103T120000
+DTEND;TZID=America/New_York:20270103T132000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270103-1250-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270103T125000
+DTEND;TZID=America/New_York:20270103T135000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270103-1350-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270103T135000
+DTEND;TZID=America/New_York:20270103T145000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270103-1500-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T165000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270104-1530-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270104T153000
+DTEND;TZID=America/New_York:20270104T165000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270104-1530-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270104T153000
+DTEND;TZID=America/New_York:20270104T163000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270104-1630-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270104T163000
+DTEND;TZID=America/New_York:20270104T180000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate Session. Confirm with the rink before you go. htt
+ ps://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270108-1530-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270108T153000
+DTEND;TZID=America/New_York:20270108T165000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270108-1540-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270108T154000
+DTEND;TZID=America/New_York:20270108T164000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Frestyle. Confirm with the rink before you go. https://apps.da
+ ysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink 
+ Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270108-1640-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270108T164000
+DTEND;TZID=America/New_York:20270108T175000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270108-1700-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270108T170000
+DTEND;TZID=America/New_York:20270108T182000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270108-1930-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270108T193000
+DTEND;TZID=America/New_York:20270108T205000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270109-1100-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270109T110000
+DTEND;TZID=America/New_York:20270109T124000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270109-1250-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270109T125000
+DTEND;TZID=America/New_York:20270109T135000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270109-1350-freestyle@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270109T135000
+DTEND;TZID=America/New_York:20270109T145000
+SUMMARY:Freestyle · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
+ aysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on Rink
+  Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270109-1800-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270109T180000
+DTEND;TZID=America/New_York:20270109T193000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270110-1530-skate@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270110T153000
+DTEND;TZID=America/New_York:20270110T170000
+SUMMARY:Public Skate · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+END:VCALENDAR

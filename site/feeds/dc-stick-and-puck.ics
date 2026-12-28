@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:cabin-john-20261228-0715-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261228T071500
 DTEND;TZID=America/New_York:20261228T084500
 SUMMARY:Stick & Puck · Cabin John Ice Rink
@@ -24,7 +24,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261228-1115-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261228T111500
 DTEND;TZID=America/New_York:20261228T121500
 SUMMARY:Stick & Puck · Cabin John Ice Rink
@@ -38,7 +38,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261228-1200-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T140000
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -51,8 +51,21 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
  ime-ice-schedules
 END:VEVENT
 BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261228-1330-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261228T133000
+DTEND;TZID=America/New_York:20261228T145000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
 UID:rockville-20261228-1400-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261228T140000
 DTEND;TZID=America/New_York:20261228T154500
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -66,7 +79,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261228-1445-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261228T144500
 DTEND;TZID=America/New_York:20261228T161500
 SUMMARY:Stick & Puck · Cabin John Ice Rink
@@ -79,8 +92,21 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
  cabin-john-ice-rink/schedules-info/hockey/
 END:VEVENT
 BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261228-1530-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261228T153000
+DTEND;TZID=America/New_York:20261228T165000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
 UID:skatequest-20261228-1540-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261228T154000
 DTEND;TZID=America/New_York:20261228T170000
 SUMMARY:Stick & Puck · SkateQuest
@@ -93,7 +119,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261228-1600-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261228T160000
 DTEND;TZID=America/New_York:20261228T174500
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -106,8 +132,34 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
  ime-ice-schedules
 END:VEVENT
 BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261228-1700-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261228T170000
+DTEND;TZID=America/New_York:20261228T182000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261228-1830-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261228T183000
+DTEND;TZID=America/New_York:20261228T195000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
 UID:cabin-john-20261228-1845-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261228T184500
 DTEND;TZID=America/New_York:20261228T194500
 SUMMARY:Stick & Puck · Cabin John Ice Rink
@@ -121,7 +173,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261229-0715-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261229T071500
 DTEND;TZID=America/New_York:20261229T084500
 SUMMARY:Stick & Puck · Cabin John Ice Rink
@@ -135,7 +187,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261229-1115-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261229T111500
 DTEND;TZID=America/New_York:20261229T121500
 SUMMARY:Stick & Puck · Cabin John Ice Rink
@@ -148,8 +200,21 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
  cabin-john-ice-rink/schedules-info/hockey/
 END:VEVENT
 BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261229-1330-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261229T133000
+DTEND;TZID=America/New_York:20261229T145000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
 UID:rockville-20261229-1400-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261229T140000
 DTEND;TZID=America/New_York:20261229T154500
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -163,7 +228,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261229-1415-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261229T141500
 DTEND;TZID=America/New_York:20261229T160000
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -177,7 +242,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261229-1445-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261229T144500
 DTEND;TZID=America/New_York:20261229T161500
 SUMMARY:Stick & Puck · Cabin John Ice Rink
@@ -190,8 +255,21 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
  cabin-john-ice-rink/schedules-info/hockey/
 END:VEVENT
 BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261229-1530-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261229T153000
+DTEND;TZID=America/New_York:20261229T165000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
 UID:skatequest-20261229-1540-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261229T154000
 DTEND;TZID=America/New_York:20261229T170000
 SUMMARY:Stick & Puck · SkateQuest
@@ -203,8 +281,34 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
  r
 END:VEVENT
 BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261229-1700-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T182000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261229-1830-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T195000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
 UID:cabin-john-20261229-1845-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261229T184500
 DTEND;TZID=America/New_York:20261229T194500
 SUMMARY:Stick & Puck · Cabin John Ice Rink
@@ -218,7 +322,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261230-0715-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261230T071500
 DTEND;TZID=America/New_York:20261230T084500
 SUMMARY:Stick & Puck · Cabin John Ice Rink
@@ -232,7 +336,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261230-1100-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261230T110000
 DTEND;TZID=America/New_York:20261230T124500
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -246,7 +350,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261230-1115-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261230T111500
 DTEND;TZID=America/New_York:20261230T121500
 SUMMARY:Stick & Puck · Cabin John Ice Rink
@@ -260,7 +364,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261230-1300-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261230T130000
 DTEND;TZID=America/New_York:20261230T144500
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -273,8 +377,21 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
  ime-ice-schedules
 END:VEVENT
 BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261230-1330-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261230T133000
+DTEND;TZID=America/New_York:20261230T145000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
 UID:cabin-john-20261230-1445-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261230T144500
 DTEND;TZID=America/New_York:20261230T161500
 SUMMARY:Stick & Puck · Cabin John Ice Rink
@@ -287,8 +404,21 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
  cabin-john-ice-rink/schedules-info/hockey/
 END:VEVENT
 BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261230-1530-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261230T153000
+DTEND;TZID=America/New_York:20261230T165000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
 UID:skatequest-20261230-1540-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261230T154000
 DTEND;TZID=America/New_York:20261230T170000
 SUMMARY:Stick & Puck · SkateQuest
@@ -300,8 +430,21 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
  r
 END:VEVENT
 BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261230-1700-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T182000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
 UID:cabin-john-20261230-1845-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261230T184500
 DTEND;TZID=America/New_York:20261230T194500
 SUMMARY:Stick & Puck · Cabin John Ice Rink
@@ -315,7 +458,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:skatequest-20261231-0850-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261231T085000
 DTEND;TZID=America/New_York:20261231T102000
 SUMMARY:Stick & Puck · SkateQuest
@@ -327,8 +470,21 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
  r
 END:VEVENT
 BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261231-1000-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T115000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
 UID:rockville-20261231-1215-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261231T121500
 DTEND;TZID=America/New_York:20261231T140000
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -341,8 +497,21 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
  ime-ice-schedules
 END:VEVENT
 BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20261231-1230-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20261231T123000
+DTEND;TZID=America/New_York:20261231T135000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
 UID:rockville-20261231-1415-snp@rinkradar
-DTSTAMP:20261228T203550Z
+DTSTAMP:20261228T210817Z
 DTSTART;TZID=America/New_York:20261231T141500
 DTEND;TZID=America/New_York:20261231T160000
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -353,5 +522,174 @@ DESCRIPTION:Stick Time · $18.00. Confirm with the rink before you go. http
  /Rink-Radar/
 URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
  ime-ice-schedules
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1330-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T133000
+DTEND;TZID=America/New_York:20270101T145000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1530-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T153000
+DTEND;TZID=America/New_York:20270101T165000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1700-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T170000
+DTEND;TZID=America/New_York:20270101T182000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270101-1830-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270101T183000
+DTEND;TZID=America/New_York:20270101T195000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1030-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T103000
+DTEND;TZID=America/New_York:20270102T115000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1200-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T120000
+DTEND;TZID=America/New_York:20270102T132000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1330-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T133000
+DTEND;TZID=America/New_York:20270102T145000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1500-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T162000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1630-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T163000
+DTEND;TZID=America/New_York:20270102T175000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270102-1800-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270102T180000
+DTEND;TZID=America/New_York:20270102T192000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:12U Stick and Shoot. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270103-1030-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270103T103000
+DTEND;TZID=America/New_York:20270103T115000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270103-1200-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270103T120000
+DTEND;TZID=America/New_York:20270103T132000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick and Shoot. Confirm with the rink before you go. https://
+ apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-iceplex-w225078630-20270104-1530-snp@rinkradar
+DTSTAMP:20261228T210817Z
+DTSTART;TZID=America/New_York:20270104T153000
+DTEND;TZID=America/New_York:20270104T165000
+SUMMARY:Stick & Puck · Haymarket IcePlex
+LOCATION:Haymarket IcePlex\, 15155 Washington Street\, Haymarket\, VA
+DESCRIPTION:Stick n Shoot. Confirm with the rink before you go. https://ap
+ ps.daysmartrecreation.com/dash/x/#/online/haymarketice/calendar Found on 
+ Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
+ dar
 END:VEVENT
 END:VCALENDAR
