@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:haymarket-20261228-1630-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T163000
 DTEND;TZID=America/New_York:20261228T180000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -23,7 +23,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20261231-0900-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T113000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -37,7 +37,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270101-1530-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T153000
 DTEND;TZID=America/New_York:20270101T165000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -51,7 +51,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270101-1930-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T193000
 DTEND;TZID=America/New_York:20270101T205000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -65,7 +65,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270102-1100-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T110000
 DTEND;TZID=America/New_York:20270102T123000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -79,7 +79,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270102-1800-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T180000
 DTEND;TZID=America/New_York:20270102T193000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -93,7 +93,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270103-1530-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270103T153000
 DTEND;TZID=America/New_York:20270103T170000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -107,7 +107,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270104-1630-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270104T163000
 DTEND;TZID=America/New_York:20270104T180000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -121,7 +121,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270107-0900-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T113000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -135,7 +135,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270108-1530-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270108T153000
 DTEND;TZID=America/New_York:20270108T165000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -149,7 +149,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270108-1930-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270108T193000
 DTEND;TZID=America/New_York:20270108T205000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -163,7 +163,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270109-1100-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270109T110000
 DTEND;TZID=America/New_York:20270109T123000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -177,7 +177,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270109-1800-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270109T180000
 DTEND;TZID=America/New_York:20270109T193000
 SUMMARY:Public Skate · Haymarket Iceplex

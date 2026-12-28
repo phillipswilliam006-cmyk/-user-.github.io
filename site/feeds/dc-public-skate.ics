@@ -8,8 +8,21 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:capitals-20261228-0840-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T084000
+DTEND;TZID=America/New_York:20261228T095000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Arlington County Senior Skate. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:cabin-john-20261228-0900-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T110000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -24,7 +37,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:wheaton-20261228-1130-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T113000
 DTEND;TZID=America/New_York:20261228T124500
 SUMMARY:Public Skate · Wheaton Ice Arena
@@ -38,7 +51,7 @@ URL:https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedul
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20261228-1200-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T154500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -50,7 +63,7 @@ URL:https://www.fairfaxicearena.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261228-1200-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T140000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -64,7 +77,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261228-1230-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T123000
 DTEND;TZID=America/New_York:20261228T143000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -79,7 +92,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:skatequest-20261228-1230-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T123000
 DTEND;TZID=America/New_York:20261228T143000
 SUMMARY:Public Skate · SkateQuest
@@ -92,7 +105,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261228-1400-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T140000
 DTEND;TZID=America/New_York:20261228T160000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -106,7 +119,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20261228-1400-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T140000
 DTEND;TZID=America/New_York:20261228T154000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -119,7 +132,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261228-1630-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T163000
 DTEND;TZID=America/New_York:20261228T183000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -134,7 +147,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20261228-1630-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T163000
 DTEND;TZID=America/New_York:20261228T180000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -147,8 +160,20 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
  le
 END:VEVENT
 BEGIN:VEVENT
+UID:capitals-20261228-1740-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T174000
+DTEND;TZID=America/New_York:20261228T184000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Dec. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20261228-1800-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T180000
 DTEND;TZID=America/New_York:20261228T193000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -161,7 +186,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20261228-1930-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261228T193000
 DTEND;TZID=America/New_York:20261228T223000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -174,7 +199,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261229-0900-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T110000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -189,7 +214,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261229-1100-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261229T110000
 DTEND;TZID=America/New_York:20261229T140000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -203,7 +228,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:wheaton-20261229-1130-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261229T113000
 DTEND;TZID=America/New_York:20261229T124500
 SUMMARY:Public Skate · Wheaton Ice Arena
@@ -217,7 +242,7 @@ URL:https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedul
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261229-1230-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261229T123000
 DTEND;TZID=America/New_York:20261229T143000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -232,7 +257,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:skatequest-20261229-1230-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261229T123000
 DTEND;TZID=America/New_York:20261229T143000
 SUMMARY:Public Skate · SkateQuest
@@ -245,7 +270,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20261229-1400-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261229T140000
 DTEND;TZID=America/New_York:20261229T154000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -258,7 +283,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261229-1630-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261229T163000
 DTEND;TZID=America/New_York:20261229T183000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -272,8 +297,21 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
  cabin-john-ice-rink/schedules-info/public-sessions/
 END:VEVENT
 BEGIN:VEVENT
+UID:capitals-20261229-1730-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T183000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Afternoon Dec. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20261229-1800-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T195000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -285,8 +323,21 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
  dar
 END:VEVENT
 BEGIN:VEVENT
+UID:ashburn-20261229-1920-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T192000
+DTEND;TZID=America/New_York:20261229T204000
+SUMMARY:Public Skate · Ashburn Ice House
+LOCATION:Ashburn Ice House\, 21595 Smith Switch Rd\, Ashburn\, VA
+DESCRIPTION:Adult Skate (18+ Skaters ONLY). Confirm with the rink before y
+ ou go. https://apps.daysmartrecreation.com/dash/x/#/online/ashburn/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/ashburn/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:fairfax-20261229-1930-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261229T193000
 DTEND;TZID=America/New_York:20261229T223000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -299,7 +350,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261229-2030-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261229T203000
 DTEND;TZID=America/New_York:20261229T220000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -314,7 +365,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261230-0900-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T110000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -329,7 +380,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:herbert-wells-20261230-1200-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T140000
 SUMMARY:Public Skate · Herbert Wells Ice Rink
@@ -343,7 +394,7 @@ URL:https://www.pgparks.com/?p=1625
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261230-1230-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261230T123000
 DTEND;TZID=America/New_York:20261230T143000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -358,7 +409,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:skatequest-20261230-1230-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261230T123000
 DTEND;TZID=America/New_York:20261230T143000
 SUMMARY:Public Skate · SkateQuest
@@ -371,7 +422,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261230-1400-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261230T140000
 DTEND;TZID=America/New_York:20261230T160000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -385,7 +436,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20261230-1400-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261230T140000
 DTEND;TZID=America/New_York:20261230T154000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -398,7 +449,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261230-1630-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261230T163000
 DTEND;TZID=America/New_York:20261230T183000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -412,8 +463,20 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
  cabin-john-ice-rink/schedules-info/public-sessions/
 END:VEVENT
 BEGIN:VEVENT
+UID:capitals-20261230-1740-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T174000
+DTEND;TZID=America/New_York:20261230T184000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Dec. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20261230-1800-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T195000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -425,8 +488,21 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
  dar
 END:VEVENT
 BEGIN:VEVENT
+UID:ashburn-20261230-1920-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T192000
+DTEND;TZID=America/New_York:20261230T204000
+SUMMARY:Public Skate · Ashburn Ice House
+LOCATION:Ashburn Ice House\, 21595 Smith Switch Rd\, Ashburn\, VA
+DESCRIPTION:Adult Skate (18+ Skaters ONLY). Confirm with the rink before y
+ ou go. https://apps.daysmartrecreation.com/dash/x/#/online/ashburn/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/ashburn/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:fairfax-20261230-1930-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261230T193000
 DTEND;TZID=America/New_York:20261230T223000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -439,7 +515,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261231-0900-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T110000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -454,7 +530,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20261231-0900-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T113000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -468,7 +544,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:wheaton-20261231-1200-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T140000
 SUMMARY:Public Skate · Wheaton Ice Arena
@@ -482,7 +558,7 @@ URL:https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedul
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20261231-1200-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T133000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -495,7 +571,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261231-1230-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261231T123000
 DTEND;TZID=America/New_York:20261231T143000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -510,7 +586,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:skatequest-20261231-1230-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261231T123000
 DTEND;TZID=America/New_York:20261231T143000
 SUMMARY:Public Skate · SkateQuest
@@ -523,7 +599,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261231-1400-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261231T140000
 DTEND;TZID=America/New_York:20261231T160000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -537,7 +613,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20261231-1630-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T183000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -551,8 +627,20 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
  cabin-john-ice-rink/schedules-info/public-sessions/
 END:VEVENT
 BEGIN:VEVENT
+UID:capitals-20261231-1710-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T171000
+DTEND;TZID=America/New_York:20261231T181000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Dec. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:cabin-john-20270101-1230-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T123000
 DTEND;TZID=America/New_York:20270101T143000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -566,8 +654,21 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
  cabin-john-ice-rink/schedules-info/public-sessions/
 END:VEVENT
 BEGIN:VEVENT
+UID:capitals-20270101-1400-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T140000
+DTEND;TZID=America/New_York:20270101T152000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Mid Week PM Daytime. Confirm with the rink before
+  you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/cal
+ endar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20270101-1400-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T140000
 DTEND;TZID=America/New_York:20270101T154000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -580,7 +681,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:herbert-wells-20270101-1500-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T150000
 DTEND;TZID=America/New_York:20270101T170000
 SUMMARY:Public Skate · Herbert Wells Ice Rink
@@ -594,7 +695,7 @@ URL:https://www.pgparks.com/?p=1625
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270101-1530-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T153000
 DTEND;TZID=America/New_York:20270101T165000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -608,7 +709,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20270101-1630-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T163000
 DTEND;TZID=America/New_York:20270101T183000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -622,8 +723,20 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
  cabin-john-ice-rink/schedules-info/public-sessions/
 END:VEVENT
 BEGIN:VEVENT
+UID:capitals-20270101-1730-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T173000
+DTEND;TZID=America/New_York:20270101T183000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Jan. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20270101-1800-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T180000
 DTEND;TZID=America/New_York:20270101T192000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -636,7 +749,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270101-1930-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T193000
 DTEND;TZID=America/New_York:20270101T223000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -649,7 +762,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270101-1930-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T193000
 DTEND;TZID=America/New_York:20270101T205000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -663,7 +776,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20270101-1930-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T193000
 DTEND;TZID=America/New_York:20270101T210000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -676,7 +789,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20270101-2000-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T200000
 DTEND;TZID=America/New_York:20270101T220000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -690,8 +803,21 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
  cabin-john-ice-rink/schedules-info/public-sessions/
 END:VEVENT
 BEGIN:VEVENT
+UID:ashburn-20270101-2010-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T201000
+DTEND;TZID=America/New_York:20270101T211000
+SUMMARY:Public Skate · Ashburn Ice House
+LOCATION:Ashburn Ice House\, 21595 Smith Switch Rd\, Ashburn\, VA
+DESCRIPTION:Adult Skate (18+ Skaters ONLY). Confirm with the rink before y
+ ou go. https://apps.daysmartrecreation.com/dash/x/#/online/ashburn/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/ashburn/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:herbert-wells-20270101-2130-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270101T213000
 DTEND;TZID=America/New_York:20270101T233000
 SUMMARY:Public Skate · Herbert Wells Ice Rink
@@ -705,7 +831,7 @@ URL:https://www.pgparks.com/?p=1625
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20270102-0900-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T110000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -720,7 +846,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270102-1100-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T110000
 DTEND;TZID=America/New_York:20270102T123000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -734,7 +860,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20270102-1100-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T110000
 DTEND;TZID=America/New_York:20270102T124000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -746,8 +872,21 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
  dar
 END:VEVENT
 BEGIN:VEVENT
+UID:capitals-20270102-1150-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T115000
+DTEND;TZID=America/New_York:20270102T125000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Afternoon Jan. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:cabin-john-20270102-1230-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T123000
 DTEND;TZID=America/New_York:20270102T143000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -762,7 +901,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:skatequest-20270102-1310-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T131000
 DTEND;TZID=America/New_York:20270102T150000
 SUMMARY:Public Skate · SkateQuest
@@ -775,7 +914,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20270102-1500-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T163000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -788,7 +927,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20270102-1630-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T183000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -803,7 +942,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270102-1800-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T180000
 DTEND;TZID=America/New_York:20270102T193000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -817,7 +956,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20270102-1800-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T180000
 DTEND;TZID=America/New_York:20270102T193000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -830,7 +969,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:skatequest-20270102-1810-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T181000
 DTEND;TZID=America/New_York:20270102T200000
 SUMMARY:Public Skate · SkateQuest
@@ -842,8 +981,20 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
  r
 END:VEVENT
 BEGIN:VEVENT
+UID:capitals-20270102-1930-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T193000
+DTEND;TZID=America/New_York:20270102T203000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Jan. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:fairfax-20270102-1930-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T193000
 DTEND;TZID=America/New_York:20270102T223000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -856,7 +1007,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-john-20270102-2000-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T220000
 SUMMARY:Public Skate · Cabin John Ice Rink
@@ -871,7 +1022,7 @@ URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20270103-1100-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T124000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -883,8 +1034,21 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
  dar
 END:VEVENT
 BEGIN:VEVENT
+UID:capitals-20270103-1500-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T160000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Afternoon Jan. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20270103-1500-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270103T150000
 DTEND;TZID=America/New_York:20270103T165000
 SUMMARY:Public Skate · Haymarket IcePlex
@@ -897,7 +1061,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haymarketice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:skatequest-20270103-1510-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270103T151000
 DTEND;TZID=America/New_York:20270103T171000
 SUMMARY:Public Skate · SkateQuest
@@ -910,7 +1074,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-20270103-1530-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270103T153000
 DTEND;TZID=America/New_York:20270103T170000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -923,8 +1087,21 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
  le
 END:VEVENT
 BEGIN:VEVENT
+UID:capitals-20270104-0840-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T084000
+DTEND;TZID=America/New_York:20270104T095000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Arlington County Senior Skate. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:fairfax-20270104-1115-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270104T111500
 DTEND;TZID=America/New_York:20270104T131500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -935,8 +1112,21 @@ DESCRIPTION:Public Skate · $10.25 general admission. Confirm with the rink
 URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
+UID:capitals-20270104-1400-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T140000
+DTEND;TZID=America/New_York:20270104T152000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Mid Week PM Daytime. Confirm with the rink before
+  you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/cal
+ endar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:haymarket-20270104-1630-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270104T163000
 DTEND;TZID=America/New_York:20270104T180000
 SUMMARY:Public Skate · Haymarket Iceplex
@@ -950,7 +1140,7 @@ URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
 END:VEVENT
 BEGIN:VEVENT
 UID:haymarket-iceplex-w225078630-20270104-1630-skate@rinkradar
-DTSTAMP:20261228T210817Z
+DTSTAMP:20261228T212721Z
 DTSTART;TZID=America/New_York:20270104T163000
 DTEND;TZID=America/New_York:20270104T180000
 SUMMARY:Public Skate · Haymarket IcePlex

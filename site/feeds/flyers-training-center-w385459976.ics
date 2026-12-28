@@ -1,0 +1,812 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rink Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flyers Training Center · Rink Radar
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261228-1200-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T133000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate December 2026. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261228-1330-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T133000
+DTEND;TZID=America/New_York:20261228T150000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate December 2026. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261228-1500-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T150000
+DTEND;TZID=America/New_York:20261228T163000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate December 2026. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261228-1800-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T190000
+SUMMARY:Stick & Puck · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Stick Time 17yr & under-December 2026. Confirm with the rink b
+ efore you go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/
+ calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261229-1200-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T133000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate December 2026. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261229-1330-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T133000
+DTEND;TZID=America/New_York:20261229T150000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate December 2026. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261229-1510-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T151000
+DTEND;TZID=America/New_York:20261229T164000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate December 2026. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261229-1650-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T165000
+DTEND;TZID=America/New_York:20261229T175000
+SUMMARY:Freestyle · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Freestyle December 2026. Confirm with the rink before you go. 
+ https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Found
+  on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261229-1800-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T190000
+SUMMARY:Stick & Puck · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Stick Time 17yr & under-December 2026. Confirm with the rink b
+ efore you go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/
+ calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261229-1830-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T193000
+SUMMARY:Pickup Hockey · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:18+ Open Hockey December 2026. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261230-1200-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T133000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate December 2026. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261230-1330-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T133000
+DTEND;TZID=America/New_York:20261230T150000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate December 2026. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261230-1330-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T133000
+DTEND;TZID=America/New_York:20261230T143000
+SUMMARY:Pickup Hockey · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:18+ Open Hockey December 2026. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261230-1440-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T144000
+DTEND;TZID=America/New_York:20261230T154000
+SUMMARY:Freestyle · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Freestyle December 2026. Confirm with the rink before you go. 
+ https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Found
+  on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261230-1510-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T151000
+DTEND;TZID=America/New_York:20261230T164000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate December 2026. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261230-1830-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T183000
+DTEND;TZID=America/New_York:20261230T193000
+SUMMARY:Pickup Hockey · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:18+ Open Hockey December 2026. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261230-1840-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T184000
+DTEND;TZID=America/New_York:20261230T194000
+SUMMARY:Stick & Puck · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Stick Time 17yr & under-December 2026. Confirm with the rink b
+ efore you go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/
+ calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261231-1500-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T150000
+DTEND;TZID=America/New_York:20261231T160000
+SUMMARY:Stick & Puck · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Stick Time 17yr & under-December 2026. Confirm with the rink b
+ efore you go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/
+ calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20261231-1730-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T183000
+SUMMARY:Stick & Puck · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Stick Time 17yr & under-December 2026. Confirm with the rink b
+ efore you go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/
+ calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270101-1200-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T133000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270101-1330-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T133000
+DTEND;TZID=America/New_York:20270101T150000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270101-1510-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T151000
+DTEND;TZID=America/New_York:20270101T164000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270101-1600-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T160000
+DTEND;TZID=America/New_York:20270101T170000
+SUMMARY:Stick & Puck · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Stick Time 17yr & under-January 2027. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270101-1715-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T171500
+DTEND;TZID=America/New_York:20270101T181500
+SUMMARY:Freestyle · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Freestyle January 2027. Confirm with the rink before you go. h
+ ttps://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Found 
+ on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270101-1800-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T193000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270102-1200-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T120000
+DTEND;TZID=America/New_York:20270102T133000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270102-1330-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T133000
+DTEND;TZID=America/New_York:20270102T150000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270102-1500-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T163000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270102-1645-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T164500
+DTEND;TZID=America/New_York:20270102T174500
+SUMMARY:Stick & Puck · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Stick Time 17yr & under-January 2027. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270102-2000-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T200000
+DTEND;TZID=America/New_York:20270102T213000
+SUMMARY:Pickup Hockey · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:18+ Open Hockey January 2027. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270102-2010-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T201000
+DTEND;TZID=America/New_York:20270102T214000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270103-0900-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T090000
+DTEND;TZID=America/New_York:20270103T103000
+SUMMARY:Pickup Hockey · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:18+ Open Hockey January 2027. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270103-1045-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T104500
+DTEND;TZID=America/New_York:20270103T114500
+SUMMARY:Freestyle · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Freestyle January 2027. Confirm with the rink before you go. h
+ ttps://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Found 
+ on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270103-1200-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T120000
+DTEND;TZID=America/New_York:20270103T133000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270103-1330-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T133000
+DTEND;TZID=America/New_York:20270103T150000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270103-1500-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T163000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270103-1645-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T164500
+DTEND;TZID=America/New_York:20270103T174500
+SUMMARY:Stick & Puck · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Stick Time 17yr & under-January 2027. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270104-1330-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T133000
+DTEND;TZID=America/New_York:20270104T150000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270104-1330-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T133000
+DTEND;TZID=America/New_York:20270104T143000
+SUMMARY:Pickup Hockey · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:18+ Open Hockey January 2027. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270104-1650-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T165000
+DTEND;TZID=America/New_York:20270104T175000
+SUMMARY:Freestyle · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Freestyle January 2027. Confirm with the rink before you go. h
+ ttps://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Found 
+ on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270104-1800-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T190000
+SUMMARY:Stick & Puck · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Stick Time 17yr & under-January 2027. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270105-1320-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T132000
+DTEND;TZID=America/New_York:20270105T145000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270105-1330-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T133000
+DTEND;TZID=America/New_York:20270105T143000
+SUMMARY:Pickup Hockey · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:18+ Open Hockey January 2027. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270105-1520-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T152000
+DTEND;TZID=America/New_York:20270105T165000
+SUMMARY:Freestyle · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Freestyle January 2027. Confirm with the rink before you go. h
+ ttps://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Found 
+ on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270106-1330-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T133000
+DTEND;TZID=America/New_York:20270106T150000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270106-1330-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T133000
+DTEND;TZID=America/New_York:20270106T143000
+SUMMARY:Pickup Hockey · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:18+ Open Hockey January 2027. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270106-1620-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T162000
+DTEND;TZID=America/New_York:20270106T172000
+SUMMARY:Freestyle · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Freestyle January 2027. Confirm with the rink before you go. h
+ ttps://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Found 
+ on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270107-1330-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T133000
+DTEND;TZID=America/New_York:20270107T150000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270107-1330-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T133000
+DTEND;TZID=America/New_York:20270107T143000
+SUMMARY:Pickup Hockey · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:18+ Open Hockey January 2027. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270107-1520-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T152000
+DTEND;TZID=America/New_York:20270107T165000
+SUMMARY:Freestyle · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Freestyle January 2027. Confirm with the rink before you go. h
+ ttps://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Found 
+ on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270108-1330-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T133000
+DTEND;TZID=America/New_York:20270108T150000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270108-1330-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T133000
+DTEND;TZID=America/New_York:20270108T143000
+SUMMARY:Pickup Hockey · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:18+ Open Hockey January 2027. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270108-1530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T153000
+DTEND;TZID=America/New_York:20270108T170000
+SUMMARY:Freestyle · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Freestyle January 2027. Confirm with the rink before you go. h
+ ttps://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Found 
+ on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270108-2015-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T201500
+DTEND;TZID=America/New_York:20270108T214500
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270109-1200-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270109T120000
+DTEND;TZID=America/New_York:20270109T133000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270109-1330-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270109T133000
+DTEND;TZID=America/New_York:20270109T150000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270109-1500-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270109T150000
+DTEND;TZID=America/New_York:20270109T163000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270109-2010-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270109T201000
+DTEND;TZID=America/New_York:20270109T214000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270109-2010-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270109T201000
+DTEND;TZID=America/New_York:20270109T214000
+SUMMARY:Pickup Hockey · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:18+ Open Hockey January 2027. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270110-0900-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T090000
+DTEND;TZID=America/New_York:20270110T103000
+SUMMARY:Pickup Hockey · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:18+ Open Hockey January 2027. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270110-1045-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T104500
+DTEND;TZID=America/New_York:20270110T114500
+SUMMARY:Freestyle · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Freestyle January 2027. Confirm with the rink before you go. h
+ ttps://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Found 
+ on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270110-1200-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T120000
+DTEND;TZID=America/New_York:20270110T133000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270110-1330-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T133000
+DTEND;TZID=America/New_York:20270110T150000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270110-1345-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T134500
+DTEND;TZID=America/New_York:20270110T144500
+SUMMARY:Stick & Puck · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Stick Time 17yr & under-January 2027. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/flyers/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:flyers-training-center-w385459976-20270110-1500-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T150000
+DTEND;TZID=America/New_York:20270110T163000
+SUMMARY:Public Skate · Flyers Training Center
+LOCATION:Flyers Training Center\, 601 Laurel Oak Road\, Voorhees\, NJ
+DESCRIPTION:Public Skate January 2027. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar Fou
+ nd on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/flyers/calendar
+END:VEVENT
+END:VCALENDAR

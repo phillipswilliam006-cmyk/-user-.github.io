@@ -7,4 +7,2501 @@ X-WR-CALNAME:MedStar Capitals Iceplex · Rink Radar
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:capitals-20261228-0530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T053000
+DTEND;TZID=America/New_York:20261228T060000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-0600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T060000
+DTEND;TZID=America/New_York:20261228T063000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-0630-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T063000
+DTEND;TZID=America/New_York:20261228T070000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-0700-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T070000
+DTEND;TZID=America/New_York:20261228T073000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-0730-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T073000
+DTEND;TZID=America/New_York:20261228T080000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-0800-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T080000
+DTEND;TZID=America/New_York:20261228T083000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-0840-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T084000
+DTEND;TZID=America/New_York:20261228T095000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Arlington County Senior Skate. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-1030-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T103000
+DTEND;TZID=America/New_York:20261228T111000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-1110-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T111000
+DTEND;TZID=America/New_York:20261228T114000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-1140-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T114000
+DTEND;TZID=America/New_York:20261228T121000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-1210-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T121000
+DTEND;TZID=America/New_York:20261228T124000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-1230-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T123000
+DTEND;TZID=America/New_York:20261228T134000
+SUMMARY:Pickup Hockey · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Adult Pickup Hockey (18+)-Afternoon. Confirm with the rink bef
+ ore you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/
+ calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-1530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T153000
+DTEND;TZID=America/New_York:20261228T160000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-1600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T160000
+DTEND;TZID=America/New_York:20261228T163000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-1630-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T163000
+DTEND;TZID=America/New_York:20261228T170000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-1700-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T170000
+DTEND;TZID=America/New_York:20261228T173000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261228-1740-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T174000
+DTEND;TZID=America/New_York:20261228T184000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Dec. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261229-0530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T053000
+DTEND;TZID=America/New_York:20261229T060000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261229-0600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T060000
+DTEND;TZID=America/New_York:20261229T063000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261229-0630-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T063000
+DTEND;TZID=America/New_York:20261229T070000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261229-0700-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T070000
+DTEND;TZID=America/New_York:20261229T073000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261229-0730-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T073000
+DTEND;TZID=America/New_York:20261229T080000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261229-0810-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T081000
+DTEND;TZID=America/New_York:20261229T085000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261229-0850-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T085000
+DTEND;TZID=America/New_York:20261229T092000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261229-1530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T153000
+DTEND;TZID=America/New_York:20261229T160000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261229-1600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T160000
+DTEND;TZID=America/New_York:20261229T163000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261229-1630-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T163000
+DTEND;TZID=America/New_York:20261229T170000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261229-1700-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T172000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261229-1730-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T183000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Afternoon Dec. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-0530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T053000
+DTEND;TZID=America/New_York:20261230T060000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-0600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T060000
+DTEND;TZID=America/New_York:20261230T063000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-0630-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T063000
+DTEND;TZID=America/New_York:20261230T070000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-0700-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T070000
+DTEND;TZID=America/New_York:20261230T073000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-0730-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T073000
+DTEND;TZID=America/New_York:20261230T080000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-0810-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T081000
+DTEND;TZID=America/New_York:20261230T084000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-0840-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T084000
+DTEND;TZID=America/New_York:20261230T091000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-0910-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T091000
+DTEND;TZID=America/New_York:20261230T094000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-1020-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T102000
+DTEND;TZID=America/New_York:20261230T105000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-1050-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T105000
+DTEND;TZID=America/New_York:20261230T112000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-1120-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T112000
+DTEND;TZID=America/New_York:20261230T115000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-1150-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T115000
+DTEND;TZID=America/New_York:20261230T122000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-1230-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T123000
+DTEND;TZID=America/New_York:20261230T134000
+SUMMARY:Pickup Hockey · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Adult Pickup Hockey (18+)-Afternoon. Confirm with the rink bef
+ ore you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/
+ calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-1530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T153000
+DTEND;TZID=America/New_York:20261230T160000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-1600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T160000
+DTEND;TZID=America/New_York:20261230T163000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-1630-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T163000
+DTEND;TZID=America/New_York:20261230T170000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-1700-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T173000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261230-1740-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T174000
+DTEND;TZID=America/New_York:20261230T184000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Dec. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261231-0840-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T084000
+DTEND;TZID=America/New_York:20261231T091000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261231-0910-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T091000
+DTEND;TZID=America/New_York:20261231T094000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261231-1020-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T102000
+DTEND;TZID=America/New_York:20261231T105000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261231-1050-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T105000
+DTEND;TZID=America/New_York:20261231T112000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261231-1120-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T112000
+DTEND;TZID=America/New_York:20261231T115000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261231-1150-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T115000
+DTEND;TZID=America/New_York:20261231T122000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261231-1220-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T122000
+DTEND;TZID=America/New_York:20261231T124000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261231-1230-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T123000
+DTEND;TZID=America/New_York:20261231T134000
+SUMMARY:Pickup Hockey · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Adult Pickup Hockey (18+)-Afternoon. Confirm with the rink bef
+ ore you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/
+ calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261231-1530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T153000
+DTEND;TZID=America/New_York:20261231T160000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261231-1600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T163000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261231-1630-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T170000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20261231-1710-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T171000
+DTEND;TZID=America/New_York:20261231T181000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Dec. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-0840-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T084000
+DTEND;TZID=America/New_York:20270101T091000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-0910-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T091000
+DTEND;TZID=America/New_York:20270101T094000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-0940-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T094000
+DTEND;TZID=America/New_York:20270101T101000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-1020-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T102000
+DTEND;TZID=America/New_York:20270101T105000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-1050-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T105000
+DTEND;TZID=America/New_York:20270101T112000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-1120-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T112000
+DTEND;TZID=America/New_York:20270101T115000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-1150-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T115000
+DTEND;TZID=America/New_York:20270101T122000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-1400-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T140000
+DTEND;TZID=America/New_York:20270101T152000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Mid Week PM Daytime. Confirm with the rink before
+  you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/cal
+ endar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-1530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T153000
+DTEND;TZID=America/New_York:20270101T155000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-1550-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T155000
+DTEND;TZID=America/New_York:20270101T162000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-1620-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T162000
+DTEND;TZID=America/New_York:20270101T165000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-1650-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T165000
+DTEND;TZID=America/New_York:20270101T172000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-1730-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T173000
+DTEND;TZID=America/New_York:20270101T183000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Jan. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270101-1745-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T174500
+DTEND;TZID=America/New_York:20270101T185500
+SUMMARY:Pickup Hockey · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Adult Pickup Hockey Goalie - Evening. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals
+ /calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/
+ Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270102-1150-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T115000
+DTEND;TZID=America/New_York:20270102T125000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Afternoon Jan. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270102-1410-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T141000
+DTEND;TZID=America/New_York:20270102T152000
+SUMMARY:Pickup Hockey · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Adult Pickup Hockey (18+)-Afternoon. Confirm with the rink bef
+ ore you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/
+ calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270102-1930-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T193000
+DTEND;TZID=America/New_York:20270102T203000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Jan. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270103-1500-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T160000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Afternoon Jan. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270103-1830-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T183000
+DTEND;TZID=America/New_York:20270103T190000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270103-1900-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T190000
+DTEND;TZID=America/New_York:20270103T193000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekends. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270103-1930-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T193000
+DTEND;TZID=America/New_York:20270103T200000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekends. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-0530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T053000
+DTEND;TZID=America/New_York:20270104T060000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-0600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T060000
+DTEND;TZID=America/New_York:20270104T063000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-0630-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T063000
+DTEND;TZID=America/New_York:20270104T070000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-0700-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T070000
+DTEND;TZID=America/New_York:20270104T073000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-0730-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T073000
+DTEND;TZID=America/New_York:20270104T080000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-0800-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T080000
+DTEND;TZID=America/New_York:20270104T083000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-0840-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T084000
+DTEND;TZID=America/New_York:20270104T095000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Arlington County Senior Skate. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1020-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T102000
+DTEND;TZID=America/New_York:20270104T105000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1050-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T105000
+DTEND;TZID=America/New_York:20270104T112000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1120-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T112000
+DTEND;TZID=America/New_York:20270104T115000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1150-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T115000
+DTEND;TZID=America/New_York:20270104T122000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1230-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T123000
+DTEND;TZID=America/New_York:20270104T130000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1300-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T130000
+DTEND;TZID=America/New_York:20270104T133000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1330-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T133000
+DTEND;TZID=America/New_York:20270104T140000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1400-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T140000
+DTEND;TZID=America/New_York:20270104T152000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Mid Week PM Daytime. Confirm with the rink before
+  you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/cal
+ endar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1400-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T140000
+DTEND;TZID=America/New_York:20270104T143000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1430-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T143000
+DTEND;TZID=America/New_York:20270104T150000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1520-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T152000
+DTEND;TZID=America/New_York:20270104T155000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1550-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T155000
+DTEND;TZID=America/New_York:20270104T162000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270104-1620-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T162000
+DTEND;TZID=America/New_York:20270104T165000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-0530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T053000
+DTEND;TZID=America/New_York:20270105T060000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-0600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T060000
+DTEND;TZID=America/New_York:20270105T063000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-0630-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T063000
+DTEND;TZID=America/New_York:20270105T070000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-0700-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T070000
+DTEND;TZID=America/New_York:20270105T073000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-0730-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T073000
+DTEND;TZID=America/New_York:20270105T080000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-0810-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T081000
+DTEND;TZID=America/New_York:20270105T084000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-0840-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T084000
+DTEND;TZID=America/New_York:20270105T091000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-0910-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T091000
+DTEND;TZID=America/New_York:20270105T094000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-0940-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T094000
+DTEND;TZID=America/New_York:20270105T101000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-1020-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T102000
+DTEND;TZID=America/New_York:20270105T105000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-1050-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T105000
+DTEND;TZID=America/New_York:20270105T112000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-1120-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T112000
+DTEND;TZID=America/New_York:20270105T115000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-1150-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T115000
+DTEND;TZID=America/New_York:20270105T122000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-1230-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T123000
+DTEND;TZID=America/New_York:20270105T130000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-1300-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T130000
+DTEND;TZID=America/New_York:20270105T133000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-1330-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T133000
+DTEND;TZID=America/New_York:20270105T140000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-1400-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T140000
+DTEND;TZID=America/New_York:20270105T152000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Mid Week PM Daytime. Confirm with the rink before
+  you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/cal
+ endar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-1400-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T140000
+DTEND;TZID=America/New_York:20270105T144000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-1520-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T152000
+DTEND;TZID=America/New_York:20270105T155000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270105-1630-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T163000
+DTEND;TZID=America/New_York:20270105T172000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Afternoon Jan. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-0530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T053000
+DTEND;TZID=America/New_York:20270106T060000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-0600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T060000
+DTEND;TZID=America/New_York:20270106T063000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-0630-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T063000
+DTEND;TZID=America/New_York:20270106T070000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-0700-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T070000
+DTEND;TZID=America/New_York:20270106T073000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-0730-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T073000
+DTEND;TZID=America/New_York:20270106T080000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-0810-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T081000
+DTEND;TZID=America/New_York:20270106T084000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-0840-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T084000
+DTEND;TZID=America/New_York:20270106T091000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-0910-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T091000
+DTEND;TZID=America/New_York:20270106T094000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-0940-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T094000
+DTEND;TZID=America/New_York:20270106T101000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1020-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T102000
+DTEND;TZID=America/New_York:20270106T105000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1050-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T105000
+DTEND;TZID=America/New_York:20270106T112000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1120-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T112000
+DTEND;TZID=America/New_York:20270106T115000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1150-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T115000
+DTEND;TZID=America/New_York:20270106T122000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1230-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T123000
+DTEND;TZID=America/New_York:20270106T134000
+SUMMARY:Pickup Hockey · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Adult Pickup Hockey (18+)-Afternoon. Confirm with the rink bef
+ ore you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/
+ calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1230-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T123000
+DTEND;TZID=America/New_York:20270106T130000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1300-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T130000
+DTEND;TZID=America/New_York:20270106T133000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1330-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T133000
+DTEND;TZID=America/New_York:20270106T140000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1400-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T140000
+DTEND;TZID=America/New_York:20270106T152000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Mid Week PM Daytime. Confirm with the rink before
+  you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/cal
+ endar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1400-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T140000
+DTEND;TZID=America/New_York:20270106T143000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1430-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T143000
+DTEND;TZID=America/New_York:20270106T150000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1510-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T151000
+DTEND;TZID=America/New_York:20270106T154000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1540-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T154000
+DTEND;TZID=America/New_York:20270106T161000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1610-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T161000
+DTEND;TZID=America/New_York:20270106T164000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270106-1830-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T193000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Jan. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-0530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T053000
+DTEND;TZID=America/New_York:20270107T060000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-0600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T060000
+DTEND;TZID=America/New_York:20270107T063000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-0630-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T063000
+DTEND;TZID=America/New_York:20270107T070000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-0700-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T070000
+DTEND;TZID=America/New_York:20270107T073000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-0730-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T073000
+DTEND;TZID=America/New_York:20270107T080000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-0810-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T081000
+DTEND;TZID=America/New_York:20270107T084000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-0840-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T084000
+DTEND;TZID=America/New_York:20270107T091000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-0910-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T091000
+DTEND;TZID=America/New_York:20270107T094000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-0940-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T094000
+DTEND;TZID=America/New_York:20270107T101000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1020-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T102000
+DTEND;TZID=America/New_York:20270107T105000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1050-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T105000
+DTEND;TZID=America/New_York:20270107T112000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1120-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T112000
+DTEND;TZID=America/New_York:20270107T115000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1150-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T115000
+DTEND;TZID=America/New_York:20270107T122000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1230-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T123000
+DTEND;TZID=America/New_York:20270107T134000
+SUMMARY:Pickup Hockey · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Adult Pickup Hockey (18+)-Afternoon. Confirm with the rink bef
+ ore you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/
+ calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1230-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T123000
+DTEND;TZID=America/New_York:20270107T130000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1300-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T130000
+DTEND;TZID=America/New_York:20270107T133000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1330-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T133000
+DTEND;TZID=America/New_York:20270107T140000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1400-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T140000
+DTEND;TZID=America/New_York:20270107T152000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Mid Week PM Daytime. Confirm with the rink before
+  you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/cal
+ endar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1400-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T140000
+DTEND;TZID=America/New_York:20270107T143000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1430-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T143000
+DTEND;TZID=America/New_York:20270107T150000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1520-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T152000
+DTEND;TZID=America/New_York:20270107T155000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1550-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T155000
+DTEND;TZID=America/New_York:20270107T162000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270107-1620-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T162000
+DTEND;TZID=America/New_York:20270107T165000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-0530-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T053000
+DTEND;TZID=America/New_York:20270108T060000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-0600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T060000
+DTEND;TZID=America/New_York:20270108T063000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-0630-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T063000
+DTEND;TZID=America/New_York:20270108T070000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-0700-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T070000
+DTEND;TZID=America/New_York:20270108T073000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-0730-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T073000
+DTEND;TZID=America/New_York:20270108T080000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-0810-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T081000
+DTEND;TZID=America/New_York:20270108T084000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-0840-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T084000
+DTEND;TZID=America/New_York:20270108T091000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-0910-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T091000
+DTEND;TZID=America/New_York:20270108T094000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-0940-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T094000
+DTEND;TZID=America/New_York:20270108T101000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1020-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T102000
+DTEND;TZID=America/New_York:20270108T105000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1050-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T105000
+DTEND;TZID=America/New_York:20270108T112000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1120-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T112000
+DTEND;TZID=America/New_York:20270108T115000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1150-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T115000
+DTEND;TZID=America/New_York:20270108T122000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1230-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T123000
+DTEND;TZID=America/New_York:20270108T134000
+SUMMARY:Pickup Hockey · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Adult Pickup Hockey (18+)-Afternoon. Confirm with the rink bef
+ ore you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/
+ calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1230-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T123000
+DTEND;TZID=America/New_York:20270108T130000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1300-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T130000
+DTEND;TZID=America/New_York:20270108T133000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1330-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T133000
+DTEND;TZID=America/New_York:20270108T140000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle- 9am to 2pm. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1400-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T140000
+DTEND;TZID=America/New_York:20270108T152000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Mid Week PM Daytime. Confirm with the rink before
+  you go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/cal
+ endar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1400-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T140000
+DTEND;TZID=America/New_York:20270108T143000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1430-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T143000
+DTEND;TZID=America/New_York:20270108T150000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1520-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T152000
+DTEND;TZID=America/New_York:20270108T155000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1550-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T155000
+DTEND;TZID=America/New_York:20270108T162000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1620-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T162000
+DTEND;TZID=America/New_York:20270108T165000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekdays after 2pm. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calend
+ ar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Ra
+ dar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1650-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T165000
+DTEND;TZID=America/New_York:20270108T172000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270108-1730-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T173000
+DTEND;TZID=America/New_York:20270108T183000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Jan. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270109-1150-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270109T115000
+DTEND;TZID=America/New_York:20270109T125000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Afternoon Jan. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270109-1930-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270109T193000
+DTEND;TZID=America/New_York:20270109T203000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Evening Jan. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Fo
+ und on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270110-1500-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T150000
+DTEND;TZID=America/New_York:20270110T160000
+SUMMARY:Public Skate · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Public Skate Afternoon Jan. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270110-1830-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T183000
+DTEND;TZID=America/New_York:20270110T190000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Hybrid Freestyle. Confirm with the rink before you go. https:/
+ /apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270110-1900-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T190000
+DTEND;TZID=America/New_York:20270110T193000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekends. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:capitals-20270110-1930-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T193000
+DTEND;TZID=America/New_York:20270110T200000
+SUMMARY:Freestyle · MedStar Capitals Iceplex
+LOCATION:MedStar Capitals Iceplex\, 627 N Glebe Rd\, Arlington\, VA
+DESCRIPTION:Freestyle- Weekends. Confirm with the rink before you go. http
+ s://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar Found o
+ n Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/capitals/calendar
+END:VEVENT
 END:VCALENDAR

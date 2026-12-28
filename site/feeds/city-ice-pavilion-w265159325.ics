@@ -1,0 +1,1172 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rink Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:City Ice Pavilion · Rink Radar
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261228-0500-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T050000
+DTEND;TZID=America/New_York:20261228T055000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:05:00 AM 50 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261228-0600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T060000
+DTEND;TZID=America/New_York:20261228T070000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:06:00 AM 60 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261228-0710-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T071000
+DTEND;TZID=America/New_York:20261228T081000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:07:10 AM 60 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261228-0840-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T084000
+DTEND;TZID=America/New_York:20261228T100000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:08:40 AM 80 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261228-1030-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T103000
+DTEND;TZID=America/New_York:20261228T115000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:10:30 AM 80 Min Adult Public Session. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavil
+ ion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.
+ io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261228-1200-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T132000
+SUMMARY:Pickup Hockey · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:12:00 PM 80 Min Adult Open Hockey - Skaters. Confirm with the 
+ rink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/i
+ cepavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.
+ github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261228-1600-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T160000
+DTEND;TZID=America/New_York:20261228T172000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:4:00 PM 80 Min Stick n' Puck - Skaters. Confirm with the rink 
+ before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepav
+ ilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.githu
+ b.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261228-1730-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T173000
+DTEND;TZID=America/New_York:20261228T185000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:5:30 PM 80 Min Freestyle. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261228-1900-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T202000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:7:00 PM 80 Min Adult Public Session. Confirm with the rink bef
+ ore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavili
+ on/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.i
+ o/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261228-2030-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261228T203000
+DTEND;TZID=America/New_York:20261228T215000
+SUMMARY:Pickup Hockey · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:8:30 PM 80 Min Adult Open Hockey - Skaters. Confirm with the r
+ ink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/ic
+ epavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.g
+ ithub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261229-0500-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T050000
+DTEND;TZID=America/New_York:20261229T055000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:05:00 AM 50 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261229-0600-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T060000
+DTEND;TZID=America/New_York:20261229T070000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:06:00 AM 60 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261229-0710-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T071000
+DTEND;TZID=America/New_York:20261229T081000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:07:10 AM 60 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261229-0840-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T084000
+DTEND;TZID=America/New_York:20261229T100000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:08:40 AM 80 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261229-1030-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T103000
+DTEND;TZID=America/New_York:20261229T115000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:10:30 AM 80 Min Adult Public Session. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavil
+ ion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.
+ io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261229-1200-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T132000
+SUMMARY:Pickup Hockey · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:12:00 PM 80 Min Adult Open Hockey - Skaters. Confirm with the 
+ rink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/i
+ cepavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.
+ github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261229-1600-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T160000
+DTEND;TZID=America/New_York:20261229T172000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:4:00 PM 80 Min Stick n' Puck - Skaters. Confirm with the rink 
+ before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepav
+ ilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.githu
+ b.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261229-1730-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T185000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:5:30 PM 80 Min Freestyle. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261229-1900-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T202000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:7:00 PM 80 Min Adult Public Session. Confirm with the rink bef
+ ore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavili
+ on/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.i
+ o/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261229-2030-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261229T203000
+DTEND;TZID=America/New_York:20261229T215000
+SUMMARY:Pickup Hockey · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:8:30 PM 80 Min Adult Open Hockey - Skaters. Confirm with the r
+ ink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/ic
+ epavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.g
+ ithub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261230-0500-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T050000
+DTEND;TZID=America/New_York:20261230T055000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:05:00 AM 50 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261230-0600-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T060000
+DTEND;TZID=America/New_York:20261230T072000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:06:00 AM 80 Min Stick n' Puck - Skaters. Confirm with the rink
+  before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepa
+ vilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.gith
+ ub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261230-0730-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T073000
+DTEND;TZID=America/New_York:20261230T085000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:07:30 AM - 80 Minutes Stick n' Puck - Skaters. Confirm with th
+ e rink before you go. https://apps.daysmartrecreation.com/dash/x/#/online
+ /icepavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmy
+ k.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261230-1030-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T103000
+DTEND;TZID=America/New_York:20261230T115000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:10:30 AM 80 Min Adult Public Session. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavil
+ ion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.
+ io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261230-1200-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T132000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:12:00 PM 80 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261230-1600-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T160000
+DTEND;TZID=America/New_York:20261230T172000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:4:00 PM 80 Min Stick n' Puck - Skaters. Confirm with the rink 
+ before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepav
+ ilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.githu
+ b.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261230-1730-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T173000
+DTEND;TZID=America/New_York:20261230T185000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:5:30 PM 80 Min Freestyle. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261230-1900-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T202000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:7:00 PM 80 Min Adult Public Session. Confirm with the rink bef
+ ore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavili
+ on/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.i
+ o/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261230-2030-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261230T203000
+DTEND;TZID=America/New_York:20261230T215000
+SUMMARY:Pickup Hockey · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:8:30 PM 80 Min Adult Open Hockey - Skaters. Confirm with the r
+ ink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/ic
+ epavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.g
+ ithub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261231-0600-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T060000
+DTEND;TZID=America/New_York:20261231T072000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:06:00 AM 80 Min Stick n' Puck - Skaters. Confirm with the rink
+  before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepa
+ vilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.gith
+ ub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261231-0730-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T073000
+DTEND;TZID=America/New_York:20261231T085000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:07:30 AM 80 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261231-1030-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T103000
+DTEND;TZID=America/New_York:20261231T115000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:10:30 AM 80 Min Adult Public Session. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavil
+ ion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.
+ io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20261231-1200-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20261231T120000
+DTEND;TZID=America/New_York:20261231T132000
+SUMMARY:Pickup Hockey · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:12:00 PM 80 Min Adult Open Hockey - Skaters. Confirm with the 
+ rink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/i
+ cepavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.
+ github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270101-1200-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T120000
+DTEND;TZID=America/New_York:20270101T143000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:12:00 PM Holiday Public Session (ALL AGES). Confirm with the r
+ ink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/ic
+ epavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.g
+ ithub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270101-1610-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T161000
+DTEND;TZID=America/New_York:20270101T173000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:4:10 PM 80 Min Freestyle. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270101-1740-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T174000
+DTEND;TZID=America/New_York:20270101T185000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:5:40 PM 80 Min Stick n' Puck - Skaters. Confirm with the rink 
+ before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepav
+ ilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.githu
+ b.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270101-1900-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T202000
+SUMMARY:Pickup Hockey · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:7:00 PM 80 Min Adult Open Hockey - Skaters. Confirm with the r
+ ink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/ic
+ epavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.g
+ ithub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270102-0730-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T073000
+DTEND;TZID=America/New_York:20270102T085000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:07:30 AM 80 Min Stick n' Puck - Skaters. Confirm with the rink
+  before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepa
+ vilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.gith
+ ub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270102-0900-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T102000
+SUMMARY:Pickup Hockey · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:09:00 AM 80 Min Adult Open Hockey - Skaters. Confirm with the 
+ rink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/i
+ cepavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.
+ github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270102-1030-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T103000
+DTEND;TZID=America/New_York:20270102T115000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:10:30 AM 80 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270102-1200-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T120000
+DTEND;TZID=America/New_York:20270102T143000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:12:00 PM Weekend Public Session (ALL AGES). Confirm with the r
+ ink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/ic
+ epavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.g
+ ithub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270102-1610-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T161000
+DTEND;TZID=America/New_York:20270102T173000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:4:10 PM 80 Min Stick n' Puck - Skaters. Confirm with the rink 
+ before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepav
+ ilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.githu
+ b.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270102-1740-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T174000
+DTEND;TZID=America/New_York:20270102T190000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:5:40 PM 80 Min Freestyle. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270102-1910-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270102T191000
+DTEND;TZID=America/New_York:20270102T203000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:7:10 PM 80 Min Adult Public Session. Confirm with the rink bef
+ ore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavili
+ on/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.i
+ o/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270103-0540-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T054000
+DTEND;TZID=America/New_York:20270103T064000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:05:40 AM 60 Min HC Freestyle. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/cale
+ ndar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-
+ Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270103-0930-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T103000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:09:30 AM 60 Min High Freestyle. Confirm with the rink before y
+ ou go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/ca
+ lendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
+ k-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270103-1040-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T104000
+DTEND;TZID=America/New_York:20270103T114000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:10:40 AM 60 Min Low Freestyle. Confirm with the rink before yo
+ u go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/cal
+ endar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270103-1200-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270103T120000
+DTEND;TZID=America/New_York:20270103T143000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:12:00 PM Weekend Public Session (ALL AGES). Confirm with the r
+ ink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/ic
+ epavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.g
+ ithub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270104-0500-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T050000
+DTEND;TZID=America/New_York:20270104T055000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:05:00 AM 50 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270104-0710-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T071000
+DTEND;TZID=America/New_York:20270104T081000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:07:10 AM 60 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270104-0820-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T082000
+DTEND;TZID=America/New_York:20270104T092000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:08:20 AM 60 Min Adult Freestyle. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270104-0930-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T093000
+DTEND;TZID=America/New_York:20270104T103000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:09:30 AM 60 Min Adult Freestyle. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270104-1040-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T104000
+DTEND;TZID=America/New_York:20270104T115000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:10:40 AM 70 Min Adult Public Session. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavil
+ ion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.
+ io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270104-1540-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270104T154000
+DTEND;TZID=America/New_York:20270104T170000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:3:40 PM 80 Min Freestyle. Confirm with the rink before you go.
+  https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270105-0500-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T050000
+DTEND;TZID=America/New_York:20270105T055000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:05:00 AM 50 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270105-0710-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T071000
+DTEND;TZID=America/New_York:20270105T081000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:07:10 AM 60 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270105-0820-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T082000
+DTEND;TZID=America/New_York:20270105T092000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:08:20 AM 60 Min Adult Freestyle. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270105-0930-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T093000
+DTEND;TZID=America/New_York:20270105T103000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:09:30 AM 60 Min Adult Public Session. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavil
+ ion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.
+ io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270105-1040-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T104000
+DTEND;TZID=America/New_York:20270105T115000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:10:40 AM 70 Min Stick n' Puck - Skaters. Confirm with the rink
+  before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepa
+ vilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.gith
+ ub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270105-1200-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270105T120000
+DTEND;TZID=America/New_York:20270105T132000
+SUMMARY:Pickup Hockey · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:12:00 PM 80 Min Adult Open Hockey - Skaters. Confirm with the 
+ rink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/i
+ cepavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.
+ github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270106-0500-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T050000
+DTEND;TZID=America/New_York:20270106T055000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:05:00 AM 50 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270106-0600-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T060000
+DTEND;TZID=America/New_York:20270106T072000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:06:00 AM 80 Min Stick n' Puck - Skaters. Confirm with the rink
+  before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepa
+ vilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.gith
+ ub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270106-0730-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T073000
+DTEND;TZID=America/New_York:20270106T085000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:07:30 AM 80 Min Stick n' Puck - Skaters. Confirm with the rink
+  before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepa
+ vilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.gith
+ ub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270106-0900-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T090000
+DTEND;TZID=America/New_York:20270106T100000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:09:00 AM 60 Min Adult Public Session. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavil
+ ion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.
+ io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270106-1010-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T101000
+DTEND;TZID=America/New_York:20270106T111000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:10:10 AM 60 Min Adult Freestyle. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270106-1120-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270106T112000
+DTEND;TZID=America/New_York:20270106T124000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:11:20 AM 80 Min Adult Freestyle. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270107-0500-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T050000
+DTEND;TZID=America/New_York:20270107T055000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:05:00 AM 50 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270107-0710-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T071000
+DTEND;TZID=America/New_York:20270107T081000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:07:10 AM 60 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270107-0820-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T082000
+DTEND;TZID=America/New_York:20270107T092000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:08:20 AM 60 Min Adult Freestyle. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270107-0930-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T093000
+DTEND;TZID=America/New_York:20270107T103000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:09:30 AM 60 Min Adult Public Session. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavil
+ ion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.
+ io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270107-1040-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T104000
+DTEND;TZID=America/New_York:20270107T115000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:10:40 AM 70 Min Stick n' Puck - Skaters. Confirm with the rink
+  before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepa
+ vilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.gith
+ ub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270107-1200-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270107T120000
+DTEND;TZID=America/New_York:20270107T132000
+SUMMARY:Pickup Hockey · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:12:00 PM 80 Min Adult Open Hockey - Skaters. Confirm with the 
+ rink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/i
+ cepavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.
+ github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270108-0500-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T050000
+DTEND;TZID=America/New_York:20270108T055000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:05:00 AM 50 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270108-0710-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T071000
+DTEND;TZID=America/New_York:20270108T081000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:07:10 AM 60 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270108-0820-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T082000
+DTEND;TZID=America/New_York:20270108T092000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:08:20 AM 60 Min Adult Freestyle. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270108-0930-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T093000
+DTEND;TZID=America/New_York:20270108T103000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:09:30 AM 60 Min Adult Freestyle. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/c
+ alendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Ri
+ nk-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270108-1040-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T104000
+DTEND;TZID=America/New_York:20270108T115000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:10:40 AM 70 Min Adult Public Session. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavil
+ ion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.
+ io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270108-1200-pickup@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T120000
+DTEND;TZID=America/New_York:20270108T132000
+SUMMARY:Pickup Hockey · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:12:00 PM 80 Min Adult Open Hockey - Skaters. Confirm with the 
+ rink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/i
+ cepavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.
+ github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270108-1430-snp@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270108T143000
+DTEND;TZID=America/New_York:20270108T155000
+SUMMARY:Stick & Puck · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:2:30 PM 80 Min Stick n' Puck - Skaters. Confirm with the rink 
+ before you go. https://apps.daysmartrecreation.com/dash/x/#/online/icepav
+ ilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.githu
+ b.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270110-0540-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T054000
+DTEND;TZID=America/New_York:20270110T064000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:05:40 AM 60 Min HC Freestyle. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/cale
+ ndar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-
+ Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270110-0930-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T093000
+DTEND;TZID=America/New_York:20270110T102000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:09:30 AM 50 Min Freestyle. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calenda
+ r Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rad
+ ar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270110-1030-freestyle@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T103000
+DTEND;TZID=America/New_York:20270110T112000
+SUMMARY:Freestyle · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:10:30 AM 50 Min HC Freestyle. Confirm with the rink before you
+  go. https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/cale
+ ndar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-
+ Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+BEGIN:VEVENT
+UID:city-ice-pavilion-w265159325-20270110-1340-skate@rinkradar
+DTSTAMP:20261228T212721Z
+DTSTART;TZID=America/New_York:20270110T134000
+DTEND;TZID=America/New_York:20270110T153000
+SUMMARY:Public Skate · City Ice Pavilion
+LOCATION:City Ice Pavilion\, 47-32 32nd Place
+DESCRIPTION:1:40 PM Weekend Public Session (ALL AGES). Confirm with the ri
+ nk before you go. https://apps.daysmartrecreation.com/dash/x/#/online/ice
+ pavilion/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.gi
+ thub.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
+ ar
+END:VEVENT
+END:VCALENDAR
