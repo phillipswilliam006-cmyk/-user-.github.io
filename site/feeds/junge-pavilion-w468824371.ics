@@ -1,0 +1,318 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rink Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jungé Pavilion · Rink Radar
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261228-1215-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261228T121500
+DTEND;TZID=America/New_York:20261228T134500
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY OPEN SKATE 12:15-1:45. Confirm with the rink before yo
+ u go. Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261228-1400-pickup@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261228T140000
+DTEND;TZID=America/New_York:20261228T153000
+SUMMARY:Pickup Hockey · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY High School & Up Open Hockey\, $15/pp members and alum
+ ni free. Confirm with the rink before you go. Found on Rink Radar: https:
+ //phillipswilliam006-cmyk.github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261228-1800-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T193000
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY OPEN SKATE $10/pp members free 6-7:3opm. Confirm with 
+ the rink before you go. Found on Rink Radar: https://phillipswilliam006-c
+ myk.github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261229-1215-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261229T121500
+DTEND;TZID=America/New_York:20261229T134500
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY OPEN SKATE 12:15-1:45. Confirm with the rink before yo
+ u go. Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261229-1400-pickup@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261229T140000
+DTEND;TZID=America/New_York:20261229T153000
+SUMMARY:Pickup Hockey · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY High School & Up Open Hockey\, $15/pp members and alum
+ ni free. Confirm with the rink before you go. Found on Rink Radar: https:
+ //phillipswilliam006-cmyk.github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261229-1800-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T193000
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY OPEN SKATE $10/pp members free 6-7:3opm. Confirm with 
+ the rink before you go. Found on Rink Radar: https://phillipswilliam006-c
+ myk.github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261230-1215-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261230T121500
+DTEND;TZID=America/New_York:20261230T134500
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY OPEN SKATE 12:15-1:45. Confirm with the rink before yo
+ u go. Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261230-1400-pickup@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T153000
+SUMMARY:Pickup Hockey · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY High School & Up Open Hockey\, $15/pp members and alum
+ ni free. Confirm with the rink before you go. Found on Rink Radar: https:
+ //phillipswilliam006-cmyk.github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261230-1700-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T183000
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY OPEN SKATE $10/pp members free 5:00-6:30pm. Confirm wi
+ th the rink before you go. Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261230-1800-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T193000
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY OPEN SKATE $10/pp members free 6-7:3opm. Confirm with 
+ the rink before you go. Found on Rink Radar: https://phillipswilliam006-c
+ myk.github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261231-1215-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261231T121500
+DTEND;TZID=America/New_York:20261231T134500
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY OPEN SKATE 12:15-1:45. Confirm with the rink before yo
+ u go. Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261231-1400-pickup@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261231T140000
+DTEND;TZID=America/New_York:20261231T153000
+SUMMARY:Pickup Hockey · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY High School & Up Open Hockey\, $15/pp members and alum
+ ni free. Confirm with the rink before you go. Found on Rink Radar: https:
+ //phillipswilliam006-cmyk.github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20261231-1800-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T193000
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY OPEN SKATE $10/pp members free 6-7:3opm. Confirm with 
+ the rink before you go. Found on Rink Radar: https://phillipswilliam006-c
+ myk.github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270101-1400-pickup@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270101T140000
+DTEND;TZID=America/New_York:20270101T153000
+SUMMARY:Pickup Hockey · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:HOLIDAY High School & Up Open Hockey\, $15/pp members and alum
+ ni free. Confirm with the rink before you go. Found on Rink Radar: https:
+ //phillipswilliam006-cmyk.github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270101-1800-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270101T180000
+DTEND;TZID=America/New_York:20270101T193000
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:OPEN SKATE MEMBERS FREE. Confirm with the rink before you go. 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270101-1815-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270101T181500
+DTEND;TZID=America/New_York:20270101T194500
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:OPEN SKATE MEMBERS FREE. Confirm with the rink before you go. 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270102-1215-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270102T121500
+DTEND;TZID=America/New_York:20270102T134500
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:OPEN SKATE\, $10/pp\, MEMBERS FREE. Confirm with the rink befo
+ re you go. Found on Rink Radar: https://phillipswilliam006-cmyk.github.io
+ /Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270102-2000-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270102T200000
+DTEND;TZID=America/New_York:20270102T213000
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:Open Skate with DJ lights\, $10/pp\, members free. Confirm wit
+ h the rink before you go. Found on Rink Radar: https://phillipswilliam006
+ -cmyk.github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270103-0930-snp@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270103T093000
+DTEND;TZID=America/New_York:20270103T104500
+SUMMARY:Stick & Puck · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:Adult Pick Up/ Stick and Puck $15/pp. Confirm with the rink be
+ fore you go. Found on Rink Radar: https://phillipswilliam006-cmyk.github.
+ io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270103-1200-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270103T120000
+DTEND;TZID=America/New_York:20270103T133000
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:Open Skate $10/pp members free. Confirm with the rink before y
+ ou go. Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
+ k-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270104-1100-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270104T110000
+DTEND;TZID=America/New_York:20270104T120000
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:Adult Skate $5/pp\, members free. Confirm with the rink before
+  you go. Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270104-1200-snp@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270104T120000
+DTEND;TZID=America/New_York:20270104T130000
+SUMMARY:Stick & Puck · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:12-1 Lunchtime PickUp $15/pp stick and puck. Confirm with the 
+ rink before you go. Found on Rink Radar: https://phillipswilliam006-cmyk.
+ github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270105-1830-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T194500
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:Open Skate $10/pp members free. Confirm with the rink before y
+ ou go. Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
+ k-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270106-1100-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270106T110000
+DTEND;TZID=America/New_York:20270106T120000
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:Adult Skate $5/pp\, members free. Confirm with the rink before
+  you go. Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270106-1200-pickup@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270106T120000
+DTEND;TZID=America/New_York:20270106T131500
+SUMMARY:Pickup Hockey · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:12-1 Lunchtime PickUp $15/pp stick and pcuk. Confirm with the 
+ rink before you go. Found on Rink Radar: https://phillipswilliam006-cmyk.
+ github.io/Rink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270108-1815-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270108T181500
+DTEND;TZID=America/New_York:20270108T194500
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:OPEN SKATE MEMBERS FREE. Confirm with the rink before you go. 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270111-1100-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270111T110000
+DTEND;TZID=America/New_York:20270111T120000
+SUMMARY:Public Skate · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:Adult Skate $5/pp\, members free. Confirm with the rink before
+  you go. Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/R
+ ink-Radar/
+END:VEVENT
+BEGIN:VEVENT
+UID:junge-pavilion-w468824371-20270111-1200-snp@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270111T120000
+DTEND;TZID=America/New_York:20270111T130000
+SUMMARY:Stick & Puck · Jungé Pavilion
+LOCATION:Jungé Pavilion\, 3002 Cairnwood Drive\, Bryn Athyn\, PA
+DESCRIPTION:12-1 Lunchtime PickUp $15/pp stick and puck. Confirm with the 
+ rink before you go. Found on Rink Radar: https://phillipswilliam006-cmyk.
+ github.io/Rink-Radar/
+END:VEVENT
+END:VCALENDAR

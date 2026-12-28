@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:frederick-20261228-1100-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20261228T110000
 DTEND;TZID=America/New_York:20261228T123000
 SUMMARY:Public Skate · Skate Frederick
@@ -21,7 +21,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20261228-1300-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20261228T130000
 DTEND;TZID=America/New_York:20261228T143000
 SUMMARY:Public Skate · Skate Frederick
@@ -33,7 +33,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20261228-1500-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20261228T150000
 DTEND;TZID=America/New_York:20261228T163000
 SUMMARY:Public Skate · Skate Frederick
@@ -45,7 +45,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20261228-1700-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20261228T170000
 DTEND;TZID=America/New_York:20261228T183000
 SUMMARY:Public Skate · Skate Frederick
@@ -57,7 +57,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20261229-1100-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20261229T110000
 DTEND;TZID=America/New_York:20261229T123000
 SUMMARY:Public Skate · Skate Frederick
@@ -69,7 +69,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20261229-1300-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20261229T130000
 DTEND;TZID=America/New_York:20261229T143000
 SUMMARY:Public Skate · Skate Frederick
@@ -81,7 +81,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20261229-1500-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20261229T150000
 DTEND;TZID=America/New_York:20261229T163000
 SUMMARY:Public Skate · Skate Frederick
@@ -93,7 +93,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20261229-1700-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20261229T170000
 DTEND;TZID=America/New_York:20261229T183000
 SUMMARY:Public Skate · Skate Frederick
@@ -105,7 +105,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20261230-1100-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20261230T110000
 DTEND;TZID=America/New_York:20261230T123000
 SUMMARY:Public Skate · Skate Frederick
@@ -117,7 +117,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20261230-1300-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20261230T130000
 DTEND;TZID=America/New_York:20261230T143000
 SUMMARY:Public Skate · Skate Frederick
@@ -129,7 +129,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20261230-1500-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20261230T150000
 DTEND;TZID=America/New_York:20261230T163000
 SUMMARY:Public Skate · Skate Frederick
@@ -141,7 +141,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20261230-1700-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20261230T170000
 DTEND;TZID=America/New_York:20261230T183000
 SUMMARY:Public Skate · Skate Frederick
@@ -152,22 +152,10 @@ DESCRIPTION:Public Skating – Cheapskate. Confirm with the rink before you
 URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:frederick-20261231-1130-skate@rinkradar
-DTSTAMP:20261228T213320Z
-DTSTART;TZID=America/New_York:20261231T113000
-DTEND;TZID=America/New_York:20261231T130000
-SUMMARY:Public Skate · Skate Frederick
-LOCATION:Skate Frederick\, Frederick\, MD
-DESCRIPTION:Public Skating – Cheapskate. Confirm with the rink before you 
- go. https://skatefrederick.com/public-session-calendar/ Found on Rink Rad
- ar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://skatefrederick.com/public-session-calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:frederick-20261231-1400-skate@rinkradar
-DTSTAMP:20261228T213320Z
-DTSTART;TZID=America/New_York:20261231T140000
-DTEND;TZID=America/New_York:20261231T160000
+UID:frederick-20261231-1030-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261231T103000
+DTEND;TZID=America/New_York:20261231T123000
 SUMMARY:Public Skate · Skate Frederick
 LOCATION:Skate Frederick\, Frederick\, MD
 DESCRIPTION:Public Skating. Confirm with the rink before you go. https://s
@@ -176,8 +164,32 @@ DESCRIPTION:Public Skating. Confirm with the rink before you go. https://s
 URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
+UID:frederick-20261231-1400-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261231T140000
+DTEND;TZID=America/New_York:20261231T160000
+SUMMARY:Public Skate · Skate Frederick
+LOCATION:Skate Frederick\, Frederick\, MD
+DESCRIPTION:New Year's Eve Skate. Confirm with the rink before you go. htt
+ ps://skatefrederick.com/public-session-calendar/ Found on Rink Radar: htt
+ ps://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://skatefrederick.com/public-session-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:frederick-20261231-2000-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T220000
+SUMMARY:Public Skate · Skate Frederick
+LOCATION:Skate Frederick\, Frederick\, MD
+DESCRIPTION:Public Skating – Friday Chill Out. Confirm with the rink befor
+ e you go. https://skatefrederick.com/public-session-calendar/ Found on Ri
+ nk Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://skatefrederick.com/public-session-calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:frederick-20270101-1230-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20270101T123000
 DTEND;TZID=America/New_York:20270101T140000
 SUMMARY:Public Skate · Skate Frederick
@@ -189,7 +201,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20270101-1500-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20270101T150000
 DTEND;TZID=America/New_York:20270101T163000
 SUMMARY:Public Skate · Skate Frederick
@@ -201,7 +213,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20270101-2000-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20270101T200000
 DTEND;TZID=America/New_York:20270101T220000
 SUMMARY:Public Skate · Skate Frederick
@@ -213,7 +225,7 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20270102-1030-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20270102T103000
 DTEND;TZID=America/New_York:20270102T123000
 SUMMARY:Public Skate · Skate Frederick
@@ -225,9 +237,33 @@ URL:https://skatefrederick.com/public-session-calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:frederick-20270102-1400-skate@rinkradar
-DTSTAMP:20261228T213320Z
+DTSTAMP:20261228T224205Z
 DTSTART;TZID=America/New_York:20270102T140000
 DTEND;TZID=America/New_York:20270102T170000
+SUMMARY:Public Skate · Skate Frederick
+LOCATION:Skate Frederick\, Frederick\, MD
+DESCRIPTION:Public Skating. Confirm with the rink before you go. https://s
+ katefrederick.com/public-session-calendar/ Found on Rink Radar: https://p
+ hillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://skatefrederick.com/public-session-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:frederick-20270103-1100-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T123000
+SUMMARY:Public Skate · Skate Frederick
+LOCATION:Skate Frederick\, Frederick\, MD
+DESCRIPTION:Public Skating – Cheapskate. Confirm with the rink before you 
+ go. https://skatefrederick.com/public-session-calendar/ Found on Rink Rad
+ ar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://skatefrederick.com/public-session-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:frederick-20270103-1400-skate@rinkradar
+DTSTAMP:20261228T224205Z
+DTSTART;TZID=America/New_York:20270103T140000
+DTEND;TZID=America/New_York:20270103T170000
 SUMMARY:Public Skate · Skate Frederick
 LOCATION:Skate Frederick\, Frederick\, MD
 DESCRIPTION:Public Skating. Confirm with the rink before you go. https://s
