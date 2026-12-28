@@ -309,7 +309,8 @@
   "urls": [
    "https://www.syr.gov/Venues/Sunnycrest-Park-Ice-Rink"
   ],
-  "hint": "City of Syracuse rink. Report the weekly open skate hours as public skate sessions on each matching day, Skate & Shoot as stick & puck (snp), and Senior Skate as skate. The open skate season runs November 1 to March 31."
+  "hint": "City of Syracuse rink. Report the weekly open skate hours as public skate sessions on each matching day, Skate & Shoot as stick & puck (snp), and Senior Skate as skate. The open skate season runs November 1 to March 31.",
+  "render": true
  },
  {
   "rinkId": "clinton-square-ice-rink-seasonal-n3276101258",
@@ -317,7 +318,8 @@
   "urls": [
    "https://www.syr.gov/Venues/Clinton-Square-Ice-Rink"
   ],
-  "hint": "Outdoor downtown rink. Report each day's public skate hours as one public skate session; use the School Vacations hours on weekdays during school winter break (late December to January 1)."
+  "hint": "Outdoor downtown rink. Report each day's public skate hours as one public skate session; use the School Vacations hours on weekdays during school winter break (late December to January 1).",
+  "render": true
  },
  {
   "rinkId": "tennity",
