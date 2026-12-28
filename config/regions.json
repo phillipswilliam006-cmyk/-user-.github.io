@@ -1,0 +1,4 @@
+[
+  { "id": "dc", "name": "Washington, DC area", "short": "the DC area", "lat": 38.9072, "lng": -77.0369, "radius": 40 },
+  { "id": "syracuse", "name": "Syracuse & Central New York", "short": "Syracuse", "lat": 43.0481, "lng": -76.1474, "radius": 40 }
+]
