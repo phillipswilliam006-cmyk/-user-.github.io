@@ -6,6 +6,15 @@
 <title>Rink Radar · Find public ice time near you</title>
 <meta name="description" content="Enter a ZIP code and see public skate, stick & puck, pickup hockey and freestyle sessions at every nearby ice rink on one page, updated automatically from each rink's own schedule.">
 <meta name="theme-color" content="#16171a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rink Radar">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rink Radar · Find public ice time near you">
+<meta property="og:description" content="Public skate, stick & puck, pickup and freestyle at every nearby rink, on one screen.">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23050a18'/%3E%3Ccircle cx='24' cy='24' r='15' fill='none' stroke='%2342e3ff' stroke-width='3'/%3E%3Cpath d='M24 24L37 13' stroke='%23ff2d4a' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -100,6 +109,7 @@
     <div class="days" id="days" aria-label="Choose a day"></div>
     <div class="filters">
       <div class="chips" id="types" aria-label="Session types"></div>
+      <button class="chip favchip" id="favChip" aria-pressed="false" style="--c:#f4c542"><span>★ My rinks</span></button>
       <div class="seg" id="venue" role="group" aria-label="Rink type"><button data-venue="all">All rinks</button><button data-venue="indoor">Indoor</button><button data-venue="outdoor">Outdoor</button></div>
     </div>
   </div>
@@ -131,12 +141,13 @@
 <footer>
   <div class="wrap">
     <p><b>Rink Radar</b> started as a high school project to make DMV ice time easier to find. Times come from each rink's own published schedule and can change for holidays, tournaments and rentals, so confirm with the rink before you go.</p>
-    <p>Coming later: rink reviews and listings for local coaches and trainers.</p>
-    <p>Rink locations © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. ZIP locations: U.S. Census Bureau. <a id="repoLink" href="#">Report a problem or request a rink</a>. <a href="status.html">Schedule status</a>.</p>
+    <p>Coming later: rink reviews and listings for local coaches and trainers. <a id="coachLink" href="#" hidden>Coaches &amp; trainers: get on the list</a></p>
+    <p>Rink locations © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. ZIP locations: U.S. Census Bureau. <a id="repoLink" href="#">Report a problem or request a rink</a>. <a href="status.html">Schedule status</a>. <a href="rinks/index.html">All rinks</a>.</p>
   </div>
 </footer>
 
 <script src="config.js"></script>
+<script src="analytics.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="app.js"></script>
 </body>
