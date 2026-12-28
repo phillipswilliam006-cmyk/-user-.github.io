@@ -312,3 +312,11 @@ test("page builder: rink pages, area pages, calendar feeds, sitemap", async () =
   assert.match(index, /og:url" content="https:\/\/me\.github\.io\/rink-radar\/"/);
   assert.match(buildIcs({ name: "x", items: [] }), /^BEGIN:VCALENDAR\r\n/);
 });
+
+test("page adapter rejects sessions whose start time isn't in the evidence", async () => {
+  const { timeMatchesEvidence } = await import("../scripts/adapters/page.mjs");
+  assert.equal(timeMatchesEvidence("17:00", "December 18-January 3: Nightly 5-10 p.m."), true);
+  assert.equal(timeMatchesEvidence("18:00", "December 18-January 3: Nightly 5-10 p.m."), false);
+  assert.equal(timeMatchesEvidence("12:00", "Noon - 2pm"), true);
+  assert.equal(timeMatchesEvidence("18:00", "Public Skate 18:00-19:30"), true);
+});

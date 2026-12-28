@@ -112,7 +112,8 @@ function renderList() {
   $("dayTitle").textContent = `${today ? "Today, " : ""}${DOW[d.getDay()]} ${MON[d.getMonth()]} ${d.getDate()}`;
   const list = occ(S.day);
   const trackedCount = visibleRinks().filter((r) => S.sessions[r.id]).length;
-  $("dayCount").textContent = `${list.length} session${list.length === 1 ? "" : "s"} · ${trackedCount} of ${visibleRinks().length} nearby rinks have live schedules`;
+  const newest = visibleRinks().map((r) => S.sessions[r.id]?.updatedAt).filter(Boolean).sort().pop();
+  $("dayCount").textContent = `${list.length} session${list.length === 1 ? "" : "s"} · ${trackedCount} of ${visibleRinks().length} nearby rinks have live schedules${newest ? ` · times checked ${ago(newest)}` : ""}`;
   const now = new Date(), nowM = now.getHours() * 60 + now.getMinutes();
   if (!list.length) {
     $("list").innerHTML = `<div class="empty"><h3>No ice${S.focus ? " at this rink" : ""}</h3><p>${trackedCount ? "Try another day, more session types, or a bigger radius." : `We found ${visibleRinks().length} rink${visibleRinks().length === 1 ? "" : "s"} near you, but we aren't reading ${visibleRinks().length === 1 ? "its" : "their"} schedules yet. We're adding new rinks every week.`}</p>${trackedCount ? "" : `<p><button class="btn" data-nav="R">See these rinks and their websites</button></p>`}</div>`;
@@ -141,7 +142,8 @@ function renderList() {
 }
 
 function renderRinks() {
-  const rs = visibleRinks();
+  const hasTimes = (r) => (S.sessions[r.id]?.sessions?.length ? 1 : 0);
+  const rs = visibleRinks().slice().sort((a, b) => hasTimes(b) - hasTimes(a) || a.dist - b.dist);
   const live = rs.filter((r) => S.sessions[r.id]).length;
   $("rinkCount").textContent = `(${rs.length})`;
   $("rinkSummary").textContent = `${rs.length} rinks within ${S.radius} mi · ${live} with live schedules on Rink Radar`;
@@ -149,7 +151,7 @@ function renderRinks() {
     const f = S.sessions[r.id];
     const week = f ? f.sessions.filter((s) => S.types.has(s.type)).length : 0;
     const sea = seasonOf(r);
-    const tag = r.closed ? `<span class="tag not">${esc(r.closed)}</span>` : sea && !sea.open ? `<span class="tag not">${sea.text}</span>` : f ? (isStale(r) ? `<span class="tag stale">Live · may be stale</span>` : `<span class="tag live">Live</span>`) : `<span class="tag not">Not tracked yet</span>`;
+    const tag = r.closed ? `<span class="tag not">${esc(r.closed)}</span>` : sea && !sea.open ? `<span class="tag not">${sea.text}</span>` : f ? (isStale(r) ? `<span class="tag stale">Live · may be stale</span>` : f.sessions.length ? `<span class="tag live" title="Times checked ${esc(ago(f.updatedAt))}">Live · checked ${esc(ago(f.updatedAt))}</span>` : `<span class="tag not" title="Checked ${esc(ago(f.updatedAt))}">No public times posted</span>`) : `<span class="tag not">Times not on Rink Radar yet</span>`;
     const q = encodeURIComponent([r.name, r.addr, r.city, r.st].filter(Boolean).join(", "));
     const fav = S.favs.has(r.id);
     return `<div class="rink"><div><h3><button class="star" data-fav="${esc(r.id)}" aria-pressed="${fav}" aria-label="${fav ? "Remove from" : "Add to"} my rinks">${fav ? "★" : "☆"}</button>${esc(r.name)}</h3>

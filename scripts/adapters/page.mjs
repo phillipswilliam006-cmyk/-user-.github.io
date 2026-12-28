@@ -82,8 +82,8 @@ Session types:
 Rules:
 - Only report sessions the page actually lists. Never guess or fill gaps. If unsure, leave it out.
 - Leave out lessons, classes, camps, clinics, leagues, tryouts, games, private rentals and anything marked closed or cancelled.
-- If the page gives a weekly pattern ("Saturdays 1-3pm"), expand it onto the matching dates only when it clearly covers those dates. Respect season start/end dates and listed holiday changes or closures.
-- Times in 24-hour HH:MM local time. Dates as YYYY-MM-DD from this calendar: ${cal.join(", ")}.
+- If the page gives a weekly or nightly pattern ("Saturdays 1-3pm", "Nightly 5-10 p.m."), expand it onto EVERY matching date in the window where it clearly applies: one session per date. Respect season start/end dates and listed holiday changes or closures.
+- Times in 24-hour HH:MM local time, converted exactly from the page (5 p.m. = 17:00, 9:30 PM = 21:30, noon = 12:00). Never shift or round a time. Dates as YYYY-MM-DD from this calendar: ${cal.join(", ")}.
 - evidence must be copied word for word from the page, under 100 characters.
 - If the page has no schedule (or it is clearly loaded by JavaScript and missing), say so with page_status and return no sessions.${rink.outdoor ? `
 - This is a seasonal outdoor rink.${rink.season ? ` Its season runs ${rink.season.from || "?"} to ${rink.season.until || "?"}.` : ""} If the page lists separate skating sessions, report each one. If it only gives daily public skating hours, report each open day's hours as one "skate" session. Leave out days the page says are closed.` : ""}${hint ? `\nNote about this rink: ${hint}` : ""}`;
@@ -129,22 +129,70 @@ export function evidenceFound(evidence, text) {
   return hits / words.length >= 0.75;
 }
 
+/** True when the session's start hour appears in its evidence quote (catches mis-converted times). */
+export function timeMatchesEvidence(start, evidence) {
+  const h = Number(String(start).split(":")[0]);
+  if (!Number.isFinite(h)) return false;
+  const ev = String(evidence || "").toLowerCase();
+  if (h === 12 && /noon/.test(ev)) return true;
+  if (h === 0 && /midnight/.test(ev)) return true;
+  const nums = (ev.match(/\d{1,2}(?=\s*(?::|\.|h|am|pm|a\.m|p\.m|-|–|—|to|\s|$))/g) || []).map(Number);
+  const h12 = h % 12 === 0 ? 12 : h % 12;
+  return nums.includes(h12) || (h > 12 && new RegExp(`\\b${h}[:h.]\\d\\d`).test(ev));
+}
+
+/** Links on a page whose text (or the text around them) matches `pattern`: monthly PDFs, program pages. */
+export async function findLinks(url, pattern, { render, fetchImpl, max = 3 } = {}) {
+  const re = new RegExp(pattern, "i");
+  let links = [];
+  if (render) {
+    const pw = await import("playwright");
+    const browser = await pw.chromium.launch();
+    try {
+      const page = await browser.newPage({ userAgent: (await import("../lib/net.mjs")).USER_AGENT });
+      await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });
+      await page.waitForTimeout(8000);
+      links = await page.$$eval("a[href]", (as) => as.map((a) => {
+        let ctx = a.innerText || ""; let el = a.parentElement;
+        for (let i = 0; i < 3 && el && ctx.length < 120; i++, el = el.parentElement) ctx = el.innerText || ctx;
+        return { href: a.href, text: (a.innerText || "").trim(), ctx: ctx.slice(0, 300) };
+      }));
+    } finally { await browser.close(); }
+  } else {
+    const res = await politeFetch(url, { fetchImpl });
+    const html = await res.text();
+    for (const m of html.matchAll(/<a\b[^>]*href=["']([^"'#][^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
+      const text = m[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+      try { links.push({ href: new URL(m[1].replace(/&amp;/g, "&"), url).href, text, ctx: text }); } catch {}
+    }
+  }
+  const seen = new Set();
+  return links.filter((l) => /^https?:/.test(l.href) && (re.test(l.text) || re.test(l.ctx) || re.test(l.href)) && !seen.has(l.href) && seen.add(l.href)).slice(0, max).map((l) => l.href);
+}
+
 export async function run({ source, rink, today, days = 14, fetchImpl, env = process.env }) {
   const apiKey = env.ANTHROPIC_API_KEY;
   if (!apiKey) throw new Error("ANTHROPIC_API_KEY is not set");
-  const urls = source.urls || (source.url ? [source.url] : []);
+  let urls = source.urls || (source.url ? [source.url] : []);
   if (!urls.length) throw new Error("page source needs urls");
+  if (source.follow) {
+    // e.g. "calendar of activities": read the linked monthly PDFs/pages instead of the index page
+    const found = [];
+    for (const u of urls) { try { found.push(...await findLinks(u, source.follow, { render: source.render, fetchImpl, max: source.followMax || 3 })); } catch {} }
+    if (found.length) urls = [...new Set(found)];
+  }
   const prompt = buildPrompt({ rink, today, days, hint: source.hint });
   const sessions = [];
   const statuses = [];
   let dropped = 0;
   for (const url of urls) {
-    const page = await loadPage(url, { fetchImpl, render: source.render });
+    const page = await loadPage(url, { fetchImpl, render: source.render && !/\.pdf(\?|$)/i.test(url) && !(source.follow && source.followRender === false) });
     if (page.kind === "text" && page.text.length < 200) { statuses.push("needs_javascript"); continue; }
     const out = await askClaude({ page, prompt, apiKey, model: env.RR_MODEL, fetchImpl });
     statuses.push(out.page_status);
     for (const s of out.sessions || []) {
       if (page.kind === "text" && !evidenceFound(s.evidence, page.text)) { dropped++; continue; }
+      if (!timeMatchesEvidence(s.start, s.evidence)) { dropped++; continue; }
       const { evidence, ...rest } = s;
       sessions.push({ ...rest, url });
     }

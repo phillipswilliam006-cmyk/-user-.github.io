@@ -51,16 +51,19 @@
   "urls": [
    "https://campscui.active.com/orgs/TheGardensIceHouse"
   ],
-  "hint": "Public skating sessions are booked online here; each listing is a dated session."
+  "hint": "Active Network registration listing for The Gardens Ice House. Each listing is a dated session; GeriHatricks pick-up is senior pickup hockey.",
+  "follow": "public session|stick and puck|pick-up|pickup",
+  "followMax": 6
  },
  {
   "rinkId": "bowie",
   "adapter": "page",
-  "render": true,
   "urls": [
-   "https://www.cityofbowie.org/650/Public-Skating-Sessions",
    "https://www.cityofbowie.org/681/Monthly-Calendars"
-  ]
+  ],
+  "follow": "calendar of activities",
+  "followMax": 2,
+  "hint": "Monthly calendar of Bowie Ice Arena activities. Report public sessions (including Family Public Sessions and DJ sessions) as skate, and any stick & puck, pickup/drop-in hockey or freestyle sessions with their exact times."
  },
  {
   "rinkId": "frederick",
@@ -125,7 +128,6 @@
  {
   "rinkId": "canal-park",
   "adapter": "page",
-  "render": true,
   "urls": [
    "https://www.capitolriverfront.org/canal-park/ice-rink"
   ],
