@@ -93,21 +93,31 @@ export async function askClaude({ page, prompt, apiKey, model, fetchImpl = globa
   const content = page.kind === "pdf"
     ? [{ type: "document", source: { type: "base64", media_type: "application/pdf", data: page.data } }, { type: "text", text: prompt }]
     : [{ type: "text", text: `<page url="${page.url}">\n${page.text}\n</page>` }, { type: "text", text: prompt }];
-  const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 120000);
-  const res = await fetchImpl("https://api.anthropic.com/v1/messages", {
-    method: "POST",
-    signal: ctrl.signal,
-    headers: { "x-api-key": apiKey, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-    body: JSON.stringify({
-      model: model || "claude-haiku-5-5",
-      max_tokens: 8000,
-      tools: [TOOL],
-      tool_choice: { type: "tool", name: TOOL.name },
-      messages: [{ role: "user", content }],
-    }),
-  });
-  clearTimeout(timer);
+  const call = async (forced) => {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 180000);
+    try {
+      return await fetchImpl("https://api.anthropic.com/v1/messages", {
+        method: "POST",
+        signal: ctrl.signal,
+        headers: { "x-api-key": apiKey, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+        body: JSON.stringify({
+          model: model || "claude-haiku-5-5",
+          max_tokens: 16000,
+          tools: [TOOL],
+          // some models only allow automatic tool choice; then the prompt asks for the tool instead
+          tool_choice: forced ? { type: "tool", name: TOOL.name } : { type: "auto" },
+          messages: [{ role: "user", content: forced ? content : [...content, { type: "text", text: `Answer only by calling the ${TOOL.name} tool.` }] }],
+        }),
+      });
+    } finally { clearTimeout(timer); }
+  };
+  let res = await call(true);
+  if (res.status === 400) {
+    const t = await res.text();
+    if (!/tool_choice/.test(t)) throw new Error(`Anthropic API 400: ${t.slice(0, 300)}`);
+    res = await call(false);
+  }
   if (!res.ok) throw new Error(`Anthropic API ${res.status}: ${(await res.text()).slice(0, 300)}`);
   const body = await res.json();
   const use = (body.content || []).find((c) => c.type === "tool_use");

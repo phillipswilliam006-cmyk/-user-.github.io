@@ -339,5 +339,48 @@
   },
   "tz": "America/New_York",
   "outdoor": true
+ },
+ {
+  "id": "tennity",
+  "name": "Tennity Ice Skating Pavilion (Syracuse University)",
+  "city": "Syracuse",
+  "st": "NY",
+  "addr": "511 Skytop Rd",
+  "lat": 43.01439,
+  "lng": -76.11618,
+  "indoor": true,
+  "website": "https://experience.syracuse.edu/bewell/tennity-ice-skating-pavilion/",
+  "tz": "America/New_York"
+ },
+ {
+  "id": "john-dunn-meachem",
+  "name": "John Dunn Ice Rink at Meachem Park",
+  "city": "Syracuse",
+  "st": "NY",
+  "addr": "121 W Seneca Turnpike",
+  "lat": 43.00082,
+  "lng": -76.14579,
+  "indoor": true,
+  "website": "https://www.syr.gov/Venues/Meachem-Ice-Rink",
+  "tz": "America/New_York"
+ },
+ {
+  "id": "clinton-square-ice-rink-seasonal-n3276101258",
+  "name": "Clinton Square Ice Rink",
+  "city": "Syracuse",
+  "st": "NY",
+  "addr": "2 Clinton Square",
+  "website": "https://www.syr.gov/clintonsquareicerink",
+  "outdoor": true,
+  "season": {
+   "until": "2027-03-02"
+  }
+ },
+ {
+  "id": "sunnycrest-ice-rink-w172393976",
+  "city": "Syracuse",
+  "st": "NY",
+  "addr": "701 Robinson St",
+  "website": "https://www.syr.gov/sunnycresticerink"
  }
 ]

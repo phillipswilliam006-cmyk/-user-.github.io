@@ -127,14 +127,6 @@
   "hint": "First come, first served. Report each open day's hours as one public skate session; the rink is closed on the weekdays the page lists as closed."
  },
  {
-  "rinkId": "canal-park",
-  "adapter": "page",
-  "urls": [
-   "https://capitolriverfront.org/canal-park/ice-rink"
-  ],
-  "hint": "The page lists daily operating hours for the ice rink. Report each open day's hours as one public skate session."
- },
- {
   "rinkId": "cameron-run",
   "adapter": "page",
   "render": true,
@@ -160,14 +152,6 @@
    "https://www.rockvilleiceskating.com/"
   ],
   "hint": "Tickets are good for up to two hours during open hours; report each open day's public skating hours."
- },
- {
-  "rinkId": "silver-spring-veterans-plaza",
-  "adapter": "page",
-  "render": true,
-  "urls": [
-   "https://www.silverspringiceskating.com/"
-  ]
  },
  {
   "rinkId": "haymarket-iceplex-w225078630",
@@ -318,5 +302,29 @@
   "adapter": "daysmart",
   "company": "rinks",
   "auto": true
+ },
+ {
+  "rinkId": "sunnycrest-ice-rink-w172393976",
+  "adapter": "page",
+  "urls": [
+   "https://www.syr.gov/sunnycresticerink"
+  ],
+  "hint": "City of Syracuse rink. Report the weekly open skate hours as public skate sessions on each matching day, Skate & Shoot as stick & puck (snp), and Senior Skate as skate. The open skate season runs November 1 to March 31."
+ },
+ {
+  "rinkId": "clinton-square-ice-rink-seasonal-n3276101258",
+  "adapter": "page",
+  "urls": [
+   "https://www.syr.gov/clintonsquareicerink"
+  ],
+  "hint": "Outdoor downtown rink. Report each day's public skate hours as one public skate session; use the School Vacations hours on weekdays during school winter break (late December to January 1)."
+ },
+ {
+  "rinkId": "tennity",
+  "adapter": "page",
+  "urls": [
+   "https://experience.syracuse.edu/bewell/tennity-ice-skating-pavilion/"
+  ],
+  "hint": "Syracuse University rink. Open skate is only for the SU/ESF campus community (students, faculty, staff, alumni): start every session title with 'SU/ESF community: '. Report the listed open skate hours for this week only; days marked Closed have no session."
  }
 ]
