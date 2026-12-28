@@ -1,0 +1,16 @@
+{
+  "name": "rink-radar",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Find public skate, stick & puck, pickup hockey and freestyle ice time at every rink near a ZIP code.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "update": "node scripts/update-schedules.mjs",
+    "update:force": "node scripts/update-schedules.mjs --force",
+    "discover": "node scripts/discover-rinks.mjs",
+    "find-sources": "node scripts/find-sources.mjs --limit 150 --auto",
+    "serve": "node scripts/serve.mjs"
+  }
+}
