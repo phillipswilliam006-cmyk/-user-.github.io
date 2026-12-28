@@ -14,6 +14,9 @@ for (const it of events) {
   const n = (e.name || "").replace(/\s+/g, " ").trim();
   (by[k] ??= new Map()).set(n, (by[k].get(n) || 0) + 1);
 }
+const blank = events.find((it) => !readEvent(it, inc).name);
+if (blank) console.log("blank-name event relationships:", JSON.stringify(blank.relationships || {}).slice(0, 800));
+console.log("included record types:", [...new Set(included.map((r) => r.type))].join(", "));
 for (const [k, m] of Object.entries(by)) {
   console.log(`\n== ${k}`);
   for (const [n, c] of [...m].sort((a, b) => b[1] - a[1])) console.log(`  ${c}x ${n}`);

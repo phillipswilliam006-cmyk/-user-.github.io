@@ -23,7 +23,12 @@ async function getPage(params, fetchImpl) {
       const res = await politeFetch(`${BASE}?${new URLSearchParams(params)}`, { fetchImpl, headers: { accept: "application/vnd.api+json" }, checkRobots: false });
       return await res.json();
     } catch (e) {
-      if (e.status === 400 && params.include) { const { include, ...rest } = params; params = rest; continue; } // include not supported: retry without
+      if (e.status === 400 && params.include) { // include not supported: try a shorter list, then none
+        const parts = params.include.split(",");
+        if (parts.length > 1) params = { ...params, include: parts.slice(0, -1).join(",") };
+        else { const { include, ...rest } = params; params = rest; }
+        attempt--; continue;
+      }
       if ((e.status === 429 || e.status >= 500) && attempt < 2) { await sleep(5000 * (attempt + 1)); continue; }
       throw e;
     }
@@ -39,7 +44,7 @@ export async function fetchDaySmartEvents(company, from, to, { fetchImpl, maxPag
       company,
       "filter[start__gte]": from,
       "filter[start__lte]": to,
-      include: "eventType",
+      include: "eventType,homeTeam",
       "page[size]": "100",
       "page[number]": String(page),
     }, fetchImpl);
@@ -61,11 +66,13 @@ export function readEvent(item, includedMap = {}) {
   const pick = (...keys) => keys.map((k) => a[k]).find((v) => v != null && v !== "");
   const typeRel = rel.eventType || rel.event_type || rel.type;
   const typeRec = includedMap[relId(typeRel)];
+  const teamRec = includedMap[relId(rel.homeTeam || rel.hteam || rel.team)];
   return {
     id: String(item?.id ?? ""),
     start: pick("start", "start_date", "starts_at", "start_time"),
     end: pick("end", "end_date", "ends_at", "end_time"),
-    name: String(pick("desc", "name", "title", "event_name", "public_name", "summary", "description") || ""),
+    // many rinks leave the event name blank and put the program name ("Stick & Puck") on the home "team"
+    name: String(pick("desc", "name", "title", "event_name", "public_name", "summary", "description") || teamRec?.attributes?.name || ""),
     typeName: String(typeRec?.attributes?.name || typeRec?.attributes?.desc || pick("event_type_name", "type_name") || ""),
     publish: a.publish ?? a.published ?? a.is_published ?? true,
     typeId: String(pick("event_type_id", "eventType_id", "type_id") ?? typeRel?.data?.id ?? ""),
