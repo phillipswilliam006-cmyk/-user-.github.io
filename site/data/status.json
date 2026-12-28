@@ -1,57 +1,57 @@
 {
- "generatedAt": "2026-12-27T18:56:52.838Z",
+ "generatedAt": "2026-12-28T01:27:20.282Z",
  "rinks": {
   "skatequest": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-27T18:56:52.838Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T18:56:52.838Z",
+   "lastSuccess": "2026-12-28T01:27:20.282Z",
    "count": 181,
    "fetched": 448
   },
   "capitals": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-27T18:56:52.838Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T18:56:52.838Z",
+   "lastSuccess": "2026-12-28T01:27:20.282Z",
    "count": 0,
    "fetched": 639
   },
   "ashburn": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-27T18:56:52.838Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T18:56:52.838Z",
+   "lastSuccess": "2026-12-28T01:27:20.282Z",
    "count": 9,
    "fetched": 697
   },
   "cabin-john": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T01:17:23.073Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T01:17:23.073Z",
-   "count": 47
+   "lastSuccess": "2026-12-28T01:27:20.282Z",
+   "count": 38
   },
   "wheaton": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T01:17:23.073Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T01:17:23.073Z",
+   "lastSuccess": "2026-12-28T01:27:20.282Z",
    "count": 3
   },
   "rockville": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T01:17:23.073Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T01:17:23.073Z",
-   "count": 5
+   "lastSuccess": "2026-12-28T01:27:20.282Z",
+   "count": 15
   },
   "herbert-wells": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T01:17:23.073Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T01:17:23.073Z",
-   "count": 10
+   "lastSuccess": "2026-12-28T01:27:20.282Z",
+   "count": 4
   },
   "gardens": {
    "adapter": "page",
@@ -62,18 +62,18 @@
   },
   "bowie": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T01:17:23.073Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "empty",
-   "lastSuccess": "2026-12-27T01:17:23.073Z",
+   "lastSuccess": "2026-12-28T01:27:20.282Z",
    "count": 0,
    "note": "no_schedule_found, no_schedule_found"
   },
   "frederick": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T01:17:23.073Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T01:17:23.073Z",
-   "count": 4
+   "lastSuccess": "2026-12-28T01:27:20.282Z",
+   "count": 5
   },
   "fairfax": {
    "adapter": "page",
@@ -84,22 +84,22 @@
   },
   "st-james": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T01:17:23.073Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "empty",
-   "lastSuccess": "2026-12-27T01:17:23.073Z",
+   "lastSuccess": "2026-12-28T01:27:20.282Z",
    "count": 0,
    "note": "no_schedule_found"
   },
   "haymarket": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T01:17:23.073Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T01:17:23.073Z",
-   "count": 16
+   "lastSuccess": "2026-12-28T01:27:20.282Z",
+   "count": 14
   },
   "nga-sculpture-garden": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T18:56:52.838Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "error",
    "error": "robots.txt disallows /icerink"
   },
@@ -143,16 +143,16 @@
   },
   "rockville-town-square": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T01:17:23.073Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T01:17:23.073Z",
+   "lastSuccess": "2026-12-28T01:27:20.282Z",
    "count": 0
   },
   "silver-spring-veterans-plaza": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T18:56:52.838Z",
+   "lastAttempt": "2026-12-28T01:27:20.282Z",
    "state": "error",
-   "error": "page.goto: net::ERR_CONNECTION_CLOSED at https://www.silverspringiceskating.com/\nCall log:\n  - navigating to \"https://www.silverspringiceskating.com/\", waiting until \"domcontentloaded\"\n"
+   "error": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.silverspringiceskating.com/\nCall log:\n  - navigating to \"https://www.silverspringiceskating.com/\", waiting until \"domcontentloaded\"\n"
   }
  }
 }
