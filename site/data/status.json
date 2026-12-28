@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-28T13:21:09.140Z",
+ "generatedAt": "2026-12-28T19:05:48.752Z",
  "rinks": {
   "skatequest": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-28T13:21:09.140Z",
+   "lastAttempt": "2026-12-28T19:05:48.752Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T13:21:09.140Z",
+   "lastSuccess": "2026-12-28T19:05:48.752Z",
    "count": 175,
-   "fetched": 422
+   "fetched": 437
   },
   "capitals": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-28T13:21:09.140Z",
+   "lastAttempt": "2026-12-28T19:05:48.752Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T13:21:09.140Z",
+   "lastSuccess": "2026-12-28T19:05:48.752Z",
    "count": 0,
-   "fetched": 682
+   "fetched": 678
   },
   "ashburn": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-28T13:21:09.140Z",
+   "lastAttempt": "2026-12-28T19:05:48.752Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T13:21:09.140Z",
+   "lastSuccess": "2026-12-28T19:05:48.752Z",
    "count": 9,
    "fetched": 735
   },
@@ -55,9 +55,9 @@
   },
   "gardens": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T18:56:52.838Z",
+   "lastAttempt": "2026-12-28T19:05:48.752Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T18:56:52.838Z",
+   "lastSuccess": "2026-12-28T19:05:48.752Z",
    "count": 0
   },
   "bowie": {
@@ -77,10 +77,10 @@
   },
   "fairfax": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T18:56:52.838Z",
+   "lastAttempt": "2026-12-28T19:05:48.752Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T18:56:52.838Z",
-   "count": 8
+   "lastSuccess": "2026-12-28T19:05:48.752Z",
+   "count": 22
   },
   "st-james": {
    "adapter": "page",
@@ -99,46 +99,45 @@
   },
   "nga-sculpture-garden": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T13:21:09.140Z",
+   "lastAttempt": "2026-12-28T19:05:48.752Z",
    "state": "error",
    "error": "robots.txt disallows /icerink"
   },
   "washington-harbour": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T18:56:52.838Z",
+   "lastAttempt": "2026-12-28T19:05:48.752Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T18:56:52.838Z",
-   "count": 8
+   "lastSuccess": "2026-12-28T19:05:48.752Z",
+   "count": 0
   },
   "wharf-ice-rink": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T18:56:52.838Z",
-   "state": "empty",
-   "lastSuccess": "2026-12-27T18:56:52.838Z",
-   "count": 0,
-   "note": "no_schedule_found"
+   "lastAttempt": "2026-12-28T19:05:48.752Z",
+   "state": "ok",
+   "lastSuccess": "2026-12-28T19:05:48.752Z",
+   "count": 0
   },
   "canal-park": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T18:56:52.838Z",
+   "lastAttempt": "2026-12-28T19:05:48.752Z",
    "state": "empty",
-   "lastSuccess": "2026-12-27T18:56:52.838Z",
+   "lastSuccess": "2026-12-28T19:05:48.752Z",
    "count": 0,
    "note": "needs_javascript"
   },
   "cameron-run": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T18:56:52.838Z",
+   "lastAttempt": "2026-12-28T19:05:48.752Z",
    "state": "empty",
-   "lastSuccess": "2026-12-27T18:56:52.838Z",
+   "lastSuccess": "2026-12-28T19:05:48.752Z",
    "count": 0,
    "note": "no_schedule_found"
   },
   "reston-town-center": {
    "adapter": "page",
-   "lastAttempt": "2026-12-27T18:56:52.838Z",
+   "lastAttempt": "2026-12-28T19:05:48.752Z",
    "state": "ok",
-   "lastSuccess": "2026-12-27T18:56:52.838Z",
+   "lastSuccess": "2026-12-28T19:05:48.752Z",
    "count": 0
   },
   "rockville-town-square": {
@@ -150,7 +149,7 @@
   },
   "silver-spring-veterans-plaza": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T13:21:09.140Z",
+   "lastAttempt": "2026-12-28T19:05:48.752Z",
    "state": "error",
    "error": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.silverspringiceskating.com/\nCall log:\n  - navigating to \"https://www.silverspringiceskating.com/\", waiting until \"domcontentloaded\"\n"
   }
