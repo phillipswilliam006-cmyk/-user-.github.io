@@ -7,7 +7,7 @@ on:
     inputs:
       limit:
         description: "How many rink websites to check for schedule sources this run"
-        default: "150"
+        default: "400"
 
 permissions:
   contents: write
@@ -33,7 +33,7 @@ jobs:
       - name: Find every ice rink (OpenStreetMap)
         run: node scripts/discover-rinks.mjs --countries ${{ vars.RR_COUNTRIES || 'US' }}
       - name: Work out how to read new rinks' schedules
-        run: node scripts/find-sources.mjs --limit ${{ inputs.limit || '150' }} --state ${{ vars.RR_FIND_STATES || 'DC,MD,VA,NY' }} --auto ${{ vars.RR_AUTO_PAGES == 'true' && '--auto-pages' || '' }}
+        run: node scripts/find-sources.mjs --limit ${{ inputs.limit || '400' }} --state "${{ vars.RR_FIND_STATES || 'ALL' }}" --auto ${{ vars.RR_AUTO_PAGES == 'true' && '--auto-pages' || '' }}
         env:
           RR_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
       - name: Save

@@ -46,9 +46,9 @@ const score = (u) => (/public|stick|puck|hockey|freestyle/i.test(u) ? 3 : 0) + (
 
 async function main() {
   const args = process.argv.slice(2);
-  const get = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; };
+  const get = (k) => { const i = args.indexOf(k); const v = i >= 0 ? args[i + 1] : null; return v && !v.startsWith("--") ? v : null; };
   const limit = Number(get("--limit") || 100);
-  const states = (get("--state") || "").split(",").filter(Boolean);
+  const states = (get("--state") || "").toUpperCase().split(",").map((x) => x.trim()).filter((x) => x && x !== "ALL");
   const auto = args.includes("--auto"), autoPages = args.includes("--auto-pages");
   const rinks = await readJson(path.join(ROOT, "site/data/rinks.json"), []);
   const sourcesPath = path.join(ROOT, "config/sources.json");

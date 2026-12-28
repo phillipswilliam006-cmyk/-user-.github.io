@@ -115,7 +115,7 @@ function renderList() {
   $("dayCount").textContent = `${list.length} session${list.length === 1 ? "" : "s"} · ${trackedCount} of ${visibleRinks().length} nearby rinks have live schedules`;
   const now = new Date(), nowM = now.getHours() * 60 + now.getMinutes();
   if (!list.length) {
-    $("list").innerHTML = `<div class="empty"><h3>No ice${S.focus ? " at this rink" : ""}</h3><p>${trackedCount ? "Try another day, more session types, or a bigger radius." : "None of the rinks in range have a live schedule yet. Check the Rinks tab for their own websites, or request a rink."}</p></div>`;
+    $("list").innerHTML = `<div class="empty"><h3>No ice${S.focus ? " at this rink" : ""}</h3><p>${trackedCount ? "Try another day, more session types, or a bigger radius." : `We found ${visibleRinks().length} rink${visibleRinks().length === 1 ? "" : "s"} near you, but we aren't reading ${visibleRinks().length === 1 ? "its" : "their"} schedules yet. We're adding new rinks every week.`}</p>${trackedCount ? "" : `<p><button class="btn" data-nav="R">See these rinks and their websites</button></p>`}</div>`;
     return;
   }
   const PERIODS = [[0, "1st period", "Morning"], [720, "2nd period", "Afternoon"], [1020, "3rd period", "Evening"], [1290, "OT", "Late night"]];
