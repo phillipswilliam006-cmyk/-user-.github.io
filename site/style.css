@@ -251,3 +251,18 @@ a.plain{color:inherit;text-decoration:none}a.plain:hover{text-decoration:underli
 .rinklinks li{break-inside:avoid;padding:6px 0;border-bottom:1px solid var(--line)}
 .rinklinks a{color:var(--ink);font-weight:600;text-decoration:none}.rinklinks a:hover{text-decoration:underline}
 .rinklinks span{display:block;color:var(--dim);font-size:13px}
+
+/* ---------- phones: filters in compact scrolling rows, sessions before the map ---------- */
+@media(max-width:640px){
+  .barin{gap:8px;padding-top:8px;padding-bottom:8px}
+  .filters{gap:8px;flex-wrap:wrap}
+  .chips{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;font-size:15px;padding:5px 11px;min-height:38px;gap:6px}
+  .favchip{font-size:15px;padding:5px 11px;min-height:38px}
+  .seg button{min-height:38px}
+  .split{display:flex;flex-direction:column}
+  .listcol{order:-1}
+  #map{height:240px}
+  .rinklinks a,.staticmain li a{display:inline-block;padding:6px 0}
+}
