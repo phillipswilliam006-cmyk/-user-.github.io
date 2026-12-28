@@ -19,12 +19,13 @@ const SKATE_WORDS = /\b(public|open|family|adult|teen|cosmic|glow|themed|general
 export function classify(text) {
   if (!text) return null;
   const t = String(text).toLowerCase().replace(/\s+/g, " ").trim();
+  if (/^public\s+(skate\s+)?shared\b/.test(t)) return "skate"; // "Public shared with Camp": public ice next to a camp
   if (EXCLUDE.test(t)) return null;
   if (SNP.test(t)) return "snp";
   if (PICKUP.test(t)) return "pickup";
   if (FREESTYLE.test(t)) return "freestyle";
   if (/\bskat/.test(t) && SKATE_WORDS.test(t)) return "skate";
-  if (/\bpublic\s+(session|ice|shared)\b/.test(t)) return "skate";
+  if (/\bpublic\s+(session|ice)\b/.test(t)) return "skate";
   if (/^(open|public)\s+skat/.test(t)) return "skate";
   return null;
 }
