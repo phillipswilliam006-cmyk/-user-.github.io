@@ -170,5 +170,149 @@
   "adapter": "daysmart",
   "company": "haymarketice",
   "auto": true
+ },
+ {
+  "rinkId": "aerodrome-ice-skating-complex-w568431861",
+  "adapter": "daysmart",
+  "company": "aerodrome",
+  "auto": true
+ },
+ {
+  "rinkId": "breakaway-ice-center-w212475810",
+  "adapter": "daysmart",
+  "company": "breakawayice",
+  "auto": true
+ },
+ {
+  "rinkId": "bremerton-ice-center-r5321281",
+  "adapter": "daysmart",
+  "company": "bremertonice",
+  "auto": true
+ },
+ {
+  "rinkId": "city-ice-pavilion-w265159325",
+  "adapter": "daysmart",
+  "company": "icepavilion",
+  "auto": true
+ },
+ {
+  "rinkId": "flyers-training-center-w385459976",
+  "adapter": "daysmart",
+  "company": "flyers",
+  "auto": true
+ },
+ {
+  "rinkId": "ford-ice-center-bellevue-n7832954151",
+  "adapter": "daysmart",
+  "company": "predators",
+  "auto": true
+ },
+ {
+  "rinkId": "ford-ice-center-w513189581",
+  "adapter": "daysmart",
+  "company": "predators",
+  "auto": true
+ },
+ {
+  "rinkId": "gallo-ice-arena-w212140875",
+  "adapter": "ics",
+  "url": "https://calendar.google.com/calendar/ical/njjeeo1nq6emm6l16dq6k0ulo8%40group.calendar.google.com/public/basic.ics",
+  "auto": true
+ },
+ {
+  "rinkId": "ice-in-paradise-w471363437",
+  "adapter": "daysmart",
+  "company": "paradise",
+  "auto": true
+ },
+ {
+  "rinkId": "james-mcvann-louis-okeefe-memorial-skating-rink-w215000123",
+  "adapter": "ics",
+  "url": "https://calendar.google.com/calendar/ical/9uvagr0d9b7hpsc103gjtlm688%40group.calendar.google.com/public/basic.ics",
+  "auto": true
+ },
+ {
+  "rinkId": "james-w-campion-iii-rink-w280649220",
+  "adapter": "daysmart",
+  "company": "hanover",
+  "auto": true
+ },
+ {
+  "rinkId": "junge-pavilion-w468824371",
+  "adapter": "ics",
+  "url": "https://calendar.google.com/calendar/ical/NjAyNWYyNmZhMGUyY2RhNjI0MmNlZGI1ODhhZGNlODExZWI2Y2QyODJmZTNmOTIyYWI5Y2QyMWUyODA1YjI2MkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t/public/basic.ics",
+  "auto": true
+ },
+ {
+  "rinkId": "la-kings-ice-n9121210556",
+  "adapter": "daysmart",
+  "company": "lakingsicepv",
+  "auto": true
+ },
+ {
+  "rinkId": "norfolk-ice-arena-w214826017",
+  "adapter": "ics",
+  "url": "https://calendar.google.com/calendar/ical/bm9yZm9sa2FyZW5hLmNvbV9mdDRwc3JmM3MzMjFzcTV2Y2hxb2ptZmkza0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t/public/basic.ics",
+  "auto": true
+ },
+ {
+  "rinkId": "oakland-ice-center-w36978310",
+  "adapter": "daysmart",
+  "company": "sharks",
+  "auto": true
+ },
+ {
+  "rinkId": "peter-w-foote-vietnam-veterans-memorial-skating-rink-w224704776",
+  "adapter": "ics",
+  "url": "https://calendar.google.com/calendar/ical/peterwfootevvmsr%40gmail.com/public/basic.ics",
+  "auto": true
+ },
+ {
+  "rinkId": "polar-ice-garner-w442583960",
+  "adapter": "daysmart",
+  "company": "polarice",
+  "auto": true
+ },
+ {
+  "rinkId": "sherwood-ice-arena-w356300476",
+  "adapter": "ics",
+  "url": "https://calendar.google.com/calendar/ical/a3ZkNGw2bWFhdDQ1N3QwNTY3aGJ0N21tNG9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ/public/basic.ics",
+  "auto": true
+ },
+ {
+  "rinkId": "skatium-w78288344",
+  "adapter": "daysmart",
+  "company": "haverford",
+  "auto": true
+ },
+ {
+  "rinkId": "sky-rink-n3914890882",
+  "adapter": "daysmart",
+  "company": "chelsea",
+  "auto": true
+ },
+ {
+  "rinkId": "sno-king-ice-arena-n4470299294",
+  "adapter": "daysmart",
+  "company": "snoking",
+  "auto": true
+ },
+ {
+  "rinkId": "sno-king-ice-arena-n5463399611",
+  "adapter": "daysmart",
+  "company": "snoking",
+  "auto": true
+ },
+ {
+  "rinkId": "sno-king-ice-arena-w1066628551",
+  "adapter": "daysmart",
+  "company": "snoking",
+  "auto": true
+ },
+ {
+  "rinkId": "the-rinks-lakewood-ice-w295958152",
+  "adapter": "daysmart",
+  "company": "rinks",
+  "auto": true
  }
 ]

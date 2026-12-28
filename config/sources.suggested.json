@@ -413,5 +413,4000 @@
   "website": "https://www.worldice.com/",
   "checked": "2026-12-28",
   "error": "fetch failed"
+ },
+ "adventhealth-center-ice-w587564611": {
+  "name": "AdventHealth Center Ice",
+  "website": "https://www.ahcenterice.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://ahcenterice.com/publicskate/",
+    "https://ahcenterice.com/icehockey-openhockey/",
+    "https://ahcenterice.com/event/new-years-day-public-skate/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "adventhealth-center-ice-w587564611",
+   "adapter": "page",
+   "urls": [
+    "https://ahcenterice.com/publicskate/",
+    "https://ahcenterice.com/icehockey-openhockey/"
+   ],
+   "auto": true
+  }
+ },
+ "aerodrome-ice-skating-complex-w568431861": {
+  "name": "Aerodrome Ice Skating Complex",
+  "website": "https://aerodromes.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "aerodrome",
+   "ics": [],
+   "pages": [
+    "https://aerodromes.com/public-skating",
+    "https://aerodromes.com/freestyle-sessions",
+    "https://aerodromes.com/drop-ins-%2F-stick-n-puck"
+   ]
+  },
+  "proposed": {
+   "rinkId": "aerodrome-ice-skating-complex-w568431861",
+   "adapter": "daysmart",
+   "company": "aerodrome",
+   "auto": true
+  },
+  "added": true
+ },
+ "aleixo-arena-w216331611": {
+  "name": "Aleixo Arena",
+  "website": "https://fmcicesports.com/rink/taunton-aleixo-skating-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/taunton-aleixo-skating-arena/"
+ },
+ "alfond-arena-w212600443": {
+  "name": "Alfond Arena",
+  "website": "https://www.eaglebrook.org/programs/athletics",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.eaglebrook.org/programs/athletics/teams--schedules",
+    "https://www.eaglebrook.org/programs/athletics/full-sports-calendar",
+    "https://www.eaglebrook.org/quicklinks/calendar"
+   ]
+  },
+  "proposed": {
+   "rinkId": "alfond-arena-w212600443",
+   "adapter": "page",
+   "urls": [
+    "https://www.eaglebrook.org/programs/athletics/teams--schedules",
+    "https://www.eaglebrook.org/programs/athletics/full-sports-calendar"
+   ],
+   "auto": true
+  }
+ },
+ "all-seasons-ice-rinks-w275126053": {
+  "name": "All Seasons Ice Rinks",
+  "website": "https://allseasonsicerink.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://allseasonsicerinks.com/pages/stick-n-puck",
+    "https://allseasonsicerinks.com/pages/freestyle",
+    "https://allseasonsicerinks.com/pages/adult-hockey-league"
+   ]
+  },
+  "proposed": {
+   "rinkId": "all-seasons-ice-rinks-w275126053",
+   "adapter": "page",
+   "urls": [
+    "https://allseasonsicerinks.com/pages/stick-n-puck",
+    "https://allseasonsicerinks.com/pages/freestyle"
+   ],
+   "auto": true
+  }
+ },
+ "allen-community-ice-rink-w372368473": {
+  "name": "Allen Community Ice Rink",
+  "website": "https://www.cityofallen.org/1391/Allen-Community-Ice-Rink",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.lifeinallen.org/recreation_facilities/allen_community_ice_rink/index.php#Schedules",
+    "https://www.lifeinallen.org/recreation_facilities/allen_community_ice_rink/open_skate.php",
+    "https://www.canva.com/design/DAGRU6TTDo8/-CyZOweJHStrUeSpB4S_lA/view?utm_content=DAGRU6TTDo8&amp;utm_campaign=designshare&amp;utm_medium=link&amp;utm_source=editor"
+   ]
+  },
+  "proposed": {
+   "rinkId": "allen-community-ice-rink-w372368473",
+   "adapter": "page",
+   "urls": [
+    "https://www.lifeinallen.org/recreation_facilities/allen_community_ice_rink/index.php#Schedules",
+    "https://www.lifeinallen.org/recreation_facilities/allen_community_ice_rink/open_skate.php"
+   ],
+   "auto": true
+  }
+ },
+ "allied-veterans-memorial-rink-w29560785": {
+  "name": "Allied Veterans Memorial Rink",
+  "website": "https://www.everettrink.com/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "amarillo-ice-ranch-w1204040793": {
+  "name": "Amarillo Ice Ranch",
+  "website": "https://www.amarilloiceranch.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.amarillohockey.com/page/show/1915853-schedule",
+    "https://member.dashplatform.com/#/online/amarillo/calendar?location=1"
+   ]
+  },
+  "proposed": {
+   "rinkId": "amarillo-ice-ranch-w1204040793",
+   "adapter": "page",
+   "urls": [
+    "https://www.amarillohockey.com/page/show/1915853-schedule",
+    "https://member.dashplatform.com/#/online/amarillo/calendar?location=1"
+   ],
+   "auto": true
+  }
+ },
+ "amelia-park-arena-w75299582": {
+  "name": "Amelia Park Arena",
+  "website": "https://www.ameliaparkarena.org/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://app.univerusrec.com/ameliaparkarenapub/calendars/facilities/index.asp"
+   ]
+  },
+  "proposed": {
+   "rinkId": "amelia-park-arena-w75299582",
+   "adapter": "page",
+   "urls": [
+    "https://app.univerusrec.com/ameliaparkarenapub/calendars/facilities/index.asp"
+   ],
+   "auto": true
+  }
+ },
+ "american-heartland-ice-arena-w203674676": {
+  "name": "American Heartland Ice Arena",
+  "website": "https://www.heartlandicearena.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.heartlandicearena.com/public-skate",
+    "https://www.heartlandicearena.com/drop-in-hockey-options",
+    "https://bondsports.co/activity/programs/CO_ED-adult-ICE_SKATING/3038/season/Public%20Skate/58430"
+   ]
+  },
+  "proposed": {
+   "rinkId": "american-heartland-ice-arena-w203674676",
+   "adapter": "page",
+   "urls": [
+    "https://www.heartlandicearena.com/public-skate",
+    "https://www.heartlandicearena.com/drop-in-hockey-options"
+   ],
+   "auto": true
+  }
+ },
+ "ann-arbor-ice-cube-w191019976": {
+  "name": "Ann Arbor Ice Cube",
+  "website": "https://www.a2ice3.com/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "appalachian-ice-arena-w317574219": {
+  "name": "Appalachian Ice Arena",
+  "website": "https://appskimtn.com/ice-skating",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "arctic-edge-ice-arena-w472236929": {
+  "name": "Arctic Edge Ice Arena",
+  "website": "https://arctic-edge.com/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "armstrong-arena-w636110142": {
+  "name": "Armstrong Arena",
+  "website": "https://fmcicesports.com/rink/plymouth-armstrong-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/plymouth-armstrong-arena/"
+ },
+ "asiaf-arena-w212256358": {
+  "name": "Asiaf Arena",
+  "website": "https://fmcicesports.com/rink/brockton-asiaf-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/brockton-asiaf-arena/"
+ },
+ "atlanta-ice-house-w992852964": {
+  "name": "Atlanta Ice House",
+  "website": "https://atlantaicehouse.com/atlantaicehouse/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /atlantaicehouse/"
+ },
+ "atlantic-city-skate-zone-w83960572": {
+  "name": "Atlantic City Skate Zone",
+  "website": "https://atlanticcityskatezone.com/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "babson-skating-center-w217052388": {
+  "name": "Babson Skating Center",
+  "website": "https://www.babsonathletics.com/information/facilities/babsonskatingcenter/index",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /information/facilities/babsonskatingcenter/index"
+ },
+ "bajko-memorial-rink-w29588368": {
+  "name": "Bajko Memorial Rink",
+  "website": "https://www.mass.gov/locations/dcr-bajko-memorial-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /locations/dcr-bajko-memorial-rink"
+ },
+ "baptist-health-iceplex-w1069804789": {
+  "name": "Baptist Health IcePlex",
+  "website": "https://www.ftlwarmemorial.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "bellerive-ice-center-w393660275": {
+  "name": "Bellerive Ice Center",
+  "website": "https://belleriveice.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.belleriveice.com/freestyles",
+    "https://bellerive.finnlyconnect.com/schedule/939"
+   ]
+  },
+  "proposed": {
+   "rinkId": "bellerive-ice-center-w393660275",
+   "adapter": "page",
+   "urls": [
+    "https://www.belleriveice.com/freestyles",
+    "https://bellerive.finnlyconnect.com/schedule/939"
+   ],
+   "auto": true
+  }
+ },
+ "bellevue-downtown-ice-rink-w1451219368": {
+  "name": "Bellevue Downtown Ice Rink",
+  "website": "https://bellevueicerink.com",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "bentley-arena-w43495891": {
+  "name": "Bentley Arena",
+  "website": "https://www.bentley.edu/university-life/athletics-recreation/bentley-arena",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /university-life/athletics-recreation/bentley-arena"
+ },
+ "benton-h-wilcoxon-municipal-ice-complex-w393068683": {
+  "name": "Benton H. Wilcoxon Municipal Ice Complex",
+  "website": "https://www.hsviceplex.org/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.icesportscenter.com/publicskates",
+    "https://www.icesportscenter.com/freestyles"
+   ]
+  },
+  "proposed": {
+   "rinkId": "benton-h-wilcoxon-municipal-ice-complex-w393068683",
+   "adapter": "page",
+   "urls": [
+    "https://www.icesportscenter.com/publicskates",
+    "https://www.icesportscenter.com/freestyles"
+   ],
+   "auto": true
+  }
+ },
+ "bethlehem-ymca-ice-rink-n12036305853": {
+  "name": "Bethlehem YMCA Ice Rink",
+  "website": "https://cdymca.org/locations/bethlehem-ymca/bethlehem-ice-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /locations/bethlehem-ymca/bethlehem-ice-rink"
+ },
+ "blackstone-valley-iceplex-w655072016": {
+  "name": "Blackstone Valley IcePlex",
+  "website": "https://fmcicesports.com/rink/blackstone-valley-iceplex/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/blackstone-valley-iceplex/"
+ },
+ "blake-skating-pond-w1459557600": {
+  "name": "Blake Skating Pond",
+  "website": "https://www.yarmouthcommunityservices.org/orland-blake-skating-pond",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.yarmouthcommunityservices.org/adultprogramscalendar"
+   ]
+  },
+  "proposed": {
+   "rinkId": "blake-skating-pond-w1459557600",
+   "adapter": "page",
+   "urls": [
+    "https://www.yarmouthcommunityservices.org/adultprogramscalendar"
+   ],
+   "auto": true
+  }
+ },
+ "blue-line-family-ice-center-w361494476": {
+  "name": "Blue Line Family Ice Center",
+  "website": "https://www.fdlblueline.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.fdlblueline.com/iceschedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "blue-line-family-ice-center-w361494476",
+   "adapter": "page",
+   "urls": [
+    "https://www.fdlblueline.com/iceschedule"
+   ],
+   "auto": true
+  }
+ },
+ "bob-suters-legacy20-arena-middleton-w90922890": {
+  "name": "Bob Suter's Legacy20 Arena Middleton",
+  "website": "https://www.legacy20arenamiddleton.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.legacy20arenamiddleton.com/program/open-skate-hockey/10126",
+    "https://www.legacy20arenamiddleton.com/schedule",
+    "https://www.legacy20arenamiddleton.com/events/upcoming-events-calendar/67177"
+   ]
+  },
+  "proposed": {
+   "rinkId": "bob-suters-legacy20-arena-middleton-w90922890",
+   "adapter": "page",
+   "urls": [
+    "https://www.legacy20arenamiddleton.com/program/open-skate-hockey/10126",
+    "https://www.legacy20arenamiddleton.com/schedule"
+   ],
+   "auto": true
+  }
+ },
+ "boch-ice-center-w212910754": {
+  "name": "Boch Ice Center",
+  "website": "https://www.bochblazers.com/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "bolton-ice-palace-n5323011342": {
+  "name": "Bolton Ice Palace",
+  "website": "https://boltonicepalace.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://schedule.bondsports.co/schedule/Bolton-Ice-Palace-Schedule?layout=list&amp;view=weekly&amp;program=PUBLIC+SKATE-+REGISTER+ONLINE+and+Save%21",
+    "https://boltonicepalace.com/public-skate",
+    "https://boltonicepalace.com/hockey"
+   ]
+  },
+  "proposed": {
+   "rinkId": "bolton-ice-palace-n5323011342",
+   "adapter": "page",
+   "urls": [
+    "https://schedule.bondsports.co/schedule/Bolton-Ice-Palace-Schedule?layout=list&amp;view=weekly&amp;program=PUBLIC+SKATE-+REGISTER+ONLINE+and+Save%21",
+    "https://boltonicepalace.com/public-skate"
+   ],
+   "auto": true
+  }
+ },
+ "breakaway-ice-center-w212475810": {
+  "name": "Breakaway Ice Center",
+  "website": "https://www.breakawayicecenter.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "breakawayice",
+   "ics": [],
+   "pages": [
+    "https://www.breakawayicecenter.com/stick-practice/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "breakaway-ice-center-w212475810",
+   "adapter": "daysmart",
+   "company": "breakawayice",
+   "auto": true
+  },
+  "added": true
+ },
+ "breck-school-anderson-ice-arena-w52433164": {
+  "name": "Breck School Anderson Ice Arena",
+  "website": "https://www.breckathletics.org/facilities",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /facilities"
+ },
+ "bremerton-ice-center-r5321281": {
+  "name": "Bremerton Ice Center",
+  "website": "https://bremertonicecenter.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "bremertonice",
+   "ics": [
+    "https://calendar.google.com/calendar/ical/5436t72far42osn97g24b3fr2k%40group.calendar.google.com/public/basic.ics"
+   ],
+   "pages": [
+    "https://bremertonicecenter.com/stick-and-puck/",
+    "https://bremertonicecenter.com/public-skate/",
+    "https://bremertonicecenter.com/public-skate/special-events/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "bremerton-ice-center-r5321281",
+   "adapter": "daysmart",
+   "company": "bremertonice",
+   "auto": true
+  },
+  "added": true
+ },
+ "brentwood-ice-rink-n10233763068": {
+  "name": "Brentwood Ice Rink",
+  "website": "https://www.brentwoodmo.org/203/Ice-Rink",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.brentwoodmo.org/2358/Public-Skate-Session-General-Public",
+    "https://www.brentwoodmo.org/1762/Public-Sessions",
+    "https://www.brentwoodmo.org/2358/Skating-Sessions"
+   ]
+  },
+  "proposed": {
+   "rinkId": "brentwood-ice-rink-n10233763068",
+   "adapter": "page",
+   "urls": [
+    "https://www.brentwoodmo.org/2358/Public-Skate-Session-General-Public",
+    "https://www.brentwoodmo.org/1762/Public-Sessions"
+   ],
+   "auto": true
+  }
+ },
+ "brewster-ice-arena-n14493616320": {
+  "name": "Brewster Ice Arena",
+  "website": "https://brewstericearena.com",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://brewstericearena.com/session-schedule",
+    "https://brewstericearena.com/session-schedule#25b7469c-002d-4883-8a58-ac80af634636"
+   ]
+  },
+  "proposed": {
+   "rinkId": "brewster-ice-arena-n14493616320",
+   "adapter": "page",
+   "urls": [
+    "https://brewstericearena.com/session-schedule",
+    "https://brewstericearena.com/session-schedule#25b7469c-002d-4883-8a58-ac80af634636"
+   ],
+   "auto": true
+  }
+ },
+ "bridgewater-ice-arena-w212208293": {
+  "name": "Bridgewater Ice Arena",
+  "website": "https://www.bridgewatericearena.com/",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from www.bridgewatericearena.com"
+ },
+ "bright-landry-hockey-center-w29708790": {
+  "name": "Bright-Landry Hockey Center",
+  "website": "https://gocrimson.com/sports/2020/5/8/the-bright-landry-hockey-center.aspx?id=3584",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /sports/2020/5/8/the-bright-landry-hockey-center.aspx"
+ },
+ "buffone-skating-arena-w90538075": {
+  "name": "Buffone Skating Arena",
+  "website": "https://fmcicesports.com/rink/worcester-buffone-skating-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/worcester-buffone-skating-arena/"
+ },
+ "buhr-park-outdoor-ice-arena-w222485471": {
+  "name": "Buhr Park Outdoor Ice Arena",
+  "website": "https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-pool-and-ice-arena/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.a2gov.org/city-of-ann-arbor-calendar/",
+    "https://a2gov.legistar.com/Calendar.aspx"
+   ]
+  },
+  "proposed": {
+   "rinkId": "buhr-park-outdoor-ice-arena-w222485471",
+   "adapter": "page",
+   "urls": [
+    "https://www.a2gov.org/city-of-ann-arbor-calendar/",
+    "https://a2gov.legistar.com/Calendar.aspx"
+   ],
+   "auto": true
+  }
+ },
+ "burbank-ice-arena-w29866662": {
+  "name": "Burbank Ice Arena",
+  "website": "https://www.burbankicearena.com/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "burlington-ice-palace-w163160138": {
+  "name": "Burlington Ice Palace",
+  "website": "https://fmcicesports.com/rink/burlington-burlington-ice-palace/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/burlington-burlington-ice-palace/"
+ },
+ "cadillac-of-norwood-ice-arena-w216413759": {
+  "name": "Cadillac of Norwood Ice Arena",
+  "website": "https://cadillacicearena.com/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "calumet-colosseum-w216513059": {
+  "name": "Calumet Colosseum",
+  "website": "https://www.calumetcolosseum.com/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "canton-ice-house-w1017602742": {
+  "name": "Canton Ice House",
+  "website": "https://www.cantonicehouse.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://cantonicehouse.com/programs-1/freestyle/",
+    "https://cantonicehouse.com/programs-1/public-skate/",
+    "https://cantonicehouse.com/programs-1/stick-puck/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "canton-ice-house-w1017602742",
+   "adapter": "page",
+   "urls": [
+    "https://cantonicehouse.com/programs-1/freestyle/",
+    "https://cantonicehouse.com/programs-1/public-skate/"
+   ],
+   "auto": true
+  }
+ },
+ "capital-arena-w666460886": {
+  "name": "Capital Arena",
+  "website": "https://capitalarenany.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://capitalarenany.com/our-activities/public-skate",
+    "https://capitalarenany.com/our-activities/stick-and-puck",
+    "https://bondsports.co/activity/programs/Figure%20Skating/4342/season/Freestyle%20/35934"
+   ]
+  },
+  "proposed": {
+   "rinkId": "capital-arena-w666460886",
+   "adapter": "page",
+   "urls": [
+    "https://capitalarenany.com/our-activities/public-skate",
+    "https://capitalarenany.com/our-activities/stick-and-puck"
+   ],
+   "auto": true
+  }
+ },
+ "capitol-clubhouse-w225647716": {
+  "name": "Capitol Clubhouse",
+  "website": "https://www.capitalclubhouse.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.capitalclubhouse.com/public-skating",
+    "https://www.capitalclubhouse.com/hockey",
+    "https://bit.ly/CapitalClubhouse_schedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "capitol-clubhouse-w225647716",
+   "adapter": "page",
+   "urls": [
+    "https://www.capitalclubhouse.com/public-skating",
+    "https://www.capitalclubhouse.com/hockey"
+   ],
+   "auto": true
+  }
+ },
+ "carolina-rage-w550927377": {
+  "name": "Carolina Rage",
+  "website": "https://www.carolinarage.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "cedar-rock-sports-plex-w895773818": {
+  "name": "Cedar Rock Sports Plex",
+  "website": "https://www.cedarrocksportsplex.com/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "centennial-ice-areana-w510921137": {
+  "name": "Centennial Ice Areana",
+  "website": "https://www.pdhp.org/centennial-ice-arena/",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from www.pdhp.org"
+ },
+ "center-ice-arena-w617707974": {
+  "name": "Center Ice Arena",
+  "website": "https://www.centericearena.org/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.centericearena.org/public-skating/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "center-ice-arena-w617707974",
+   "adapter": "page",
+   "urls": [
+    "https://www.centericearena.org/public-skating/"
+   ],
+   "auto": true
+  }
+ },
+ "central-vermont-memorial-civic-center-w243012360": {
+  "name": "Central Vermont Memorial Civic Center",
+  "website": "https://www.cvmcc.org/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "centre-ice-arena-w462123352": {
+  "name": "Centre Ice Arena",
+  "website": "https://www.centreice.org/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.centreice.org/page/show/467288-drop-in-hockey",
+    "https://centreice.finnlyconnect.com/schedule/893",
+    "https://www.centreice.org/page/show/467291-open-skate"
+   ]
+  },
+  "proposed": {
+   "rinkId": "centre-ice-arena-w462123352",
+   "adapter": "page",
+   "urls": [
+    "https://www.centreice.org/page/show/467288-drop-in-hockey",
+    "https://centreice.finnlyconnect.com/schedule/893"
+   ],
+   "auto": true
+  }
+ },
+ "charles-moore-arena-w214946230": {
+  "name": "Charles Moore Arena",
+  "website": "https://www.charlesmoorearena.com/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "cheboygan-ice-rink-pavilion-w877340680": {
+  "name": "Cheboygan Ice Rink Pavilion",
+  "website": "https://www.cheboyganicerink.org/",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from www.cheboyganicerink.org"
+ },
+ "chelmsford-forum-w212095890": {
+  "name": "Chelmsford Forum",
+  "website": "https://www.valleyrinks.com/pages/rinks/chelmsford/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.valleyrinks.com/pages/booking/stick-puck-reservation/",
+    "https://www.valleyrinks.com/pages/booking/public-skating/",
+    "https://rinks.vahockey.com/pages/booking/public-skating/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "chelmsford-forum-w212095890",
+   "adapter": "page",
+   "urls": [
+    "https://www.valleyrinks.com/pages/booking/stick-puck-reservation/",
+    "https://www.valleyrinks.com/pages/booking/public-skating/"
+   ],
+   "auto": true
+  }
+ },
+ "childrens-health-starcenter-w1107143121": {
+  "name": "Children's Health StarCenter",
+  "website": "https://www.nhl.com/stars/starcenters/locations/euless",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey",
+    "https://www.nhl.com/stars/starcenters/public-skating"
+   ]
+  },
+  "proposed": {
+   "rinkId": "childrens-health-starcenter-w1107143121",
+   "adapter": "page",
+   "urls": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey"
+   ],
+   "auto": true
+  }
+ },
+ "childrens-health-starcenter-w1411270601": {
+  "name": "Children's Health StarCenter",
+  "website": "https://www.nhl.com/stars/starcenters/locations/mansfield",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey",
+    "https://www.nhl.com/stars/starcenters/public-skating"
+   ]
+  },
+  "proposed": {
+   "rinkId": "childrens-health-starcenter-w1411270601",
+   "adapter": "page",
+   "urls": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey"
+   ],
+   "auto": true
+  }
+ },
+ "childrens-health-starcenter-w465679289": {
+  "name": "Children's Health StarCenter",
+  "website": "https://www.nhl.com/stars/starcenters/locations/valley-ranch",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey",
+    "https://www.nhl.com/stars/starcenters/public-skating"
+   ]
+  },
+  "proposed": {
+   "rinkId": "childrens-health-starcenter-w465679289",
+   "adapter": "page",
+   "urls": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey"
+   ],
+   "auto": true
+  }
+ },
+ "childrens-health-starcenter-w506726363": {
+  "name": "Children's Health StarCenter",
+  "website": "https://www.nhl.com/stars/starcenters/locations/mckinney",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey",
+    "https://www.nhl.com/stars/starcenters/public-skating"
+   ]
+  },
+  "proposed": {
+   "rinkId": "childrens-health-starcenter-w506726363",
+   "adapter": "page",
+   "urls": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey"
+   ],
+   "auto": true
+  }
+ },
+ "childrens-health-starcenter-w514366453": {
+  "name": "Children's Health StarCenter",
+  "website": "https://www.nhl.com/stars/starcenters/locations/plano",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey",
+    "https://www.nhl.com/stars/starcenters/public-skating"
+   ]
+  },
+  "proposed": {
+   "rinkId": "childrens-health-starcenter-w514366453",
+   "adapter": "page",
+   "urls": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey"
+   ],
+   "auto": true
+  }
+ },
+ "childrens-health-starcenter-w597906839": {
+  "name": "Children's Health StarCenter",
+  "website": "https://www.nhl.com/stars/starcenters/locations/richardson",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey",
+    "https://www.nhl.com/stars/starcenters/public-skating"
+   ]
+  },
+  "proposed": {
+   "rinkId": "childrens-health-starcenter-w597906839",
+   "adapter": "page",
+   "urls": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey"
+   ],
+   "auto": true
+  }
+ },
+ "childrens-health-starcenter-w643589522": {
+  "name": "Children's Health StarCenter",
+  "website": "https://www.nhl.com/stars/starcenters/locations/farmers-branch",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey",
+    "https://www.nhl.com/stars/starcenters/public-skating"
+   ]
+  },
+  "proposed": {
+   "rinkId": "childrens-health-starcenter-w643589522",
+   "adapter": "page",
+   "urls": [
+    "https://www.nhl.com/stars/starcenters/adult-hockey/schedules",
+    "https://www.nhl.com/stars/starcenters/youth-hockey/youth-open-hockey"
+   ],
+   "auto": true
+  }
+ },
+ "chisago-lakes-arena-w874184257": {
+  "name": "Chisago Lakes Arena",
+  "website": "https://www.chisagolakesarena.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.chisagolakesarena.com/hockeySchedule.htm"
+   ]
+  },
+  "proposed": {
+   "rinkId": "chisago-lakes-arena-w874184257",
+   "adapter": "page",
+   "urls": [
+    "https://www.chisagolakesarena.com/hockeySchedule.htm"
+   ],
+   "auto": true
+  }
+ },
+ "city-ice-pavilion-w265159325": {
+  "name": "City Ice Pavilion",
+  "website": "https://www.cityicepavilion.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "icepavilion",
+   "ics": [],
+   "pages": [
+    "https://www.cityicepavilion.com/adult-open-hockey/",
+    "https://www.cityicepavilion.com/stick-and-puck-ice/",
+    "https://www.cityicepavilion.com/freestyle-2/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "city-ice-pavilion-w265159325",
+   "adapter": "daysmart",
+   "company": "icepavilion",
+   "auto": true
+  },
+  "added": true
+ },
+ "clinton-square-ice-rink-seasonal-n3276101258": {
+  "name": "Clinton Square Ice Rink (Seasonal)",
+  "website": "https://www.syracuse.ny.us/parks/clintonsquarerink.html",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "collinsmoylan-arena-w213370506": {
+  "name": "Collins/Moylan Arena",
+  "website": "https://fmcicesports.com/rink/greenfield-collinsmoylan-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/greenfield-collinsmoylan-arena/"
+ },
+ "connery-skating-rink-w29749785": {
+  "name": "Connery Skating Rink",
+  "website": "https://fmcicesports.com/rink/lynn-connery-skating-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/lynn-connery-skating-arena/"
+ },
+ "cronin-memorial-skating-arena-w29964880": {
+  "name": "Cronin Memorial Skating Arena",
+  "website": "https://fmcicesports.com/rink/revere-cronin-skating-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/revere-cronin-skating-arena/"
+ },
+ "curry-village-ice-skating-rink-w164056146": {
+  "name": "Curry Village Ice Skating Rink",
+  "website": "https://www.travelyosemite.com/winter/curry-village-ice-skating-rink/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "cyr-arena-w216137060": {
+  "name": "Cyr Arena",
+  "website": "https://www.springfield-ma.gov/park/cyr",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.springfield-ma.gov/calendar/",
+    "https://www.springfield-ma.gov/dpw/bulk-pickup",
+    "https://www.springfield-ma.gov/code/inspector"
+   ]
+  },
+  "proposed": {
+   "rinkId": "cyr-arena-w216137060",
+   "adapter": "page",
+   "urls": [
+    "https://www.springfield-ma.gov/calendar/",
+    "https://www.springfield-ma.gov/dpw/bulk-pickup"
+   ],
+   "auto": true
+  }
+ },
+ "daly-rink-w29930569": {
+  "name": "Daly Rink",
+  "website": "https://www.dalyrink.org/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://dalyrink.org/public-skating",
+    "https://dalyrink.org/calendar"
+   ]
+  },
+  "proposed": {
+   "rinkId": "daly-rink-w29930569",
+   "adapter": "page",
+   "urls": [
+    "https://dalyrink.org/public-skating",
+    "https://dalyrink.org/calendar"
+   ],
+   "auto": true
+  }
+ },
+ "danbury-ice-arena-w147997530": {
+  "name": "Danbury Ice Arena",
+  "website": "https://danburyice.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://danburyice.com/public-sessions/",
+    "https://danburyarena.ezfacility.com/Sessions"
+   ]
+  },
+  "proposed": {
+   "rinkId": "danbury-ice-arena-w147997530",
+   "adapter": "page",
+   "urls": [
+    "https://danburyice.com/public-sessions/",
+    "https://danburyarena.ezfacility.com/Sessions"
+   ],
+   "auto": true
+  }
+ },
+ "daniel-v-capuano-ice-rink-w1231033038": {
+  "name": "Daniel V. Capuano Ice Rink",
+  "website": "https://www.evergreenpark-ill.com/Facilities/Facility/Details/Daniel-V-Capuano-Ice-Rink-13",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "daytona-ice-arena-w475172506": {
+  "name": "Daytona Ice Arena",
+  "website": "https://daytonaicearena.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://daytonaicearena.com/public-skate/",
+    "https://daytonaicearena.com/facility-calendar/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "daytona-ice-arena-w475172506",
+   "adapter": "page",
+   "urls": [
+    "https://daytonaicearena.com/public-skate/",
+    "https://daytonaicearena.com/facility-calendar/"
+   ],
+   "auto": true
+  }
+ },
+ "devonaire-woods-ice-arena-w304329376": {
+  "name": "Devonaire Woods Ice Arena",
+  "website": "https://www.eddieedgar.org/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "drake-arena-w102646959": {
+  "name": "Drake Arena",
+  "website": "https://www.spa.edu/page.cfm?p=754",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /page.cfm"
+ },
+ "driscoll-skating-arena-w213015433": {
+  "name": "Driscoll Skating Arena",
+  "website": "https://fmcicesports.com/rink/fall-river-driscoll-skating-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/fall-river-driscoll-skating-arena/"
+ },
+ "dublin-iceland-n5199321665": {
+  "name": "Dublin Iceland",
+  "website": "https://www.dubliniceland.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "east-alton-ice-arena-w713156798": {
+  "name": "East Alton Ice Arena",
+  "website": "https://eastaltonicearena.org/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.eastaltonicearena.org/public_skate",
+    "https://www.eastaltonicearena.org/calendar",
+    "https://eastaltonicearena.org/calendar"
+   ]
+  },
+  "proposed": {
+   "rinkId": "east-alton-ice-arena-w713156798",
+   "adapter": "page",
+   "urls": [
+    "https://www.eastaltonicearena.org/public_skate",
+    "https://www.eastaltonicearena.org/calendar"
+   ],
+   "auto": true
+  }
+ },
+ "east-haven-veterans-memorial-ice-rink-w742172653": {
+  "name": "East Haven Veterans Memorial Ice Rink",
+  "website": "https://www.facebook.com/163785623642175",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /163785623642175"
+ },
+ "east-west-ice-palace-w449984027": {
+  "name": "East West Ice Palace",
+  "website": "https://www.eastwesticepalace.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.eastwesticepalace.com/public-skating.html"
+   ]
+  },
+  "proposed": {
+   "rinkId": "east-west-ice-palace-w449984027",
+   "adapter": "page",
+   "urls": [
+    "https://www.eastwesticepalace.com/public-skating.html"
+   ],
+   "auto": true
+  }
+ },
+ "eccles-ice-center-w37178746": {
+  "name": "Eccles Ice Center",
+  "website": "https://www.ecclesice.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.ecclesice.com/public-skating",
+    "https://www.ecclesice.com/daily-schedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "eccles-ice-center-w37178746",
+   "adapter": "page",
+   "urls": [
+    "https://www.ecclesice.com/public-skating",
+    "https://www.ecclesice.com/daily-schedule"
+   ],
+   "auto": true
+  }
+ },
+ "ed-burns-arena-w196458294": {
+  "name": "Ed Burns Arena",
+  "website": "https://arlingtonma.myrec.com/info/facilities/details.aspx?FacilityID=13439",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://arlingtonma.myrec.com/info/calendar/default.aspx",
+    "https://arlingtonma.myrec.com/info/calendar/default.aspx?FacilityID=13439&AreaID=0",
+    "https://arlingtonma.myrec.com/info/calendar/list.aspx?FacilityID=13439&AreaID=0"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ed-burns-arena-w196458294",
+   "adapter": "page",
+   "urls": [
+    "https://arlingtonma.myrec.com/info/calendar/default.aspx",
+    "https://arlingtonma.myrec.com/info/calendar/default.aspx?FacilityID=13439&AreaID=0"
+   ],
+   "auto": true
+  }
+ },
+ "eddie-edgar-arena-w238135166": {
+  "name": "Eddie Edgar Arena",
+  "website": "https://www.eddieedgar.org/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "edge-sports-center-w73863033": {
+  "name": "Edge Sports Center",
+  "website": "https://www.theedgesportscenter.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://theedgesportscenter.com/services/public-ice-schedule/",
+    "https://theedgesportscenter.com/services/public-turf-schedule/",
+    "https://theedgesportscenter.com/services/freestyle-skating/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "edge-sports-center-w73863033",
+   "adapter": "page",
+   "urls": [
+    "https://theedgesportscenter.com/services/public-ice-schedule/",
+    "https://theedgesportscenter.com/services/public-turf-schedule/"
+   ],
+   "auto": true
+  }
+ },
+ "edward-t-barry-ice-rink-n9644856258": {
+  "name": "Edward T. Barry Ice Rink",
+  "website": "https://www.beaconsathletics.com/sports/2020/5/28/inside-athletics-ice-rink.aspx",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /sports/2020/5/28/inside-athletics-ice-rink.aspx"
+ },
+ "emmons-horrigan-oneil-memorial-rink-w29642892": {
+  "name": "Emmons Horrigan O'Neil Memorial Rink",
+  "website": "https://www.mass.gov/locations/dcr-emmons-horrigan-oneil-memorial-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /locations/dcr-emmons-horrigan-oneil-memorial-rink"
+ },
+ "empire-state-plaza-ice-rink-seasonal-w102586985": {
+  "name": "Empire State Plaza Ice Rink (seasonal)",
+  "website": "https://empirestateplaza.ny.gov/ice-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /ice-rink"
+ },
+ "evans-on-ice-n13433562489": {
+  "name": "Evans on Ice",
+  "website": "https://www.evansonice.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.evansonice.com/season-calendar"
+   ]
+  },
+  "proposed": {
+   "rinkId": "evans-on-ice-n13433562489",
+   "adapter": "page",
+   "urls": [
+    "https://www.evansonice.com/season-calendar"
+   ],
+   "auto": true
+  }
+ },
+ "ewigleben-sports-complex-w208631113": {
+  "name": "Ewigleben Sports Complex",
+  "website": "https://www.ferrisstatebulldogs.com/information/facilities/winkarena",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from www.ferrisstatebulldogs.com"
+ },
+ "falmouth-ice-arena-w624510501": {
+  "name": "Falmouth Ice Arena",
+  "website": "https://www.falmouthicearena.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://falmouthicearena.sportsengine-prelive.com/public-skating",
+    "https://campscui.active.com/orgs/PVHockeyDevelopmentLLC#/selectSessions/826202/filter/types=1795435"
+   ]
+  },
+  "proposed": {
+   "rinkId": "falmouth-ice-arena-w624510501",
+   "adapter": "page",
+   "urls": [
+    "https://falmouthicearena.sportsengine-prelive.com/public-skating",
+    "https://campscui.active.com/orgs/PVHockeyDevelopmentLLC#/selectSessions/826202/filter/types=1795435"
+   ],
+   "auto": true
+  }
+ },
+ "fara-family-park-ice-rink-w1535969253": {
+  "name": "Fara Family Park Ice Rink",
+  "website": "https://www.brparks.org/ice-rink",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "fessenden-ice-rink-w214744835": {
+  "name": "Fessenden Ice Rink",
+  "website": "https://www.fessenden.org/About/Campus-Rental/Ice-Rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /About/Campus-Rental/Ice-Rink"
+ },
+ "fitzpatrick-arena-w213618261": {
+  "name": "Fitzpatrick Arena",
+  "website": "https://fmcicesports.com/rink/holyoke-fitzpatrick-skating-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/holyoke-fitzpatrick-skating-arena/"
+ },
+ "flyers-training-center-w385459976": {
+  "name": "Flyers Training Center",
+  "website": "https://www.flyerstrainingcenter.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "flyers",
+   "ics": [],
+   "pages": [
+    "https://www.flyerstrainingcenter.com/calendar-online-registrations/public-skating-1",
+    "https://www.flyerstrainingcenter.com/calendar-online-registrations/freestyle",
+    "https://www.flyerstrainingcenter.com/calendar-online-registrations/open-hockey"
+   ]
+  },
+  "proposed": {
+   "rinkId": "flyers-training-center-w385459976",
+   "adapter": "daysmart",
+   "company": "flyers",
+   "auto": true
+  },
+  "added": true
+ },
+ "flynn-rink-w29654467": {
+  "name": "Flynn Rink",
+  "website": "https://www.flynnrink.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://flynnrink.com/schedule/category/stick-practice/",
+    "https://flynnrink.com/public-skate/",
+    "https://flynnrink.com/schedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "flynn-rink-w29654467",
+   "adapter": "page",
+   "urls": [
+    "https://flynnrink.com/schedule/category/stick-practice/",
+    "https://flynnrink.com/public-skate/"
+   ],
+   "auto": true
+  }
+ },
+ "fmc-gardner-veterans-arena-w213306554": {
+  "name": "FMC Gardner Veterans Arena",
+  "website": "https://fmcicesports.com/rink/gardner-gardner-veterans-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/gardner-gardner-veterans-arena/"
+ },
+ "ford-ice-center-bellevue-n7832954151": {
+  "name": "Ford Ice Center Bellevue",
+  "website": "https://www.nhl.com/predators/fordicecenter/bellevue",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "predators",
+   "ics": [],
+   "pages": [
+    "https://www.nhl.com/predators/fordicecenter/public-skating",
+    "https://www.nhl.com/predators/fordicecenter/freestyle-figure-skating",
+    "https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar?location=1"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ford-ice-center-bellevue-n7832954151",
+   "adapter": "daysmart",
+   "company": "predators",
+   "auto": true
+  },
+  "added": true
+ },
+ "ford-ice-center-w513189581": {
+  "name": "Ford Ice Center",
+  "website": "https://www.nhl.com/predators/fordicecenter/public-skating",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "predators",
+   "ics": [],
+   "pages": [
+    "https://www.nhl.com/predators/fordicecenter/public-skating",
+    "https://www.nhl.com/predators/fordicecenter/freestyle-figure-skating",
+    "https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar?location=1"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ford-ice-center-w513189581",
+   "adapter": "daysmart",
+   "company": "predators",
+   "auto": true
+  },
+  "added": true
+ },
+ "founders-memorial-skating-rink-w618707115": {
+  "name": "Founders Memorial Skating Rink",
+  "website": "https://fmcicesports.com/rink/somerville-founders-memorial-rink/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/somerville-founders-memorial-rink/"
+ },
+ "foxboro-sports-center-w213241058": {
+  "name": "Foxboro Sports Center",
+  "website": "https://www.foxborosportscenter.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "francis-l-murphy-skating-rink-w29518629": {
+  "name": "Francis L. Murphy Skating Rink",
+  "website": "https://www.mass.gov/locations/dcr-murphy-memorial-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /locations/dcr-murphy-memorial-rink"
+ },
+ "fraser-figure-skating-club-n9962402857": {
+  "name": "Fraser Figure Skating Club",
+  "website": "https://www.fraserfsc.com/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "gallant-arena-n9481799996": {
+  "name": "Gallant Arena",
+  "website": "https://merrimackathletics.com/facilities/gallant-arena/5",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /facilities/gallant-arena/5"
+ },
+ "gallo-ice-arena-w212140875": {
+  "name": "Gallo Ice Arena",
+  "website": "https://galloarena.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [
+    "https://calendar.google.com/calendar/ical/njjeeo1nq6emm6l16dq6k0ulo8%40group.calendar.google.com/public/basic.ics"
+   ],
+   "pages": [
+    "https://galloarena.com/calendars/canal-youth-hockey/",
+    "https://galloarena.com/what-we-offer/summer-freestyle-sessions-specialty-classes/",
+    "https://galloarena.com/what-we-offer/stick-time/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "gallo-ice-arena-w212140875",
+   "adapter": "ics",
+   "url": "https://calendar.google.com/calendar/ical/njjeeo1nq6emm6l16dq6k0ulo8%40group.calendar.google.com/public/basic.ics",
+   "auto": true
+  },
+  "added": true
+ },
+ "generations-park-ice-skating-rink-w1290305019": {
+  "name": "Generations Park Ice Skating Rink",
+  "website": "https://www.bridgewater.town/attractions/generations_park/index.php",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.bridgewater.town/calendar.php",
+    "https://www.bridgewater.town/town_hall/meeting_schedule.php"
+   ]
+  },
+  "proposed": {
+   "rinkId": "generations-park-ice-skating-rink-w1290305019",
+   "adapter": "page",
+   "urls": [
+    "https://www.bridgewater.town/calendar.php",
+    "https://www.bridgewater.town/town_hall/meeting_schedule.php"
+   ],
+   "auto": true
+  }
+ },
+ "greensboro-ice-house-n12547719224": {
+  "name": "Greensboro Ice House",
+  "website": "https://greensboroice.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://greensboroice.com/freestyle/",
+    "https://greensboroice.com/open-hockey/",
+    "https://greensboroice.com/open-hockey/#stickandpuck"
+   ]
+  },
+  "proposed": {
+   "rinkId": "greensboro-ice-house-n12547719224",
+   "adapter": "page",
+   "urls": [
+    "https://greensboroice.com/freestyle/",
+    "https://greensboroice.com/open-hockey/"
+   ],
+   "auto": true
+  }
+ },
+ "grover-ice-rink-w805819180": {
+  "name": "Grover Ice Rink",
+  "website": "https://groverice.com/",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from groverice.com"
+ },
+ "hallenborg-ice-pavilion-w212086731": {
+  "name": "Hallenborg Ice Pavilion",
+  "website": "https://www.billericak12.com/district/hallenborg-ice-pavilion",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from www.billericak12.com"
+ },
+ "ham-arena-w699800773": {
+  "name": "Ham Arena",
+  "website": "https://hamarena.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://hamarena.com/public-skating/",
+    "https://hamarena.com/stick-puck/",
+    "https://hamarena.com/schedules/women/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ham-arena-w699800773",
+   "adapter": "page",
+   "urls": [
+    "https://hamarena.com/public-skating/",
+    "https://hamarena.com/stick-puck/"
+   ],
+   "auto": true
+  }
+ },
+ "hart-center-rink-n9448571592": {
+  "name": "Hart Center Rink",
+  "website": "https://goholycross.com/facilities/hart-center-rink/6",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /facilities/hart-center-rink/6"
+ },
+ "hat-trick-training-center-n9579766437": {
+  "name": "Hat Trick Training Center",
+  "website": "https://hattricktrainingcenter.com/",
+  "checked": "2026-12-28",
+  "error": "HTTP 522 from hattricktrainingcenter.com"
+ },
+ "hayden-recreation-centre-ice-facility-w1044516970": {
+  "name": "Hayden Recreation Centre Ice Facility",
+  "website": "https://www.jwhayden.org/ice-facility",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.jwhayden.org"
+ },
+ "hayward-sports-center-w369020824": {
+  "name": "Hayward Sports Center",
+  "website": "https://www.haywardsportscenter.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "hetland-arena-w214708011": {
+  "name": "Hetland Arena",
+  "website": "https://fmcicesports.com/rink/new-bedford-hetland-skating-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/new-bedford-hetland-skating-arena/"
+ },
+ "hidden-pond-park-r6863667": {
+  "name": "Hidden Pond Park",
+  "website": "https://www.therinx.com/hauppauge",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "hobomock-arenas-w213953667": {
+  "name": "Hobomock Arenas",
+  "website": "https://hobomockarenas.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "hockey-rink-and-pavilion-w458392246": {
+  "name": "Hockey Rink and Pavilion",
+  "website": "https://www.ship.edu/recreation/outdoor_recreation_facilities/",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.ship.edu"
+ },
+ "hockeytown-usa-w29838570": {
+  "name": "Hockeytown USA",
+  "website": "https://hockeytownsaugus.com/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "holland-arena-w214143170": {
+  "name": "Holland Arena",
+  "website": "https://www.hollandarena.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "horgan-arena-w196410744": {
+  "name": "Horgan Arena",
+  "website": "https://fmcicesports.com/rink/auburn-horgan-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/auburn-horgan-arena/"
+ },
+ "huck-finn-ice-rink-w1024381580": {
+  "name": "Huck Finn Ice Rink",
+  "website": "https://lakecountyco.civiccms.acsitefactory.com/recreation/pages/huck-finn-ice-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /recreation/pages/huck-finn-ice-rink"
+ },
+ "hutchinson-civic-burich-arena-n5636526075": {
+  "name": "Hutchinson Civic / Burich Arena",
+  "website": "https://www.hutchinsonprce.com/burich-arena/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "ice-and-golf-center-at-northwoods-w79590309": {
+  "name": "Ice and Golf Center at Northwoods",
+  "website": "https://northwoodsice.net/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://northwoodsice.net/public-skating/",
+    "https://northwoodsice.net/drop-in-hockey/",
+    "https://northwoodsice.net/freestyle/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ice-and-golf-center-at-northwoods-w79590309",
+   "adapter": "page",
+   "urls": [
+    "https://northwoodsice.net/public-skating/",
+    "https://northwoodsice.net/drop-in-hockey/"
+   ],
+   "auto": true
+  }
+ },
+ "ice-at-the-parks-n4699646080": {
+  "name": "Ice at The Parks",
+  "website": "https://www.iceattheparks.net/Site/Home.html",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.iceattheparks.net"
+ },
+ "ice-centre-at-the-promenade-n4325206379": {
+  "name": "Ice Centre At the Promenade",
+  "website": "https://www.icecentre.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://icecentre.com/schedules/public-skating-schedule/",
+    "https://icecentre.com/schedules/stick-n-puck-schedule/",
+    "https://www.hylandhillshockey.com/schedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ice-centre-at-the-promenade-n4325206379",
+   "adapter": "page",
+   "urls": [
+    "https://icecentre.com/schedules/public-skating-schedule/",
+    "https://icecentre.com/schedules/stick-n-puck-schedule/"
+   ],
+   "auto": true
+  }
+ },
+ "ice-chalet-w263846391": {
+  "name": "Ice Chalet",
+  "website": "https://chaleticerinks.com",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://chaleticerinks.com/publicsessions.htm",
+    "https://chaleticerinks.com/assets/pdfs/annual_calendar.pdf?v=20260902",
+    "https://services.chaleticerinks.com/Facility/GetSchedule?facilityId=c321fa22-6125-4d64-bda6-f07020f66172"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ice-chalet-w263846391",
+   "adapter": "page",
+   "urls": [
+    "https://chaleticerinks.com/publicsessions.htm",
+    "https://chaleticerinks.com/assets/pdfs/annual_calendar.pdf?v=20260902"
+   ],
+   "auto": true
+  }
+ },
+ "ice-complex-w441684143": {
+  "name": "Ice Complex",
+  "website": "https://www.pointmallardpark.com/ice-complex/",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.pointmallardpark.com"
+ },
+ "ice-haus-arena-w234132989": {
+  "name": "Ice Haus Arena",
+  "website": "https://jaypeakresort.com/things-to-do/activities/ice-haus-indoor-arena",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /things-to-do/activities/ice-haus-indoor-arena"
+ },
+ "ice-in-paradise-w471363437": {
+  "name": "Ice in Paradise",
+  "website": "https://www.iceinparadise.org/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "paradise",
+   "ics": [],
+   "pages": [
+    "https://www.iceinparadise.org/public-session",
+    "https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ice-in-paradise-w471363437",
+   "adapter": "daysmart",
+   "company": "paradise",
+   "auto": true
+  },
+  "added": true
+ },
+ "ice-line-quad-rinks-w75493780": {
+  "name": "Ice Line Quad Rinks",
+  "website": "https://iceline.pointstreaksites.com/view/iceline",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "ice-palace-hawaii-n7718913777": {
+  "name": "Ice Palace Hawaii",
+  "website": "https://www.icepalacehawaii.com/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "ice-rink-seasonal-w660205169": {
+  "name": "Ice Rink (seasonal)",
+  "website": "https://www.nga.gov/visit/ice-rink.html",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /visit/ice-rink.html"
+ },
+ "ice-skate-usa-w393693403": {
+  "name": "Ice Skate USA",
+  "website": "https://www.iceskatememorialcity.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "iceoplex-n11768306464": {
+  "name": "Iceoplex",
+  "website": "https://www.iceoplexsimivalley.com",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.iceoplexsimivalley.com/public.html",
+    "https://member.daysmartrecreation.com/#/online/iceoplex/calendar?location=1"
+   ]
+  },
+  "proposed": {
+   "rinkId": "iceoplex-n11768306464",
+   "adapter": "page",
+   "urls": [
+    "https://www.iceoplexsimivalley.com/public.html",
+    "https://member.daysmartrecreation.com/#/online/iceoplex/calendar?location=1"
+   ],
+   "auto": true
+  }
+ },
+ "iceworks-skating-complex-w398643969": {
+  "name": "Iceworks Skating Complex",
+  "website": "https://iceworks.net",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "icezone-w1227892267": {
+  "name": "iceZone",
+  "website": "https://www.icezonestl.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.icezonestl.com/schedule/facilities"
+   ]
+  },
+  "proposed": {
+   "rinkId": "icezone-w1227892267",
+   "adapter": "page",
+   "urls": [
+    "https://www.icezonestl.com/schedule/facilities"
+   ],
+   "auto": true
+  }
+ },
+ "invisalign-arena-ice-rink-w673931107": {
+  "name": "Invisalign Arena - Ice Rink",
+  "website": "https://www.invisalignarena.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.lanearena.com/skating-schedules"
+   ]
+  },
+  "proposed": {
+   "rinkId": "invisalign-arena-ice-rink-w673931107",
+   "adapter": "page",
+   "urls": [
+    "https://www.lanearena.com/skating-schedules"
+   ],
+   "auto": true
+  }
+ },
+ "jack-kirrane-ice-skating-rink-w212273309": {
+  "name": "Jack Kirrane Ice Skating Rink",
+  "website": "https://brooklinerec.com/152/Kirrane-Ice-Skating-Rink",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "james-mcvann-louis-okeefe-memorial-skating-rink-w215000123": {
+  "name": "James McVann-Louis O’Keefe Memorial Skating Rink",
+  "website": "https://www.peabodyskating.org/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [
+    "https://calendar.google.com/calendar/ical/9uvagr0d9b7hpsc103gjtlm688%40group.calendar.google.com/public/basic.ics"
+   ],
+   "pages": []
+  },
+  "proposed": {
+   "rinkId": "james-mcvann-louis-okeefe-memorial-skating-rink-w215000123",
+   "adapter": "ics",
+   "url": "https://calendar.google.com/calendar/ical/9uvagr0d9b7hpsc103gjtlm688%40group.calendar.google.com/public/basic.ics",
+   "auto": true
+  },
+  "added": true
+ },
+ "james-w-campion-iii-rink-w280649220": {
+  "name": "James W. Campion III Rink",
+  "website": "https://www.campionrink.org/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "hanover",
+   "ics": [],
+   "pages": [
+    "https://www.campionrink.org/programs/campion-hockey-league/https-campionrink-maxgalaxy-net-leagueschedulelist-aspxid5/",
+    "https://www.campionrink.org/programs/public-skating/",
+    "https://www.campionrink.org/programs/freestyle/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "james-w-campion-iii-rink-w280649220",
+   "adapter": "daysmart",
+   "company": "hanover",
+   "auto": true
+  },
+  "added": true
+ },
+ "jim-roche-community-arena-w29890189": {
+  "name": "Jim Roche Community Arena",
+  "website": "https://fmcicesports.com/rink/west-roxbury-jim-roche-community-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/west-roxbury-jim-roche-community-arena/"
+ },
+ "john-a-dobson-ice-arena-w208190095": {
+  "name": "John A. Dobson Ice Arena",
+  "website": "https://www.vailrec.com/vail-recreation/ice-arena",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.vailrec.com"
+ },
+ "john-j-janas-memorial-rink-w214310465": {
+  "name": "John J. Janas Memorial Rink",
+  "website": "https://www.mass.gov/locations/john-j-janas-memorial-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /locations/john-j-janas-memorial-rink"
+ },
+ "junge-pavilion-w468824371": {
+  "name": "Jungé Pavilion",
+  "website": "https://brynathyn.edu/about/campus-and-facilities/junge-pavilion.html",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [
+    "https://calendar.google.com/calendar/ical/NjAyNWYyNmZhMGUyY2RhNjI0MmNlZGI1ODhhZGNlODExZWI2Y2QyODJmZTNmOTIyYWI5Y2QyMWUyODA1YjI2MkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t/public/basic.ics",
+    "https://calendar.google.com/calendar/ical/6025f26fa0e2cda6242cedb588adce811eb6cd282fe3f922ab9cd21e2805b262%40group.calendar.google.com/public/basic.ics"
+   ],
+   "pages": [
+    "https://brynathyn.edu/student-life/events-calendar.html",
+    "https://brynathyn.edu/academics/academic-calendar.html",
+    "https://calendar.google.com/calendar/embed?src=6025f26fa0e2cda6242cedb588adce811eb6cd282fe3f922ab9cd21e2805b262%40group.calendar.google.com&amp;ctz=America%2FNew_York"
+   ]
+  },
+  "proposed": {
+   "rinkId": "junge-pavilion-w468824371",
+   "adapter": "ics",
+   "url": "https://calendar.google.com/calendar/ical/NjAyNWYyNmZhMGUyY2RhNjI0MmNlZGI1ODhhZGNlODExZWI2Y2QyODJmZTNmOTIyYWI5Y2QyMWUyODA1YjI2MkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t/public/basic.ics",
+   "auto": true
+  },
+  "added": true
+ },
+ "kasabuski-rink-w29664735": {
+  "name": "Kasabuski Rink",
+  "website": "https://www.mass.gov/locations/kasabuski-memorial-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /locations/kasabuski-memorial-rink"
+ },
+ "kc-ice-center-r12525735": {
+  "name": "KC Ice Center",
+  "website": "https://www.kcicecenter.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.kcicecenter.com/page/show/292445-stick-time-schedule",
+    "https://www.kcicecenter.com/page/show/292868-public-skate",
+    "https://www.kcicecenter.com/page/show/290365-calendar"
+   ]
+  },
+  "proposed": {
+   "rinkId": "kc-ice-center-r12525735",
+   "adapter": "page",
+   "urls": [
+    "https://www.kcicecenter.com/page/show/292445-stick-time-schedule",
+    "https://www.kcicecenter.com/page/show/292868-public-skate"
+   ],
+   "auto": true
+  }
+ },
+ "kelly-outdoor-rink-w220594085": {
+  "name": "Kelly Outdoor Rink",
+  "website": "https://www.mass.gov/locations/dcr-kelly-outdoor-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /locations/dcr-kelly-outdoor-rink"
+ },
+ "kenner-dome-w542977064": {
+  "name": "Kenner Dome",
+  "website": "https://www.stantontownship.com/kenner-dome/",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.stantontownship.com"
+ },
+ "kent-valley-ice-centre-w53760169": {
+  "name": "Kent Valley Ice Centre",
+  "website": "https://www.kentvalleyicecentre.net/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "kenyon-arena-n4415227095": {
+  "name": "Kenyon Arena",
+  "website": "https://athletics.middlebury.edu/facilities/kenyonarena",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /facilities/kenyonarena"
+ },
+ "kotler-ice-arena-w1499582631": {
+  "name": "Kotler Ice Arena",
+  "website": "https://tetonvalleyfoundation.org/kotlericearena/",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from tetonvalleyfoundation.org"
+ },
+ "la-kings-ice-n9121210556": {
+  "name": "LA Kings Ice",
+  "website": "https://www.lakingsicepv.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "lakingsicepv",
+   "ics": [],
+   "pages": [
+    "https://www.lakingsicepv.com/publicskating"
+   ]
+  },
+  "proposed": {
+   "rinkId": "la-kings-ice-n9121210556",
+   "adapter": "daysmart",
+   "company": "lakingsicepv",
+   "auto": true
+  },
+  "added": true
+ },
+ "lancaster-ice-rink-w80511928": {
+  "name": "Lancaster Ice Rink",
+  "website": "https://www.lancastericerink.org",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://lancastericerink.sportngin.com/freestyle",
+    "https://lancastericerink.sportngin.com/register/form/519274861"
+   ]
+  },
+  "proposed": {
+   "rinkId": "lancaster-ice-rink-w80511928",
+   "adapter": "page",
+   "urls": [
+    "https://lancastericerink.sportngin.com/freestyle",
+    "https://lancastericerink.sportngin.com/register/form/519274861"
+   ],
+   "auto": true
+  }
+ },
+ "lansing-chapman-rink-w1026014847": {
+  "name": "Lansing Chapman Rink",
+  "website": "https://facilities.williams.edu/properties/lansing-chapman/",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from facilities.williams.edu"
+ },
+ "lawler-rink-n9481799995": {
+  "name": "Lawler Rink",
+  "website": "https://merrimackathletics.com/facilities/lawler-arena/24",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /facilities/lawler-arena/24"
+ },
+ "lawrence-larsen-rink-w1049221193": {
+  "name": "Lawrence Larsen Rink",
+  "website": "https://www.town.winthrop.ma.us/lawrence-larsen-rink",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "lawrence-valley-forum-w213698388": {
+  "name": "Lawrence Valley Forum",
+  "website": "https://www.valleyrinks.com/pages/rinks/lawrence/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.valleyrinks.com/pages/booking/stick-puck-reservation/",
+    "https://www.valleyrinks.com/pages/booking/public-skating/",
+    "https://rinks.vahockey.com/pages/booking/public-skating/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "lawrence-valley-forum-w213698388",
+   "adapter": "page",
+   "urls": [
+    "https://www.valleyrinks.com/pages/booking/stick-puck-reservation/",
+    "https://www.valleyrinks.com/pages/booking/public-skating/"
+   ],
+   "auto": true
+  }
+ },
+ "lee-twombly-pond-w366670326": {
+  "name": "Lee Twombly Pond",
+  "website": "https://www.familyice.org/lee-twombly-pond/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://familyice.org/programs/public-skating/",
+    "https://familyice.org/programs/learn-to-skate-usa-program/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "lee-twombly-pond-w366670326",
+   "adapter": "page",
+   "urls": [
+    "https://familyice.org/programs/public-skating/",
+    "https://familyice.org/programs/learn-to-skate-usa-program/"
+   ],
+   "auto": true
+  }
+ },
+ "lexington-ice-center-w402431401": {
+  "name": "Lexington Ice Center",
+  "website": "https://www.lexingtonicecenter.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.lexingtonicecenter.com/skating-schedule",
+    "https://www.lexingtonicecenter.com/session-date-times"
+   ]
+  },
+  "proposed": {
+   "rinkId": "lexington-ice-center-w402431401",
+   "adapter": "page",
+   "urls": [
+    "https://www.lexingtonicecenter.com/skating-schedule",
+    "https://www.lexingtonicecenter.com/session-date-times"
+   ],
+   "auto": true
+  }
+ },
+ "line-creek-community-center-and-ice-arena-w98315661": {
+  "name": "Line Creek Community Center and Ice Arena",
+  "website": "https://kcparks.org/facility/line-creek/",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from kcparks.org"
+ },
+ "lions-park-skating-rink-w890992454": {
+  "name": "Lions Park Skating Rink",
+  "website": "https://www.shakopeemn.gov/recreation/recreation-facilities/outdoor-ice-rinks",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.shakopeemn.gov"
+ },
+ "lishness-ice-rink-w279027272": {
+  "name": "Lishness Ice Rink",
+  "website": "https://www.brunswickme.gov/Facilities/Facility/Details/Lishness-Hockey-Rink-46",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "little-bear-east-arena-n13988388596": {
+  "name": "Little Bear East Arena",
+  "website": "https://www.littlebeararena.com/icearena",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.littlebeararena.com/rinkschedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "little-bear-east-arena-n13988388596",
+   "adapter": "page",
+   "urls": [
+    "https://www.littlebeararena.com/rinkschedule"
+   ],
+   "auto": true
+  }
+ },
+ "loconte-ice-rink-w29950241": {
+  "name": "LoConte Ice Rink",
+  "website": "https://medfordma.myrec.com/info/facilities/details.aspx?FacilityID=14780",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://medfordma.myrec.com/info/calendar/default.aspx",
+    "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780&AreaID=0",
+    "https://medfordma.myrec.com/info/calendar/list.aspx?FacilityID=14780&AreaID=0"
+   ]
+  },
+  "proposed": {
+   "rinkId": "loconte-ice-rink-w29950241",
+   "adapter": "page",
+   "urls": [
+    "https://medfordma.myrec.com/info/calendar/default.aspx",
+    "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780&AreaID=0"
+   ],
+   "auto": true
+  }
+ },
+ "loring-arena-w213263483": {
+  "name": "Loring Arena",
+  "website": "https://www.framinghamma.gov/678/Loring-Arena",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.framinghamma.gov/3662/Public-Meeting-Calendar",
+    "https://www.framinghamma.gov/1017/Public-Skating",
+    "https://www.framinghamma.gov/1020/Stick-Time"
+   ]
+  },
+  "proposed": {
+   "rinkId": "loring-arena-w213263483",
+   "adapter": "page",
+   "urls": [
+    "https://www.framinghamma.gov/3662/Public-Meeting-Calendar",
+    "https://www.framinghamma.gov/1017/Public-Skating"
+   ],
+   "auto": true
+  }
+ },
+ "lossone-rink-w212940538": {
+  "name": "Lossone Rink",
+  "website": "https://www.williston.com/athletics/our-facilities/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.williston.com/campus-info/calendar-events/",
+    "https://www.williston.com/athletics/teams-schedules/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "lossone-rink-w212940538",
+   "adapter": "page",
+   "urls": [
+    "https://www.williston.com/campus-info/calendar-events/",
+    "https://www.williston.com/athletics/teams-schedules/"
+   ],
+   "auto": true
+  }
+ },
+ "magic-elm-skateland-w931450931": {
+  "name": "Magic Elm Skateland",
+  "website": "https://www.magicelmskateland.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.magicelmskateland.com/skating-schedule",
+    "https://www.magicelmskateland.com/special-events/month"
+   ]
+  },
+  "proposed": {
+   "rinkId": "magic-elm-skateland-w931450931",
+   "adapter": "page",
+   "urls": [
+    "https://www.magicelmskateland.com/skating-schedule",
+    "https://www.magicelmskateland.com/special-events/month"
+   ],
+   "auto": true
+  }
+ },
+ "malden-valley-forum-w29867180": {
+  "name": "Malden Valley Forum",
+  "website": "https://www.valleyrinks.com/pages/rinks/malden/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.valleyrinks.com/pages/booking/stick-puck-reservation/",
+    "https://www.valleyrinks.com/pages/booking/public-skating/",
+    "https://www.valleyrinks.com/pages/booking/free-style-reservation/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "malden-valley-forum-w29867180",
+   "adapter": "page",
+   "urls": [
+    "https://www.valleyrinks.com/pages/booking/stick-puck-reservation/",
+    "https://www.valleyrinks.com/pages/booking/public-skating/"
+   ],
+   "auto": true
+  }
+ },
+ "mandt-community-center-w333373464": {
+  "name": "Mandt Community Center",
+  "website": "https://www.stoughtonmandtcenter.com",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "mark-bavis-sports-complex-w215867869": {
+  "name": "Mark Bavis Sports Complex",
+  "website": "https://www.markbavissportscomplex.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://markbavis.finnlyconnect.com/schedule/649"
+   ]
+  },
+  "proposed": {
+   "rinkId": "mark-bavis-sports-complex-w215867869",
+   "adapter": "page",
+   "urls": [
+    "https://markbavis.finnlyconnect.com/schedule/649"
+   ],
+   "auto": true
+  }
+ },
+ "marketstreet-rink-n9579766445": {
+  "name": "MarketStreet Rink",
+  "website": "https://marketstreetlynnfield.com/about/marketstreet-rink/",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from marketstreetlynnfield.com"
+ },
+ "marthas-vineyard-ice-arena-w214928532": {
+  "name": "Martha’s Vineyard Ice Arena",
+  "website": "https://www.ymcamv.org/mv-ice-arena",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.ymcamv.org/ice-arena/public-skating/",
+    "https://www.ymcamv.org/experience/health-wellness/classes-schedules/",
+    "https://www.ymcamv.org/experience/aquatics/classes-pool-schedule/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "marthas-vineyard-ice-arena-w214928532",
+   "adapter": "page",
+   "urls": [
+    "https://www.ymcamv.org/ice-arena/public-skating/",
+    "https://www.ymcamv.org/experience/health-wellness/classes-schedules/"
+   ],
+   "auto": true
+  }
+ },
+ "mccollum-hockey-arena-w213321856": {
+  "name": "McCollum Hockey Arena",
+  "website": "https://www.nmhschool.org/athletics",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /athletics"
+ },
+ "metropolis-skating-rink-w172442880": {
+  "name": "Metropolis Skating Rink",
+  "website": "https://cantonma.myrec.com/info/facilities/details.aspx?FacilityID=11542",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://cantonma.myrec.com/info/calendar/default.aspx",
+    "https://cantonma.myrec.com/info/calendar/default.aspx?FacilityID=11542&AreaID=0",
+    "https://cantonma.myrec.com/info/calendar/list.aspx?FacilityID=11542&AreaID=0"
+   ]
+  },
+  "proposed": {
+   "rinkId": "metropolis-skating-rink-w172442880",
+   "adapter": "page",
+   "urls": [
+    "https://cantonma.myrec.com/info/calendar/default.aspx",
+    "https://cantonma.myrec.com/info/calendar/default.aspx?FacilityID=11542&AreaID=0"
+   ],
+   "auto": true
+  }
+ },
+ "midway-plaisance-ice-rink-w152284266": {
+  "name": "Midway Plaisance Ice Rink",
+  "website": "https://www.chicagoparkdistrict.com/parks-facilities/midway-plaisance-ice-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /parks-facilities/midway-plaisance-ice-rink"
+ },
+ "mta-events-center-w352652695": {
+  "name": "MTA Events Center",
+  "website": "https://www.cityofpalmer.org/index.asp?Type=B_BASIC&SEC={1EABCD36-84CF-407F-ACE2-83381AE46FD6}",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from www.cityofpalmer.org"
+ },
+ "nantucket-ice-w213827542": {
+  "name": "Nantucket Ice",
+  "website": "https://nantucketice.org",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "navin-arena-w214495261": {
+  "name": "Navin Arena",
+  "website": "https://fmcicesports.com/rink/marlboro-navin-skating-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/marlboro-navin-skating-arena/"
+ },
+ "nelson-center-ice-rink-w1013184259": {
+  "name": "Nelson Center Ice Rink",
+  "website": "https://www.springfieldparks.org/locations/47/nelson-center-ice-rink/springfield/facility-details",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://web2.myvscloud.com/wbwsc/ilspringfieldwt.wsc/search.html?module=AR&amp;type=ICESPORT&amp;SessionID=00cc5927f3b7d30c558577e2199d89d1fa02f1866a634f0540a4e253ba1b48cbeabba88bac30601db7e01624a1066da02fe0f3e25e53d7db058a2267b89592d3&amp;_csrf_token=f7a0763e1f483b7bbb858130070215a1af3a6eb83c99ce52f6d60fc681b38c4b",
+    "https://web2.myvscloud.com/wbwsc/ilspringfieldwt.wsc/search.html?module=FR&amp;type=BIRTHDAY%20PARTIES&amp;SessionID=83bd6c2a9854518dc6d1a126c29ae1ef513a87390865e13c2dda762a56cbf98f06eaf0e62a5223cf7bf802d2d2a732a4a9dd21a0f34998fa758c73306071b6e6&amp;_csrf_token=8fc6bdd7aeec31553f075bbc96bd7b1e439bf3f745410cb8ada89441d4383d3f",
+    "https://web2.myvscloud.com/wbwsc/ilspringfieldwt.wsc/search.html?module=AR&amp;type=ICESPORT&amp;SessionID=e6b2e01cb10d470cf6c246fd8be69464c071aa810431ced737305ceea0a0a51b9a6315b6edad0c96e88e1579959b96ed0886a7495972b415a81eb3fd29b367c3&amp;_csrf_token=3b79ab778242add1ee81c137216b19111b49a60e6bc75de17b9a07e726cf5c15"
+   ]
+  },
+  "proposed": {
+   "rinkId": "nelson-center-ice-rink-w1013184259",
+   "adapter": "page",
+   "urls": [
+    "https://web2.myvscloud.com/wbwsc/ilspringfieldwt.wsc/search.html?module=AR&amp;type=ICESPORT&amp;SessionID=00cc5927f3b7d30c558577e2199d89d1fa02f1866a634f0540a4e253ba1b48cbeabba88bac30601db7e01624a1066da02fe0f3e25e53d7db058a2267b89592d3&amp;_csrf_token=f7a0763e1f483b7bbb858130070215a1af3a6eb83c99ce52f6d60fc681b38c4b",
+    "https://web2.myvscloud.com/wbwsc/ilspringfieldwt.wsc/search.html?module=FR&amp;type=BIRTHDAY%20PARTIES&amp;SessionID=83bd6c2a9854518dc6d1a126c29ae1ef513a87390865e13c2dda762a56cbf98f06eaf0e62a5223cf7bf802d2d2a732a4a9dd21a0f34998fa758c73306071b6e6&amp;_csrf_token=8fc6bdd7aeec31553f075bbc96bd7b1e439bf3f745410cb8ada89441d4383d3f"
+   ],
+   "auto": true
+  }
+ },
+ "new-england-sports-village-w727852209": {
+  "name": "New England Sports Village",
+  "website": "https://www.nesportsvillage.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://booking.nesportsvillage.com/book?type=public_skating",
+    "https://booking.nesportsvillage.com/book?type=stick_time",
+    "https://www.nesportsvillage.com/public-sessions/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "new-england-sports-village-w727852209",
+   "adapter": "page",
+   "urls": [
+    "https://booking.nesportsvillage.com/book?type=public_skating",
+    "https://booking.nesportsvillage.com/book?type=stick_time"
+   ],
+   "auto": true
+  }
+ },
+ "norfolk-ice-arena-w214826017": {
+  "name": "Norfolk Ice Arena",
+  "website": "https://norfolkarena.com",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [
+    "https://calendar.google.com/calendar/ical/bm9yZm9sa2FyZW5hLmNvbV9mdDRwc3JmM3MzMjFzcTV2Y2hxb2ptZmkza0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t/public/basic.ics"
+   ],
+   "pages": [
+    "https://norfolkarena.com/index.php/publicskating/",
+    "https://norfolkarena.com/index.php/freestyle-skating/",
+    "https://norfolkarena.com/index.php/schedule/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "norfolk-ice-arena-w214826017",
+   "adapter": "ics",
+   "url": "https://calendar.google.com/calendar/ical/bm9yZm9sa2FyZW5hLmNvbV9mdDRwc3JmM3MzMjFzcTV2Y2hxb2ptZmkza0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t/public/basic.ics",
+   "auto": true
+  },
+  "added": true
+ },
+ "northeast-ice-arena-w92914660": {
+  "name": "Northeast Ice Arena",
+  "website": "https://www.minneapolisparks.org/parks__destinations/parks__lakes/northeast_ice_arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /parks__destinations/parks__lakes/northeast_ice_arena/"
+ },
+ "northwell-health-ice-center-w458689007": {
+  "name": "Northwell Health Ice Center",
+  "website": "https://islanders.ice.nhl.com/club/microhome.htm?location=/northwell",
+  "checked": "2026-12-28",
+  "error": "HTTP 530 from islanders.ice.nhl.com"
+ },
+ "ntprd-chiller-w628325934": {
+  "name": "NTPRD Chiller",
+  "website": "https://www.ntprdchiller.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.ntprdchiller.com/freestyle.cfm?EventType=FS",
+    "https://www.ntprdchiller.com/skating.cfm",
+    "https://www.ntprdchiller.com/rinksched.cfm"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ntprd-chiller-w628325934",
+   "adapter": "page",
+   "urls": [
+    "https://www.ntprdchiller.com/freestyle.cfm?EventType=FS",
+    "https://www.ntprdchiller.com/skating.cfm"
+   ],
+   "auto": true
+  }
+ },
+ "oakland-ice-center-w36978310": {
+  "name": "Oakland Ice Center",
+  "website": "https://www.oaklandice.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "sharks",
+   "ics": [],
+   "pages": [
+    "https://www.oaklandice.com/public-skate",
+    "https://www.oaklandice.com/public-skate/holidayice",
+    "https://www.oaklandice.com/adult-hockey/drop-in"
+   ]
+  },
+  "proposed": {
+   "rinkId": "oakland-ice-center-w36978310",
+   "adapter": "daysmart",
+   "company": "sharks",
+   "auto": true
+  },
+  "added": true
+ },
+ "obrien-ice-rink-w798054601": {
+  "name": "O'Brien Ice Rink",
+  "website": "https://www.woburnyouthhockey.org/about/o-brien-ice-rink-information/2071",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "oceanside-ice-arena-w496496517": {
+  "name": "Oceanside Ice Arena",
+  "website": "https://www.oceansideicearena.net/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "ohiohealth-chiller-dublin-w452588363": {
+  "name": "OhioHealth Chiller Dublin",
+  "website": "https://thechiller.com/",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from thechiller.com"
+ },
+ "ohiohealth-chiller-easton-w67476707": {
+  "name": "OhioHealth Chiller Easton",
+  "website": "https://www.thechiller.com/",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from www.thechiller.com"
+ },
+ "ohiohealth-chiller-ice-works-w507873917": {
+  "name": "OhioHealth Chiller Ice Works",
+  "website": "https://www.thechiller.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.thechiller.com/public-skating",
+    "https://www.thechiller.com/rink_schedule.cfm",
+    "https://www.thechiller.com/figure-skating"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ohiohealth-chiller-ice-works-w507873917",
+   "adapter": "page",
+   "urls": [
+    "https://www.thechiller.com/public-skating",
+    "https://www.thechiller.com/rink_schedule.cfm"
+   ],
+   "auto": true
+  }
+ },
+ "ohiohealth-chiller-north-w42606327": {
+  "name": "OhioHealth Chiller North",
+  "website": "https://www.thechiller.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.thechiller.com/public-skating",
+    "https://www.thechiller.com/rink_schedule.cfm",
+    "https://www.thechiller.com/figure-skating"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ohiohealth-chiller-north-w42606327",
+   "adapter": "page",
+   "urls": [
+    "https://www.thechiller.com/public-skating",
+    "https://www.thechiller.com/rink_schedule.cfm"
+   ],
+   "auto": true
+  }
+ },
+ "olbrich-park-hockey-rink-w1348623701": {
+  "name": "Olbrich Park - Hockey Rink",
+  "website": "https://www.cityofmadison.com/parks/find-a-park/facilities/iceRink.cfm?id=9",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /parks/find-a-park/facilities/iceRink.cfm"
+ },
+ "olympicview-arena-w341902322": {
+  "name": "Olympicview Arena",
+  "website": "https://www.olympicviewarena.com",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "orr-rink-w217242703": {
+  "name": "Orr Rink",
+  "website": "https://athletics.amherst.edu/facilities/orr-rink/15",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /facilities/orr-rink/15"
+ },
+ "owens-recreation-center-w63905722": {
+  "name": "Owens Recreation Center",
+  "website": "https://peoriaparks.org/places/owens-center/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://peoriaparks.org/wp-content/uploads/Public-Skate-Schedule-December-2026.pdf",
+    "https://peoriaparks.org/wp-content/uploads/Public-Skate-Schedule-January-2027.pdf",
+    "https://peoriaparks.org/wp-content/uploads/Developmental-Hockey-Schedule-December-2026.pdf"
+   ]
+  },
+  "proposed": {
+   "rinkId": "owens-recreation-center-w63905722",
+   "adapter": "page",
+   "urls": [
+    "https://peoriaparks.org/wp-content/uploads/Public-Skate-Schedule-December-2026.pdf",
+    "https://peoriaparks.org/wp-content/uploads/Public-Skate-Schedule-January-2027.pdf"
+   ],
+   "auto": true
+  }
+ },
+ "palm-beach-ice-works-n13384671096": {
+  "name": "Palm Beach Ice Works",
+  "website": "https://www.palmbeachiceworks.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.palmbeachiceworks.com/stick-n-puck",
+    "https://www.palmbeachiceworks.com/public-skating",
+    "https://www.palmbeachiceworks.com/calendar"
+   ]
+  },
+  "proposed": {
+   "rinkId": "palm-beach-ice-works-n13384671096",
+   "adapter": "page",
+   "urls": [
+    "https://www.palmbeachiceworks.com/stick-n-puck",
+    "https://www.palmbeachiceworks.com/public-skating"
+   ],
+   "auto": true
+  }
+ },
+ "palouse-ice-rink-w538030889": {
+  "name": "Palouse Ice Rink",
+  "website": "https://palouseicerink.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://palouseicerink.com/hockey/league-schedule/",
+    "https://palouseicerink.com/skate/public-skate/",
+    "https://palouseicerink.com/hockey/open-hockey/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "palouse-ice-rink-w538030889",
+   "adapter": "page",
+   "urls": [
+    "https://palouseicerink.com/hockey/league-schedule/",
+    "https://palouseicerink.com/skate/public-skate/"
+   ],
+   "auto": true
+  }
+ },
+ "paul-t-gilmartin-memorial-arena-w213449775": {
+  "name": "Paul T. Gilmartin Memorial Arena",
+  "website": "https://www.valleyrinks.com/pages/rinks/haverhill/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.valleyrinks.com/pages/booking/stick-puck-reservation/",
+    "https://www.valleyrinks.com/pages/booking/public-skating/",
+    "https://rinks.vahockey.com/pages/booking/public-skating/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "paul-t-gilmartin-memorial-arena-w213449775",
+   "adapter": "page",
+   "urls": [
+    "https://www.valleyrinks.com/pages/booking/stick-puck-reservation/",
+    "https://www.valleyrinks.com/pages/booking/public-skating/"
+   ],
+   "auto": true
+  }
+ },
+ "pekin-memorial-ice-arena-w275833499": {
+  "name": "Pekin Memorial Ice Arena",
+  "website": "https://www.pekinparkdistrict.org/icearenainfo.html",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.pekinparkdistrict.org"
+ },
+ "pepsi-roller-sports-arena-w193239973": {
+  "name": "Pepsi Roller Sports Arena",
+  "website": "https://skatecitysports.com/pages/rinks/pepsi-roller-sports-arena",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://skatecitysports.com/products/inline-hockey-private-coaching-session",
+    "https://cdn.shopify.com/s/files/1/0679/1905/2987/files/SCS_Rink_Hockey_Fall_Youth_League.jpg?v=1790795724",
+    "https://skatecitysports.com/products/rink-hockey-private-coaching-session-i"
+   ]
+  },
+  "proposed": {
+   "rinkId": "pepsi-roller-sports-arena-w193239973",
+   "adapter": "page",
+   "urls": [
+    "https://skatecitysports.com/products/inline-hockey-private-coaching-session",
+    "https://cdn.shopify.com/s/files/1/0679/1905/2987/files/SCS_Rink_Hockey_Fall_Youth_League.jpg?v=1790795724"
+   ],
+   "auto": true
+  }
+ },
+ "peter-w-foote-vietnam-veterans-memorial-skating-rink-w224704776": {
+  "name": "Peter W. Foote Vietnam Veterans Memorial Skating Rink",
+  "website": "https://www.northadams-ma.gov/residents/city_directory/peter_w._foote_vietnam_veterans_memorial_skating_rink/index.php",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [
+    "https://calendar.google.com/calendar/ical/peterwfootevvmsr%40gmail.com/public/basic.ics"
+   ],
+   "pages": [
+    "https://www.northadams-ma.gov/calendar.php",
+    "https://calendar.google.com/calendar/embed?src=peterwfootevvmsr%40gmail.com&amp;ctz=America/New_York"
+   ]
+  },
+  "proposed": {
+   "rinkId": "peter-w-foote-vietnam-veterans-memorial-skating-rink-w224704776",
+   "adapter": "ics",
+   "url": "https://calendar.google.com/calendar/ical/peterwfootevvmsr%40gmail.com/public/basic.ics",
+   "auto": true
+  },
+  "added": true
+ },
+ "phillips-academy-ice-rinks-w29495224": {
+  "name": "Phillips Academy Ice Rinks",
+  "website": "https://www.andover.edu/community/ice-rink",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://d2e3a5v56wj8r4.cloudfront.net/files/OFE/PAPublicCalendar2026-2027.pdf",
+    "https://www.andover.edu/community/ice-rink/ice-rink-skating-club/ice-rink-freestyles-specialty-classes",
+    "https://www.andover.edu/community/ice-rink/ice-rink-adult-hockey/ice-rink-leagues-pick-ups"
+   ]
+  },
+  "proposed": {
+   "rinkId": "phillips-academy-ice-rinks-w29495224",
+   "adapter": "page",
+   "urls": [
+    "https://d2e3a5v56wj8r4.cloudfront.net/files/OFE/PAPublicCalendar2026-2027.pdf",
+    "https://www.andover.edu/community/ice-rink/ice-rink-skating-club/ice-rink-freestyles-specialty-classes"
+   ],
+   "auto": true
+  }
+ },
+ "piedmont-winterfest-n14431003393": {
+  "name": "Piedmont Winterfest",
+  "website": "https://www.piedmontwinterfest.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.downtowngreensboro.org/events/calendar",
+    "https://docs.google.com/spreadsheets/d/1OSq1llSA4zZqErr9WUfoP6-n-AStaEGTTIrvGW85cOM/edit",
+    "https://docs.google.com/spreadsheets/d/1OSq1llSA4zZqErr9WUfoP6-n-AStaEGTTIrvGW85cOM/edit?gid=0#gid=0"
+   ]
+  },
+  "proposed": {
+   "rinkId": "piedmont-winterfest-n14431003393",
+   "adapter": "page",
+   "urls": [
+    "https://www.downtowngreensboro.org/events/calendar",
+    "https://docs.google.com/spreadsheets/d/1OSq1llSA4zZqErr9WUfoP6-n-AStaEGTTIrvGW85cOM/edit"
+   ],
+   "auto": true
+  }
+ },
+ "pilgrim-skating-arena-w48050492": {
+  "name": "Pilgrim Skating Arena",
+  "website": "https://www.skatepilgrim.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "pineville-ice-house-w324521391": {
+  "name": "Pineville Ice House",
+  "website": "https://www.pinevilleice.com",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "pirelli-veterans-arena-w213285212": {
+  "name": "Pirelli Veterans Arena",
+  "website": "https://fmcicesports.com/rink/franklin-veterans-skating-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/franklin-veterans-skating-arena/"
+ },
+ "polar-ice-garner-w442583960": {
+  "name": "Polar Ice Garner",
+  "website": "https://www.polaricegarner.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "polarice",
+   "ics": [],
+   "pages": []
+  },
+  "proposed": {
+   "rinkId": "polar-ice-garner-w442583960",
+   "adapter": "daysmart",
+   "company": "polarice",
+   "auto": true
+  },
+  "added": true
+ },
+ "porrazzo-skating-rink-w29764533": {
+  "name": "Porrazzo Skating Rink",
+  "website": "https://fmcicesports.com/rink/east-boston-porrazzo-skating-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/east-boston-porrazzo-skating-arena/"
+ },
+ "price-ice-recreation-arena-w525400969": {
+  "name": "Price Ice Recreation Arena",
+  "website": "https://www.parkfallsrecarena.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://cdn1.sportngin.com/attachments/document/0072-3644600/2026-2027_Ice_time_schedule.pdf.pdf",
+    "https://www.parkfallsrecarena.com/calendar"
+   ]
+  },
+  "proposed": {
+   "rinkId": "price-ice-recreation-arena-w525400969",
+   "adapter": "page",
+   "urls": [
+    "https://cdn1.sportngin.com/attachments/document/0072-3644600/2026-2027_Ice_time_schedule.pdf.pdf",
+    "https://www.parkfallsrecarena.com/calendar"
+   ],
+   "auto": true
+  }
+ },
+ "printscape-arena-at-southpointe-w244791112": {
+  "name": "Printscape Arena at Southpointe",
+  "website": "https://www.printscapearena.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.printscapearena.com/public-skating",
+    "https://www.printscapearena.com/hockey",
+    "https://bondsports.co/activity/programs/CO_ED-adult-ICE_SKATING/15505/season/Public%20Skate/125823"
+   ]
+  },
+  "proposed": {
+   "rinkId": "printscape-arena-at-southpointe-w244791112",
+   "adapter": "page",
+   "urls": [
+    "https://www.printscapearena.com/public-skating",
+    "https://www.printscapearena.com/hockey"
+   ],
+   "auto": true
+  }
+ },
+ "pueblo-plaza-ice-arena-w541737685": {
+  "name": "Pueblo Plaza Ice Arena",
+  "website": "https://www.pueblo.us/icearena",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.pueblo.us"
+ },
+ "quincy-youth-arena-w29910968": {
+  "name": "Quincy Youth Arena",
+  "website": "https://www.quincyyouthhockey.net/page/show/2764004-quincy-youth-arena-",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "raymond-j-bourque-arena-w838016192": {
+  "name": "Raymond J. Bourque Arena",
+  "website": "https://www.ecgulls.com/facilities/raymond_j_bourque_arena/index",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from www.ecgulls.com"
+ },
+ "raynham-iceplex-w215784191": {
+  "name": "Raynham IcePlex",
+  "website": "https://fmcicesports.com/rink/raynham-iceplex/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/raynham-iceplex/"
+ },
+ "red-bank-armory-w373111232": {
+  "name": "Red Bank Armory",
+  "website": "https://www.redbankarmory.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://redbankarmory.com/public-skating-schedule/",
+    "https://redbankarmory.com/open-hockey/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "red-bank-armory-w373111232",
+   "adapter": "page",
+   "urls": [
+    "https://redbankarmory.com/public-skating-schedule/",
+    "https://redbankarmory.com/open-hockey/"
+   ],
+   "auto": true
+  }
+ },
+ "reilly-memorial-rink-w29673803": {
+  "name": "Reilly Memorial Rink",
+  "website": "https://www.mass.gov/locations/dcr-reilly-memorial-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /locations/dcr-reilly-memorial-rink"
+ },
+ "richfield-ice-arena-w425316411": {
+  "name": "Richfield Ice Arena",
+  "website": "https://www.cityofrichfield.org/departments/parks-and-recreation/facilities/ice-arena",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "robert-m-devine-skating-rink-w29759804": {
+  "name": "Robert M. Devine Skating Rink",
+  "website": "https://www.mass.gov/locations/dcr-devine-memorial-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /locations/dcr-devine-memorial-rink"
+ },
+ "rockland-ice-rink-w215862615": {
+  "name": "Rockland Ice Rink",
+  "website": "https://www.rocklandicerink.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "rosemont-ice-arena-w1547616188": {
+  "name": "Rosemont Ice Arena",
+  "website": "https://rosemonticearena.com/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "sawyer-arena-w104742795": {
+  "name": "Sawyer Arena",
+  "website": "https://www.bangorparksandrec.com/info/facilities/details.aspx?FacilityID=8710",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "scheels-iceplex-w545895112": {
+  "name": "SCHEELS IcePlex",
+  "website": "https://www.scheelsiceplex.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "schenley-park-ice-skating-rink-w27611228": {
+  "name": "Schenley Park Ice Skating Rink",
+  "website": "https://pittsburghpa.gov/citiparks/schenley-skating-rink",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from pittsburghpa.gov"
+ },
+ "shea-memorial-skating-rink-w29831497": {
+  "name": "Shea Memorial Skating Rink",
+  "website": "https://www.shearink.net/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "sherwood-ice-arena-w356300476": {
+  "name": "Sherwood Ice Arena",
+  "website": "https://sherwood.winterhawksice.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [
+    "https://calendar.google.com/calendar/ical/a3ZkNGw2bWFhdDQ1N3QwNTY3aGJ0N21tNG9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ/public/basic.ics",
+    "https://calendar.google.com/calendar/ical/ZGZhMmExNGU2YjAzYTFjMmJhMzcyZmZjOTMzZjNmY2Q2MTQwMWFkZjQ4ZjI1ZTMyYjYyN2VkZGY0OWY3ZjRhY0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t/public/basic.ics"
+   ],
+   "pages": [
+    "https://sherwood.winterhawksice.com/public-skating",
+    "https://sherwood.winterhawksice.com/schedule",
+    "https://sherwood.winterhawksice.com/learn-to-skate"
+   ]
+  },
+  "proposed": {
+   "rinkId": "sherwood-ice-arena-w356300476",
+   "adapter": "ics",
+   "url": "https://calendar.google.com/calendar/ical/a3ZkNGw2bWFhdDQ1N3QwNTY3aGJ0N21tNG9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ/public/basic.ics",
+   "auto": true
+  },
+  "added": true
+ },
+ "simoni-skating-rink-w29714928": {
+  "name": "Simoni Skating Rink",
+  "website": "https://fmcicesports.com/rink/cambridge-simoni-skating-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/cambridge-simoni-skating-arena/"
+ },
+ "skate-canal-district-kendall-w555548151": {
+  "name": "Skate @ Canal District Kendall",
+  "website": "https://www.skatekendall.com/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "skatetown-ice-arena-n5983996285": {
+  "name": "Skatetown Ice Arena",
+  "website": "https://www.skatetown.biz/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://documents.skatetown.biz/winterholidaypublicsessionschedule.pdf",
+    "https://www.skatetown.biz/PublicSessionSchedule",
+    "https://www.skatetown.biz/Schedules/Other-Schedules/Stick-Time-Schedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "skatetown-ice-arena-n5983996285",
+   "adapter": "page",
+   "urls": [
+    "https://documents.skatetown.biz/winterholidaypublicsessionschedule.pdf",
+    "https://www.skatetown.biz/PublicSessionSchedule"
+   ],
+   "auto": true
+  }
+ },
+ "skatium-w78288344": {
+  "name": "Skatium",
+  "website": "https://www.haverfordtownship.org/Skatium.html",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "haverford",
+   "ics": [],
+   "pages": [
+    "https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar?",
+    "https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar?start=2026-02-17&end=2026-12-31&event_type=16"
+   ]
+  },
+  "proposed": {
+   "rinkId": "skatium-w78288344",
+   "adapter": "daysmart",
+   "company": "haverford",
+   "auto": true
+  },
+  "added": true
+ },
+ "skip-viglirolo-skating-rink-w29906231": {
+  "name": "Skip Viglirolo Skating Rink",
+  "website": "https://www.belmont-ma.gov/facilities-department/pages/skip-viglirolo-skating-rink",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.belmont-ma.gov"
+ },
+ "sky-rink-n3914890882": {
+  "name": "Sky Rink",
+  "website": "https://venues.chelseapiers.com/sr/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "chelsea",
+   "ics": [],
+   "pages": []
+  },
+  "proposed": {
+   "rinkId": "sky-rink-n3914890882",
+   "adapter": "daysmart",
+   "company": "chelsea",
+   "auto": true
+  },
+  "added": true
+ },
+ "slice-of-ice-w90551291": {
+  "name": "Slice of Ice",
+  "website": "https://county.milwaukee.gov/EN/Parks/Experiences/Slice-of-Ice",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /EN/Parks/Experiences/Slice-of-Ice"
+ },
+ "smead-arena-w165261614": {
+  "name": "Smead Arena",
+  "website": "https://fmcicesports.com/rink/springfield-smead-skating-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/springfield-smead-skating-arena/"
+ },
+ "sno-king-ice-arena-n4470299294": {
+  "name": "Sno-King Ice Arena",
+  "website": "https://www.snokingicearenas.com",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "snoking",
+   "ics": [],
+   "pages": [
+    "https://www.snokingicearenas.com/program/public-skating/",
+    "https://www.snokingicearenas.com/program/adult-drop-in-hockey/",
+    "https://www.snokingicearenas.com/program/stick-n-puck/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "sno-king-ice-arena-n4470299294",
+   "adapter": "daysmart",
+   "company": "snoking",
+   "auto": true
+  },
+  "added": true
+ },
+ "sno-king-ice-arena-n5463399611": {
+  "name": "Sno-King Ice Arena",
+  "website": "https://www.snokingicearenas.com",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "snoking",
+   "ics": [],
+   "pages": [
+    "https://www.snokingicearenas.com/program/public-skating/",
+    "https://www.snokingicearenas.com/program/adult-drop-in-hockey/",
+    "https://www.snokingicearenas.com/program/stick-n-puck/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "sno-king-ice-arena-n5463399611",
+   "adapter": "daysmart",
+   "company": "snoking",
+   "auto": true
+  },
+  "added": true
+ },
+ "sno-king-ice-arena-w1066628551": {
+  "name": "Sno-King Ice Arena",
+  "website": "https://www.snokingicearenas.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "snoking",
+   "ics": [],
+   "pages": [
+    "https://www.snokingicearenas.com/program/public-skating/",
+    "https://www.snokingicearenas.com/program/adult-drop-in-hockey/",
+    "https://www.snokingicearenas.com/program/stick-n-puck/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "sno-king-ice-arena-w1066628551",
+   "adapter": "daysmart",
+   "company": "snoking",
+   "auto": true
+  },
+  "added": true
+ },
+ "south-lake-tahoe-ice-arena-n12026312325": {
+  "name": "South Lake Tahoe Ice Arena",
+  "website": "https://tahoeicearena.com",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.tahoeicearena.com/program.html?p=public-skate",
+    "https://www.tahoeicearena.com/month.html",
+    "https://www.tahoeicearena.com/program.html?p=private-coaching"
+   ]
+  },
+  "proposed": {
+   "rinkId": "south-lake-tahoe-ice-arena-n12026312325",
+   "adapter": "page",
+   "urls": [
+    "https://www.tahoeicearena.com/program.html?p=public-skate",
+    "https://www.tahoeicearena.com/month.html"
+   ],
+   "auto": true
+  }
+ },
+ "steinberg-rink-w1589948977": {
+  "name": "Steinberg Rink",
+  "website": "https://www.steinbergrink.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.forestparkforever.org/glade-events/2026/first-public-skate-63z5g-p3g65",
+    "https://www.forestparkforever.org/calendar",
+    "https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.forestparkforever.org%2Fglade-events%3Fview%3Dcalendar%26month%3D11-2026&amp;data=05%7C02%7Cjriley%40Forestparkforever.org%7C7f542a6a07d64b1a857008df4b1f6797%7Cdea1c4edbe2540ad8389bbb7ccc65688%7C0%7C0%7C639312270390846793%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3olFOZXJ%2Bp8HZ8lAU3ZjrXCD5K55JH1g5vFAWE7z69Q%3D&amp;reserved=0"
+   ]
+  },
+  "proposed": {
+   "rinkId": "steinberg-rink-w1589948977",
+   "adapter": "page",
+   "urls": [
+    "https://www.forestparkforever.org/glade-events/2026/first-public-skate-63z5g-p3g65",
+    "https://www.forestparkforever.org/calendar"
+   ],
+   "auto": true
+  }
+ },
+ "steriti-memorial-rink-w29742587": {
+  "name": "Steriti Memorial Rink",
+  "website": "https://www.mass.gov/locations/dcr-steriti-memorial-rink",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /locations/dcr-steriti-memorial-rink"
+ },
+ "stoneham-arena-w29824343": {
+  "name": "Stoneham Arena",
+  "website": "https://www.stoneham-ma.gov/164/Stoneham-Arena",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.stoneham-ma.gov/calendar.aspx?CID=26",
+    "https://www.stoneham-ma.gov/calendar.aspx?view=list&year=2026&amp;month=12&amp;day=28&amp;CID=26",
+    "https://www.stoneham-ma.gov/calendar.aspx?view=list&year=2026&amp;month=12&amp;day=30&amp;CID=26"
+   ]
+  },
+  "proposed": {
+   "rinkId": "stoneham-arena-w29824343",
+   "adapter": "page",
+   "urls": [
+    "https://www.stoneham-ma.gov/calendar.aspx?CID=26",
+    "https://www.stoneham-ma.gov/calendar.aspx?view=list&year=2026&amp;month=12&amp;day=28&amp;CID=26"
+   ],
+   "auto": true
+  }
+ },
+ "stumptown-ice-den-w616344309": {
+  "name": "Stumptown Ice Den",
+  "website": "https://www.stumptowniceden.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.stumptowniceden.org/public-skate",
+    "https://whitefishhockey.org/",
+    "https://www.stumptowniceden.org/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "stumptown-ice-den-w616344309",
+   "adapter": "page",
+   "urls": [
+    "https://www.stumptowniceden.org/public-skate",
+    "https://whitefishhockey.org/"
+   ],
+   "auto": true
+  }
+ },
+ "sub-zero-ice-center-n11112363835": {
+  "name": "Sub-Zero Ice Center",
+  "website": "https://recwell.wisc.edu/icerink/",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from recwell.wisc.edu"
+ },
+ "tacoma-twin-rinks-w286832812": {
+  "name": "Tacoma Twin Rinks",
+  "website": "https://psicesports.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://psicesports.com/rhl-schedules/",
+    "https://tacomatwinrinks.leagueapps.com/bookings",
+    "https://tacomatwinrinks.leagueapps.com/bookings?filters=%7B%22programId%22:%2214310%22,%22bookingTypeId%22:%229051%22%7D"
+   ]
+  },
+  "proposed": {
+   "rinkId": "tacoma-twin-rinks-w286832812",
+   "adapter": "page",
+   "urls": [
+    "https://psicesports.com/rhl-schedules/",
+    "https://tacomatwinrinks.leagueapps.com/bookings"
+   ],
+   "auto": true
+  }
+ },
+ "talbot-rink-w56722872": {
+  "name": "Talbot Rink",
+  "website": "https://talbotrink.gloucester-ma.gov/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.google.com/calendar/embed?color=%23cd74e6&amp;src=c_5sfgegqoa0900b84c6alefte18@group.calendar.google.com"
+   ]
+  },
+  "proposed": {
+   "rinkId": "talbot-rink-w56722872",
+   "adapter": "page",
+   "urls": [
+    "https://www.google.com/calendar/embed?color=%23cd74e6&amp;src=c_5sfgegqoa0900b84c6alefte18@group.calendar.google.com"
+   ],
+   "auto": true
+  }
+ },
+ "the-bog-ice-arena-w213671522": {
+  "name": "The Bog Ice Arena",
+  "website": "https://www.bogicearena.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "the-cube-sports-complex-w230002585": {
+  "name": "The Cube Sports Complex",
+  "website": "https://www.findlayohio.com/government/city-departments/parks-and-rec/parks-and-facilities/the-cube/",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from www.findlayohio.com"
+ },
+ "the-cube-w472562063": {
+  "name": "The Cube",
+  "website": "https://www.thecubesantaclarita.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://apps2.dashplatform.com/dash/index.php?Action=Schedule/location&amp;company=thecube"
+   ]
+  },
+  "proposed": {
+   "rinkId": "the-cube-w472562063",
+   "adapter": "page",
+   "urls": [
+    "https://apps2.dashplatform.com/dash/index.php?Action=Schedule/location&amp;company=thecube"
+   ],
+   "auto": true
+  }
+ },
+ "the-graf-rink-w196724749": {
+  "name": "The Graf Rink",
+  "website": "https://www.thegrafrink.com/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "the-ice-at-canalside-seasonal-n9844324046": {
+  "name": "The Ice at Canalside (Seasonal)",
+  "website": "https://www.visitbuffaloniagara.com/businesses/ice-at-canalside/",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from www.visitbuffaloniagara.com"
+ },
+ "the-ice-factory-of-central-florida-w740036170": {
+  "name": "The Ice Factory of Central Florida",
+  "website": "https://www.icefactory.com/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "the-pond-w891726530": {
+  "name": "The Pond",
+  "website": "https://shopfoothills.com/event/skate-the-pond/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /event/skate-the-pond/"
+ },
+ "the-providence-rink-w121497449": {
+  "name": "The Providence Rink",
+  "website": "https://theprovidencerink.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "the-rink-at-401-park-n9644856271": {
+  "name": "The Rink at 401 Park",
+  "website": "https://401park.com/icerink/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "the-rink-at-belmar-w1486945287": {
+  "name": "The Rink at Belmar",
+  "website": "https://belmarcolorado.com/the-rink-at-belmar/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "the-rink-at-campus-martius-n5917115785": {
+  "name": "The Rink At Campus Martius",
+  "website": "https://downtowndetroit.org/experience-downtown/things-to-do/the-rink/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://fareharbor.com/embeds/book/therinkatcampusmartiuspark/items/495617/calendar/2023/11/?flow=1046076&#038;full-items=yes"
+   ]
+  },
+  "proposed": {
+   "rinkId": "the-rink-at-campus-martius-n5917115785",
+   "adapter": "page",
+   "urls": [
+    "https://fareharbor.com/embeds/book/therinkatcampusmartiuspark/items/495617/calendar/2023/11/?flow=1046076&#038;full-items=yes"
+   ],
+   "auto": true
+  }
+ },
+ "the-rink-at-rockefeller-center-w66755319": {
+  "name": "The Rink at Rockefeller Center",
+  "website": "https://www.therinkatrockcenter.com/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "the-rink-at-thompsons-point-n7985395191": {
+  "name": "The Rink at Thompson's Point",
+  "website": "https://www.therinkatthompsonspoint.com/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "the-rink-exchange-w380015086": {
+  "name": "The Rink Exchange",
+  "website": "https://www.therinkexchange.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.therinkexchange.com/public-skate/",
+    "https://www.therinkexchange.com/stick-time/",
+    "https://www.therinkexchange.com/figure-skating/#freestyle"
+   ]
+  },
+  "proposed": {
+   "rinkId": "the-rink-exchange-w380015086",
+   "adapter": "page",
+   "urls": [
+    "https://www.therinkexchange.com/public-skate/",
+    "https://www.therinkexchange.com/stick-time/"
+   ],
+   "auto": true
+  }
+ },
+ "the-rink-n3826724773": {
+  "name": "The Rink",
+  "website": "https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://bryantpark.org/calendar",
+    "https://bryantpark.org/calendar/event/skate-fest/2027-01-09",
+    "https://bryantpark.org/calendar/event/copy-copy-ice-skating-rink-at-bryant-park-late-closing/2026-12-28"
+   ]
+  },
+  "proposed": {
+   "rinkId": "the-rink-n3826724773",
+   "adapter": "page",
+   "urls": [
+    "https://bryantpark.org/calendar",
+    "https://bryantpark.org/calendar/event/skate-fest/2027-01-09"
+   ],
+   "auto": true
+  }
+ },
+ "the-rinks-lakewood-ice-w295958152": {
+  "name": "The Rinks - Lakewood ICE",
+  "website": "https://lakewoodice.therinks.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "rinks",
+   "ics": [],
+   "pages": [
+    "https://lakewoodice.therinks.com/hockey/youth-hockey/youth-rec-leagues-schedules-standings/",
+    "https://lakewoodice.therinks.com/hockey/adult-hockey/adult-league-summer-fall-2026-schedule/",
+    "https://lakewoodice.therinks.com/hockey/adult-hockey/adult-league-fall-winter-26-27-schedules-standings/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "the-rinks-lakewood-ice-w295958152",
+   "adapter": "daysmart",
+   "company": "rinks",
+   "auto": true
+  },
+  "added": true
+ },
+ "the-skating-club-of-boston-w795806848": {
+  "name": "The Skating Club of Boston",
+  "website": "https://scboston.org/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://scboston.org/public-skating/",
+    "https://scboston.org/schedules/",
+    "https://scboston.org/club-calendar/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "the-skating-club-of-boston-w795806848",
+   "adapter": "page",
+   "urls": [
+    "https://scboston.org/public-skating/",
+    "https://scboston.org/schedules/"
+   ],
+   "auto": true
+  }
+ },
+ "theodore-iorio-arena-w217219213": {
+  "name": "Theodore Iorio Arena",
+  "website": "https://www.cushing.org/about-us/our-facilities",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.cushing.org/athletics/athletics-calendar",
+    "https://www.cushing.org/our-community/academic-year-calendar",
+    "https://www.cushing.org/summer/cushing-summer-life/daily-schedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "theodore-iorio-arena-w217219213",
+   "adapter": "page",
+   "urls": [
+    "https://www.cushing.org/athletics/athletics-calendar",
+    "https://www.cushing.org/our-community/academic-year-calendar"
+   ],
+   "auto": true
+  }
+ },
+ "tony-kent-arena-w212609071": {
+  "name": "Tony Kent Arena",
+  "website": "https://www.tonykentarena.com/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "town-ice-rink-w1190032829": {
+  "name": "Town Ice Rink",
+  "website": "https://bridgtonmaine.org/bridgton-recreation/",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from bridgtonmaine.org"
+ },
+ "toyota-sports-performance-center-w424945942": {
+  "name": "Toyota Sports Performance Center",
+  "website": "https://www.toyotasportsperformancecenter.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.toyotasportsperformancecenter.com/page/show/9702711-holiday-public-skate",
+    "https://www.toyotasportsperformancecenter.com/page/show/6762512-public-skating"
+   ]
+  },
+  "proposed": {
+   "rinkId": "toyota-sports-performance-center-w424945942",
+   "adapter": "page",
+   "urls": [
+    "https://www.toyotasportsperformancecenter.com/page/show/9702711-holiday-public-skate",
+    "https://www.toyotasportsperformancecenter.com/page/show/6762512-public-skating"
+   ],
+   "auto": true
+  }
+ },
+ "toyota-sportsplex-n13850911548": {
+  "name": "Toyota Sportsplex",
+  "website": "https://toyotasportsplex.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.google.com/calendar/event?eid=N2w3YXF0anBxcjlzcGVvMnZibDBiOW5mM3BfMjAyNjEyMDFUMTEwMDAwWiBqamphcmVja2k1QG0&#038;ctz=America/New_York",
+    "https://www.google.com/calendar/event?eid=Njd0c2k0bmdtaTF1anRlMzdoa2NsdDhvNjdfMjAyNjEyMDFUMTI0NTAwWiBqamphcmVja2k1QG0&#038;ctz=America/New_York",
+    "https://www.google.com/calendar/event?eid=N2pxbmRycmMwdTBxajFsazdwYjVlcnBwdXEgampqYXJlY2tpNUBt&#038;ctz=America/New_York"
+   ]
+  },
+  "proposed": {
+   "rinkId": "toyota-sportsplex-n13850911548",
+   "adapter": "page",
+   "urls": [
+    "https://www.google.com/calendar/event?eid=N2w3YXF0anBxcjlzcGVvMnZibDBiOW5mM3BfMjAyNjEyMDFUMTEwMDAwWiBqamphcmVja2k1QG0&#038;ctz=America/New_York",
+    "https://www.google.com/calendar/event?eid=Njd0c2k0bmdtaTF1anRlMzdoa2NsdDhvNjdfMjAyNjEyMDFUMTI0NTAwWiBqamphcmVja2k1QG0&#038;ctz=America/New_York"
+   ],
+   "auto": true
+  }
+ },
+ "ulin-memorial-rink-w29541044": {
+  "name": "Ulin Memorial Rink",
+  "website": "https://www.ulinrink.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.ulinrink.com/schedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ulin-memorial-rink-w29541044",
+   "adapter": "page",
+   "urls": [
+    "https://www.ulinrink.com/schedule"
+   ],
+   "auto": true
+  }
+ },
+ "unmc-ice-rink-w223737003": {
+  "name": "UNMC Ice Rink",
+  "website": "https://www.unmc.edu/cfhl/activities-events/skating",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.unmc.edu"
+ },
+ "veterans-memorial-ice-skating-rink-w307042672": {
+  "name": "Veterans Memorial Ice Skating Rink",
+  "website": "https://www.skatevmsr.com/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "veterans-memorial-park-ice-arena-w215582328": {
+  "name": "Veterans Memorial Park Ice Arena",
+  "website": "https://www.a2gov.org/parks-and-recreation/parks-and-places/veterans-memorial-park-pool-and-ice-arena/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.a2gov.org/city-of-ann-arbor-calendar/",
+    "https://a2gov.legistar.com/Calendar.aspx"
+   ]
+  },
+  "proposed": {
+   "rinkId": "veterans-memorial-park-ice-arena-w215582328",
+   "adapter": "page",
+   "urls": [
+    "https://www.a2gov.org/city-of-ann-arbor-calendar/",
+    "https://a2gov.legistar.com/Calendar.aspx"
+   ],
+   "auto": true
+  }
+ },
+ "veterans-memorial-skating-rink-w213446444": {
+  "name": "Veteran's Memorial Skating Rink",
+  "website": "https://www.cityofhaverhill.com/departments/human_services1/veteran_s_memorial_skating_rink.php",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.cityofhaverhill.com"
+ },
+ "veterans-memorial-skating-rink-w216440180": {
+  "name": "Veterans Memorial Skating Rink",
+  "website": "https://www.city.waltham.ma.us/recreation-department/pages/veterans-memorial-skating-rink",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.city.waltham.ma.us"
+ },
+ "viroqua-community-arena-w464450637": {
+  "name": "Viroqua Community Arena",
+  "website": "https://www.viroquathunder.org/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.viroquathunder.org/schedule",
+    "https://www.viroquathunder.org/program/open-skate/21856"
+   ]
+  },
+  "proposed": {
+   "rinkId": "viroqua-community-arena-w464450637",
+   "adapter": "page",
+   "urls": [
+    "https://www.viroquathunder.org/schedule",
+    "https://www.viroquathunder.org/program/open-skate/21856"
+   ],
+   "auto": true
+  }
+ },
+ "wallace-civic-center-w213224497": {
+  "name": "Wallace Civic Center",
+  "website": "https://fmcicesports.com/rink/fitchburg-wallace-civic-center/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/fitchburg-wallace-civic-center/"
+ },
+ "walter-brown-arena-n9644856272": {
+  "name": "Walter Brown Arena",
+  "website": "https://goterriers.com/facilities/walter-brown-arena/14",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /facilities/walter-brown-arena/14"
+ },
+ "warrior-ice-arena-w29631475": {
+  "name": "Warrior Ice Arena",
+  "website": "https://www.warrioricearena.com/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /"
+ },
+ "waupaca-curling-club-w662194578": {
+  "name": "Waupaca Curling Club",
+  "website": "https://curlwaupaca.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://curlwaupaca.com/calendarMonth.php"
+   ]
+  },
+  "proposed": {
+   "rinkId": "waupaca-curling-club-w662194578",
+   "adapter": "page",
+   "urls": [
+    "https://curlwaupaca.com/calendarMonth.php"
+   ],
+   "auto": true
+  }
+ },
+ "wendell-a-barwood-arena-w58102636": {
+  "name": "Wendell A. Barwood Arena",
+  "website": "https://www.hartford-vt.org/2323/Wendell-A-Barwood-Arena",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.hartford-vt.org"
+ },
+ "west-salem-ice-rink-w1296442105": {
+  "name": "West Salem Ice Rink",
+  "website": "https://www.westsalemhockey.org",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.westsalemhockey.org/schedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "west-salem-ice-rink-w1296442105",
+   "adapter": "page",
+   "urls": [
+    "https://www.westsalemhockey.org/schedule"
+   ],
+   "auto": true
+  }
+ },
+ "whiston-bragdon-arena-w214718173": {
+  "name": "Whiston • Bragdon Arena",
+  "website": "https://www.thegovernorsacademy.org/athletics/facilities",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /athletics/facilities"
+ },
+ "william-l-chase-arena-w214624395": {
+  "name": "William L. Chase Arena",
+  "website": "https://fmcicesports.com/rink/natick-william-l-chase-arena/",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /rink/natick-william-l-chase-arena/"
+ },
+ "williston-basin-skating-club-n8659323088": {
+  "name": "Williston Basin Skating Club",
+  "website": "https://www.willistonhockey.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.willistonhockey.com/schedule",
+    "https://www.willistonhockey.com/parent-resources/keep-share-calendar-links/139103",
+    "https://www.willistonhockey.com/team/289616"
+   ]
+  },
+  "proposed": {
+   "rinkId": "williston-basin-skating-club-n8659323088",
+   "adapter": "page",
+   "urls": [
+    "https://www.willistonhockey.com/schedule",
+    "https://www.willistonhockey.com/parent-resources/keep-share-calendar-links/139103"
+   ],
+   "auto": true
+  }
+ },
+ "willowbrook-ice-arena-w567189640": {
+  "name": "Willowbrook Ice Arena",
+  "website": "https://willowbrookicearena.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://willowbrookicearena.com/open-freestyle/",
+    "https://willowbrookicearena.com/public-ice-skating/",
+    "https://willowbrookicearena.com/daily-schedule/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "willowbrook-ice-arena-w567189640",
+   "adapter": "page",
+   "urls": [
+    "https://willowbrookicearena.com/open-freestyle/",
+    "https://willowbrookicearena.com/public-ice-skating/"
+   ],
+   "auto": true
+  }
+ },
+ "winter-garden-ice-arena-w79365791": {
+  "name": "Winter Garden Ice Arena",
+  "website": "https://www.wintergardenarena.com",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "winter-skate-at-patriot-place-n9602331286": {
+  "name": "Winter Skate at Patriot Place",
+  "website": "https://www.patriot-place.com/tenant/winterskate/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://patriot-place.com/calendar/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "winter-skate-at-patriot-place-n9602331286",
+   "adapter": "page",
+   "urls": [
+    "https://patriot-place.com/calendar/"
+   ],
+   "auto": true
+  }
+ },
+ "winterhawks-skating-center-w429001060": {
+  "name": "Winterhawks Skating Center",
+  "website": "https://www.winterhawksice.com/beaverton",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.winterhawksice.com/stick-and-puck",
+    "https://www.winterhawksice.com/schedule",
+    "https://www.winterhawksice.com/sherwood-schedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "winterhawks-skating-center-w429001060",
+   "adapter": "page",
+   "urls": [
+    "https://www.winterhawksice.com/stick-and-puck",
+    "https://www.winterhawksice.com/schedule"
+   ],
+   "auto": true
+  }
+ },
+ "wojtowicz-skating-park-w197807514": {
+  "name": "Wojtowicz Skating Park",
+  "website": "https://www.cityofscandia.com/city_services/parks_and_recreation/existing_park_information.php",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "wollman-rink-w136507647": {
+  "name": "Wollman Rink",
+  "website": "https://wollmanrinknyc.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://wollmanrinknyc.com/class/freestyle-sessions/",
+    "https://wollmanrinknyc.com/community-calendar/",
+    "https://wollmanrinknyc.com/plan/#schedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "wollman-rink-w136507647",
+   "adapter": "page",
+   "urls": [
+    "https://wollmanrinknyc.com/class/freestyle-sessions/",
+    "https://wollmanrinknyc.com/community-calendar/"
+   ],
+   "auto": true
+  }
+ },
+ "worcester-common-oval-w1026251346": {
+  "name": "Worcester Common Oval",
+  "website": "https://www.worcesterma.gov/worcester-common-oval/ice-skating",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /worcester-common-oval/ice-skating"
+ },
+ "yerba-buena-ice-skating-center-w27572497": {
+  "name": "Yerba Buena Ice Skating Center",
+  "website": "https://www.skatebowl.com/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "zapustas-ice-arena-w215764019": {
+  "name": "Zapustas Ice Arena",
+  "website": "https://www.randolphicc.com/zapustas-ice-arena",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://randolphcommunity.myrec.com/info/calendar/default.aspx",
+    "https://www.randolphicc.com/open-gym-schedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "zapustas-ice-arena-w215764019",
+   "adapter": "page",
+   "urls": [
+    "https://randolphcommunity.myrec.com/info/calendar/default.aspx",
+    "https://www.randolphicc.com/open-gym-schedule"
+   ],
+   "auto": true
+  }
  }
 }
