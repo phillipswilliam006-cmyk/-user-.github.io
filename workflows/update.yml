@@ -29,6 +29,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # always the latest code, even when an old run is re-run
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -40,11 +42,15 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           RR_MODEL: ${{ vars.RR_MODEL }}
           RR_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+      - name: Build rink pages, area pages and calendar feeds
+        run: node scripts/build-pages.mjs
+        env:
+          RR_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
       - name: Save new data
         run: |
           git config user.name "rink-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data config
+          git add site config
           git diff --cached --quiet || git commit -m "Update schedules $(date -u +%F' '%H:%M)"
           git pull --rebase --autostash && git push
 
