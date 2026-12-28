@@ -45,17 +45,6 @@
   "hint": "Semi-enclosed rink with a six-month season. The page lists weekly public skating hours."
  },
  {
-  "rinkId": "gardens",
-  "adapter": "page",
-  "render": true,
-  "urls": [
-   "https://campscui.active.com/orgs/TheGardensIceHouse"
-  ],
-  "hint": "Active Network registration listing for The Gardens Ice House. Each listing is a dated session; GeriHatricks pick-up is senior pickup hockey.",
-  "follow": "public session|stick and puck|pick-up|pickup",
-  "followMax": 6
- },
- {
   "rinkId": "bowie",
   "adapter": "page",
   "urls": [
@@ -100,14 +89,6 @@
    "https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedule"
   ],
   "hint": "The page gives a weekly public skate pattern with an 'As of' date; use it for the requested dates unless a holiday change is listed."
- },
- {
-  "rinkId": "nga-sculpture-garden",
-  "adapter": "page",
-  "urls": [
-   "https://www.nga.gov/icerink"
-  ],
-  "hint": "Public skating runs during the listed rink hours; sessions start on the hour. The rink is closed December 25 and January 1, and in heavy rain, snow or extreme temperatures."
  },
  {
   "rinkId": "washington-harbour",
