@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /status.html
+Sitemap: https://phillipswilliam006-cmyk.github.io/Rink-Radar/sitemap.xml

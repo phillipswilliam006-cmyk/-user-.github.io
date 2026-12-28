@@ -1,0 +1,756 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rink Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public skating · Washington\, DC area · Rink Radar
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:cabin-john-20261228-0900-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T110000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:wheaton-20261228-1130-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261228T113000
+DTEND;TZID=America/New_York:20261228T124500
+SUMMARY:Public Skate · Wheaton Ice Arena
+LOCATION:Wheaton Ice Arena\, 11717 Orebaugh Ave\, Wheaton\, MD
+DESCRIPTION:Frozen Family Fun. Confirm with the rink before you go. https:
+ //montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedules-fees/ 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedul
+ es-fees/
+END:VEVENT
+BEGIN:VEVENT
+UID:fairfax-20261228-1200-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T154500
+SUMMARY:Public Skate · Fairfax Ice Arena
+LOCATION:Fairfax Ice Arena\, 3779 Pickett Rd\, Fairfax\, VA
+DESCRIPTION:Holiday Public Skate · Holiday admission rate applies. Confirm
+  with the rink before you go. https://www.fairfaxicearena.com/ Found on R
+ ink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.fairfaxicearena.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:rockville-20261228-1200-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T140000
+SUMMARY:Public Skate · Rockville Ice Arena
+LOCATION:Rockville Ice Arena\, 50 Southlawn Ct\, Rockville\, MD
+DESCRIPTION:Public Skating · $11 admission\; $4 skate rental. Confirm with
+  the rink before you go. https://www.rockvilleicearena.com/page/show/2944
+ 804-public-and-stick-time-ice-schedules Found on Rink Radar: https://phil
+ lipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
+ ime-ice-schedules
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20261228-1230-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261228T123000
+DTEND;TZID=America/New_York:20261228T143000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:skatequest-20261228-1230-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261228T123000
+DTEND;TZID=America/New_York:20261228T143000
+SUMMARY:Public Skate · SkateQuest
+LOCATION:SkateQuest\, 1800 Michael Faraday Ct\, Reston\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/skatequest/calendar Found on Rin
+ k Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:rockville-20261228-1400-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261228T140000
+DTEND;TZID=America/New_York:20261228T160000
+SUMMARY:Public Skate · Rockville Ice Arena
+LOCATION:Rockville Ice Arena\, 50 Southlawn Ct\, Rockville\, MD
+DESCRIPTION:Public Skating · $11 admission\; $4 skate rental. Confirm with
+  the rink before you go. https://www.rockvilleicearena.com/page/show/2944
+ 804-public-and-stick-time-ice-schedules Found on Rink Radar: https://phil
+ lipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
+ ime-ice-schedules
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20261228-1630-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261228T163000
+DTEND;TZID=America/New_York:20261228T183000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-20261228-1630-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261228T163000
+DTEND;TZID=America/New_York:20261228T180000
+SUMMARY:Public Skate · Haymarket Iceplex
+LOCATION:Haymarket Iceplex\, Haymarket\, VA
+DESCRIPTION:Daily Public Skate Session · Admission $10\; Skate Rental $4. 
+ Confirm with the rink before you go. https://www.haymarketiceplex.com/pag
+ e/show/8615506-public-skate-schedule Found on Rink Radar: https://phillip
+ swilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
+ le
+END:VEVENT
+BEGIN:VEVENT
+UID:fairfax-20261228-1930-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261228T193000
+DTEND;TZID=America/New_York:20261228T223000
+SUMMARY:Public Skate · Fairfax Ice Arena
+LOCATION:Fairfax Ice Arena\, 3779 Pickett Rd\, Fairfax\, VA
+DESCRIPTION:Holiday Public Skate · $11.25 holiday admission. Confirm with 
+ the rink before you go. https://www.fairfaxicearena.com/public-skate-hour
+ s.html Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
+ k-Radar/
+URL:https://www.fairfaxicearena.com/public-skate-hours.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20261229-0900-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T110000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:rockville-20261229-1100-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T140000
+SUMMARY:Public Skate · Rockville Ice Arena
+LOCATION:Rockville Ice Arena\, 50 Southlawn Ct\, Rockville\, MD
+DESCRIPTION:Public Skating · $11 admission\; $4 skate rental. Confirm with
+  the rink before you go. https://www.rockvilleicearena.com/page/show/2944
+ 804-public-and-stick-time-ice-schedules Found on Rink Radar: https://phil
+ lipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
+ ime-ice-schedules
+END:VEVENT
+BEGIN:VEVENT
+UID:wheaton-20261229-1130-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261229T113000
+DTEND;TZID=America/New_York:20261229T124500
+SUMMARY:Public Skate · Wheaton Ice Arena
+LOCATION:Wheaton Ice Arena\, 11717 Orebaugh Ave\, Wheaton\, MD
+DESCRIPTION:Frozen Family Fun. Confirm with the rink before you go. https:
+ //montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedules-fees/ 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedul
+ es-fees/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20261229-1230-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261229T123000
+DTEND;TZID=America/New_York:20261229T143000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:skatequest-20261229-1230-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261229T123000
+DTEND;TZID=America/New_York:20261229T143000
+SUMMARY:Public Skate · SkateQuest
+LOCATION:SkateQuest\, 1800 Michael Faraday Ct\, Reston\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/skatequest/calendar Found on Rin
+ k Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20261229-1630-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261229T163000
+DTEND;TZID=America/New_York:20261229T183000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:fairfax-20261229-1930-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261229T193000
+DTEND;TZID=America/New_York:20261229T223000
+SUMMARY:Public Skate · Fairfax Ice Arena
+LOCATION:Fairfax Ice Arena\, 3779 Pickett Rd\, Fairfax\, VA
+DESCRIPTION:Holiday Public Skate · $11.25 holiday admission. Confirm with 
+ the rink before you go. https://www.fairfaxicearena.com/public-skate-hour
+ s.html Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
+ k-Radar/
+URL:https://www.fairfaxicearena.com/public-skate-hours.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20261229-2030-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261229T203000
+DTEND;TZID=America/New_York:20261229T220000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20261230-0900-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T110000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:herbert-wells-20261230-1200-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T140000
+SUMMARY:Public Skate · Herbert Wells Ice Rink
+LOCATION:Herbert Wells Ice Rink\, 5211 Paint Branch Pkwy\, College Park\, 
+ MD
+DESCRIPTION:Public Skating · Adult $7/$9\; Child $6/$8\; Senior $6/$8 (res
+ ident/non-residen. Confirm with the rink before you go. https://www.pgpar
+ ks.com/?p=1625 Found on Rink Radar: https://phillipswilliam006-cmyk.githu
+ b.io/Rink-Radar/
+URL:https://www.pgparks.com/?p=1625
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20261230-1230-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261230T123000
+DTEND;TZID=America/New_York:20261230T143000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:skatequest-20261230-1230-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261230T123000
+DTEND;TZID=America/New_York:20261230T143000
+SUMMARY:Public Skate · SkateQuest
+LOCATION:SkateQuest\, 1800 Michael Faraday Ct\, Reston\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/skatequest/calendar Found on Rin
+ k Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:rockville-20261230-1400-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T160000
+SUMMARY:Public Skate · Rockville Ice Arena
+LOCATION:Rockville Ice Arena\, 50 Southlawn Ct\, Rockville\, MD
+DESCRIPTION:Public Skating · $11 admission\; $4 skate rental. Confirm with
+  the rink before you go. https://www.rockvilleicearena.com/page/show/2944
+ 804-public-and-stick-time-ice-schedules Found on Rink Radar: https://phil
+ lipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
+ ime-ice-schedules
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20261230-1630-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261230T163000
+DTEND;TZID=America/New_York:20261230T183000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:fairfax-20261230-1930-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T223000
+SUMMARY:Public Skate · Fairfax Ice Arena
+LOCATION:Fairfax Ice Arena\, 3779 Pickett Rd\, Fairfax\, VA
+DESCRIPTION:Holiday Public Skate · $11.25 holiday admission. Confirm with 
+ the rink before you go. https://www.fairfaxicearena.com/public-skate-hour
+ s.html Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
+ k-Radar/
+URL:https://www.fairfaxicearena.com/public-skate-hours.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20261231-0900-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T110000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-20261231-0900-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T113000
+SUMMARY:Public Skate · Haymarket Iceplex
+LOCATION:Haymarket Iceplex\, Haymarket\, VA
+DESCRIPTION:Daily Public Skate Session · Admission $10\; Skate Rental $4. 
+ Confirm with the rink before you go. https://www.haymarketiceplex.com/pag
+ e/show/8615506-public-skate-schedule Found on Rink Radar: https://phillip
+ swilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
+ le
+END:VEVENT
+BEGIN:VEVENT
+UID:wheaton-20261231-1200-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261231T120000
+DTEND;TZID=America/New_York:20261231T140000
+SUMMARY:Public Skate · Wheaton Ice Arena
+LOCATION:Wheaton Ice Arena\, 11717 Orebaugh Ave\, Wheaton\, MD
+DESCRIPTION:New Year's Eve Skate and Celebrate. Confirm with the rink befo
+ re you go. https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena
+ /schedules-fees/ Found on Rink Radar: https://phillipswilliam006-cmyk.git
+ hub.io/Rink-Radar/
+URL:https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedul
+ es-fees/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20261231-1230-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261231T123000
+DTEND;TZID=America/New_York:20261231T143000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:skatequest-20261231-1230-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261231T123000
+DTEND;TZID=America/New_York:20261231T143000
+SUMMARY:Public Skate · SkateQuest
+LOCATION:SkateQuest\, 1800 Michael Faraday Ct\, Reston\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/skatequest/calendar Found on Rin
+ k Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:rockville-20261231-1400-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261231T140000
+DTEND;TZID=America/New_York:20261231T160000
+SUMMARY:Public Skate · Rockville Ice Arena
+LOCATION:Rockville Ice Arena\, 50 Southlawn Ct\, Rockville\, MD
+DESCRIPTION:Public Skating · $11 admission\; $4 skate rental. Confirm with
+  the rink before you go. https://www.rockvilleicearena.com/page/show/2944
+ 804-public-and-stick-time-ice-schedules Found on Rink Radar: https://phil
+ lipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
+ ime-ice-schedules
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20261231-1630-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20261231T163000
+DTEND;TZID=America/New_York:20261231T183000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20270101-1230-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270101T123000
+DTEND;TZID=America/New_York:20270101T143000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:herbert-wells-20270101-1500-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270101T150000
+DTEND;TZID=America/New_York:20270101T170000
+SUMMARY:Public Skate · Herbert Wells Ice Rink
+LOCATION:Herbert Wells Ice Rink\, 5211 Paint Branch Pkwy\, College Park\, 
+ MD
+DESCRIPTION:Public Skating · Adult $7/$9\; Child $6/$8\; Senior $6/$8 (res
+ ident/non-residen. Confirm with the rink before you go. https://www.pgpar
+ ks.com/?p=1625 Found on Rink Radar: https://phillipswilliam006-cmyk.githu
+ b.io/Rink-Radar/
+URL:https://www.pgparks.com/?p=1625
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-20270101-1530-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270101T153000
+DTEND;TZID=America/New_York:20270101T165000
+SUMMARY:Public Skate · Haymarket Iceplex
+LOCATION:Haymarket Iceplex\, Haymarket\, VA
+DESCRIPTION:Daily Public Skate Session · Admission $10\; Skate Rental $4. 
+ Confirm with the rink before you go. https://www.haymarketiceplex.com/pag
+ e/show/8615506-public-skate-schedule Found on Rink Radar: https://phillip
+ swilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
+ le
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20270101-1630-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270101T163000
+DTEND;TZID=America/New_York:20270101T183000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:fairfax-20270101-1930-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270101T193000
+DTEND;TZID=America/New_York:20270101T223000
+SUMMARY:Public Skate · Fairfax Ice Arena
+LOCATION:Fairfax Ice Arena\, 3779 Pickett Rd\, Fairfax\, VA
+DESCRIPTION:Holiday Public Skate · $11.25 holiday admission. Confirm with 
+ the rink before you go. https://www.fairfaxicearena.com/public-skate-hour
+ s.html Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
+ k-Radar/
+URL:https://www.fairfaxicearena.com/public-skate-hours.html
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-20270101-1930-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270101T193000
+DTEND;TZID=America/New_York:20270101T205000
+SUMMARY:Public Skate · Haymarket Iceplex
+LOCATION:Haymarket Iceplex\, Haymarket\, VA
+DESCRIPTION:Daily Public Skate Session · Admission $10\; Skate Rental $4. 
+ Confirm with the rink before you go. https://www.haymarketiceplex.com/pag
+ e/show/8615506-public-skate-schedule Found on Rink Radar: https://phillip
+ swilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
+ le
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20270101-2000-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270101T200000
+DTEND;TZID=America/New_York:20270101T220000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:herbert-wells-20270101-2130-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270101T213000
+DTEND;TZID=America/New_York:20270101T233000
+SUMMARY:Public Skate · Herbert Wells Ice Rink
+LOCATION:Herbert Wells Ice Rink\, 5211 Paint Branch Pkwy\, College Park\, 
+ MD
+DESCRIPTION:Public Skating · Adult $7/$9\; Child $6/$8\; Senior $6/$8 (res
+ ident/non-residen. Confirm with the rink before you go. https://www.pgpar
+ ks.com/?p=1625 Found on Rink Radar: https://phillipswilliam006-cmyk.githu
+ b.io/Rink-Radar/
+URL:https://www.pgparks.com/?p=1625
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20270102-0900-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270102T090000
+DTEND;TZID=America/New_York:20270102T110000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-20270102-1100-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270102T110000
+DTEND;TZID=America/New_York:20270102T123000
+SUMMARY:Public Skate · Haymarket Iceplex
+LOCATION:Haymarket Iceplex\, Haymarket\, VA
+DESCRIPTION:Daily Public Skate Session · Admission $10\; Skate Rental $4. 
+ Confirm with the rink before you go. https://www.haymarketiceplex.com/pag
+ e/show/8615506-public-skate-schedule Found on Rink Radar: https://phillip
+ swilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
+ le
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20270102-1230-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270102T123000
+DTEND;TZID=America/New_York:20270102T143000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:skatequest-20270102-1310-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270102T131000
+DTEND;TZID=America/New_York:20270102T150000
+SUMMARY:Public Skate · SkateQuest
+LOCATION:SkateQuest\, 1800 Michael Faraday Ct\, Reston\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/skatequest/calendar Found on Rin
+ k Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20270102-1630-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270102T163000
+DTEND;TZID=America/New_York:20270102T183000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-20270102-1800-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270102T180000
+DTEND;TZID=America/New_York:20270102T193000
+SUMMARY:Public Skate · Haymarket Iceplex
+LOCATION:Haymarket Iceplex\, Haymarket\, VA
+DESCRIPTION:Daily Public Skate Session · Admission $10\; Skate Rental $4. 
+ Confirm with the rink before you go. https://www.haymarketiceplex.com/pag
+ e/show/8615506-public-skate-schedule Found on Rink Radar: https://phillip
+ swilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
+ le
+END:VEVENT
+BEGIN:VEVENT
+UID:skatequest-20270102-1810-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270102T181000
+DTEND;TZID=America/New_York:20270102T200000
+SUMMARY:Public Skate · SkateQuest
+LOCATION:SkateQuest\, 1800 Michael Faraday Ct\, Reston\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/skatequest/calendar Found on Rin
+ k Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:fairfax-20270102-1930-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270102T193000
+DTEND;TZID=America/New_York:20270102T223000
+SUMMARY:Public Skate · Fairfax Ice Arena
+LOCATION:Fairfax Ice Arena\, 3779 Pickett Rd\, Fairfax\, VA
+DESCRIPTION:Holiday Public Skate · $11.25 holiday admission. Confirm with 
+ the rink before you go. https://www.fairfaxicearena.com/public-skate-hour
+ s.html Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
+ k-Radar/
+URL:https://www.fairfaxicearena.com/public-skate-hours.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cabin-john-20270102-2000-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270102T200000
+DTEND;TZID=America/New_York:20270102T220000
+SUMMARY:Public Skate · Cabin John Ice Rink
+LOCATION:Cabin John Ice Rink\, 10610 Westlake Dr\, Rockville\, MD
+DESCRIPTION:Public Skate · $9.00 regular admission (age 5 and up). Confirm
+  with the rink before you go. https://montgomeryparks.org/parks-and-trail
+ s/cabin-john-regional-park/cabin-john-ice-rink/schedules-info/public-sess
+ ions/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink
+ -Radar/
+URL:https://montgomeryparks.org/parks-and-trails/cabin-john-regional-park/
+ cabin-john-ice-rink/schedules-info/public-sessions/
+END:VEVENT
+BEGIN:VEVENT
+UID:skatequest-20270103-1510-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270103T151000
+DTEND;TZID=America/New_York:20270103T171000
+SUMMARY:Public Skate · SkateQuest
+LOCATION:SkateQuest\, 1800 Michael Faraday Ct\, Reston\, VA
+DESCRIPTION:Public Skate. Confirm with the rink before you go. https://app
+ s.daysmartrecreation.com/dash/x/#/online/skatequest/calendar Found on Rin
+ k Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/skatequest/calenda
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-20270103-1530-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270103T153000
+DTEND;TZID=America/New_York:20270103T170000
+SUMMARY:Public Skate · Haymarket Iceplex
+LOCATION:Haymarket Iceplex\, Haymarket\, VA
+DESCRIPTION:Daily Public Skate Session · Admission $10\; Skate Rental $4. 
+ Confirm with the rink before you go. https://www.haymarketiceplex.com/pag
+ e/show/8615506-public-skate-schedule Found on Rink Radar: https://phillip
+ swilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
+ le
+END:VEVENT
+BEGIN:VEVENT
+UID:fairfax-20270104-1115-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270104T111500
+DTEND;TZID=America/New_York:20270104T131500
+SUMMARY:Public Skate · Fairfax Ice Arena
+LOCATION:Fairfax Ice Arena\, 3779 Pickett Rd\, Fairfax\, VA
+DESCRIPTION:Public Skate · $10.25 general admission. Confirm with the rink
+  before you go. https://www.fairfaxicearena.com/public-skate-hours.html F
+ ound on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.fairfaxicearena.com/public-skate-hours.html
+END:VEVENT
+BEGIN:VEVENT
+UID:haymarket-20270104-1630-skate@rinkradar
+DTSTAMP:20261228T203550Z
+DTSTART;TZID=America/New_York:20270104T163000
+DTEND;TZID=America/New_York:20270104T180000
+SUMMARY:Public Skate · Haymarket Iceplex
+LOCATION:Haymarket Iceplex\, Haymarket\, VA
+DESCRIPTION:Daily Public Skate Session · Admission $10\; Skate Rental $4. 
+ Confirm with the rink before you go. https://www.haymarketiceplex.com/pag
+ e/show/8615506-public-skate-schedule Found on Rink Radar: https://phillip
+ swilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
+ le
+END:VEVENT
+END:VCALENDAR
