@@ -1,0 +1,417 @@
+{
+ "bear-mountain-ice-rink-w159052579": {
+  "name": "Bear Mountain Ice Rink",
+  "website": "https://bearmountainicerink.org",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.bearmountainicerink.org/public-session-rules",
+    "https://www.bearmountainicerink.org/session-hours-and-fees"
+   ]
+  },
+  "proposed": {
+   "rinkId": "bear-mountain-ice-rink-w159052579",
+   "adapter": "page",
+   "urls": [
+    "https://www.bearmountainicerink.org/public-session-rules",
+    "https://www.bearmountainicerink.org/session-hours-and-fees"
+   ],
+   "auto": true
+  }
+ },
+ "canton-recreational-pavilion-w412783612": {
+  "name": "Canton Recreational Pavilion",
+  "website": "https://www.cantonnewyork.us/government/recreation/pavilion/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "chilled-ponds-ice-sports-complex-w312667401": {
+  "name": "Chilled Ponds Ice Sports Complex",
+  "website": "https://www.chilledponds.com/page/show/865982-home",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://cpchesapeake.finnlyconnect.com/schedule/358",
+    "https://cpyorktown.finnlyconnect.com/schedule/295"
+   ]
+  },
+  "proposed": {
+   "rinkId": "chilled-ponds-ice-sports-complex-w312667401",
+   "adapter": "page",
+   "urls": [
+    "https://cpchesapeake.finnlyconnect.com/schedule/358",
+    "https://cpyorktown.finnlyconnect.com/schedule/295"
+   ],
+   "auto": true
+  }
+ },
+ "edward-j-murray-memorial-skating-center-n6628677370": {
+  "name": "Edward J. Murray Memorial Skating Center",
+  "website": "https://www.yonkersny.gov/government/departments/parks-recreation-conservation/parks-facilities/murray-s-skating-center",
+  "checked": "2026-12-28",
+  "error": "HTTP 403 from www.yonkersny.gov"
+ },
+ "harris-pavilion": {
+  "name": "Harris Pavilion Ice Rink",
+  "website": "https://www.manassasva.gov/parks_culture_and_recreation/ice_skating.php",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.manassasva.gov/parks_culture_and_recreation/parks_culture_and_recreation/concert_schedule.php"
+   ]
+  },
+  "proposed": {
+   "rinkId": "harris-pavilion",
+   "adapter": "page",
+   "urls": [
+    "https://www.manassasva.gov/parks_culture_and_recreation/parks_culture_and_recreation/concert_schedule.php"
+   ],
+   "auto": true
+  }
+ },
+ "haymarket-iceplex-w225078630": {
+  "name": "Haymarket IcePlex",
+  "website": "https://www.haymarketiceplex.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": "haymarketice",
+   "ics": [],
+   "pages": []
+  },
+  "proposed": {
+   "rinkId": "haymarket-iceplex-w225078630",
+   "adapter": "daysmart",
+   "company": "haymarketice",
+   "auto": true
+  },
+  "added": true
+ },
+ "herbert-wells-ice-rink-w201757348": {
+  "name": "Herbert Wells Ice Rink",
+  "website": "https://www.pgparks.com/4588/Herbert-Wells-Ice-Rink",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.pgparks.com"
+ },
+ "ice-hutch-w1536066849": {
+  "name": "Ice Hutch",
+  "website": "https://www.icehutch.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "ice-world-w556161964": {
+  "name": "Ice World",
+  "website": "https://www.iceworld.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.iceworld.com/public-skate",
+    "https://www.iceworld.com/hockey",
+    "https://www.iceworld.com/freestyle"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ice-world-w556161964",
+   "adapter": "page",
+   "urls": [
+    "https://www.iceworld.com/public-skate",
+    "https://www.iceworld.com/hockey"
+   ],
+   "auto": true
+  }
+ },
+ "iceland-long-island-w589089945": {
+  "name": "Iceland Long Island",
+  "website": "https://www.icelandlongisland.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.icelandlongisland.com/ice-skating-freestyle-schedule.html",
+    "https://www.icelandlongisland.com/fall-2026-house-league-teams--schedules.html",
+    "https://www.icelandlongisland.com/additional-ice-skating-sessions.html"
+   ]
+  },
+  "proposed": {
+   "rinkId": "iceland-long-island-w589089945",
+   "adapter": "page",
+   "urls": [
+    "https://www.icelandlongisland.com/ice-skating-freestyle-schedule.html",
+    "https://www.icelandlongisland.com/fall-2026-house-league-teams--schedules.html"
+   ],
+   "auto": true
+  }
+ },
+ "ion-international-training-center-w690940469": {
+  "name": "ION International Training Center",
+  "website": "https://ionitc.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.ionitc.com/iceschedule",
+    "https://www.ionitc.com/skatingprograms"
+   ]
+  },
+  "proposed": {
+   "rinkId": "ion-international-training-center-w690940469",
+   "adapter": "page",
+   "urls": [
+    "https://www.ionitc.com/iceschedule",
+    "https://www.ionitc.com/skatingprograms"
+   ],
+   "auto": true
+  }
+ },
+ "knickerbacker-ice-skating-arena-w145417004": {
+  "name": "Knickerbacker Ice Skating Arena",
+  "website": "https://www.troyny.gov/departments/parks-recreation/ice-arena/",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from www.troyny.gov"
+ },
+ "leisure-rinks-w1245905884": {
+  "name": "Leisure Rinks",
+  "website": "https://www.holidayrinks.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.holidayrinks.com/page/show/3438061-ice-time-calendar"
+   ]
+  },
+  "proposed": {
+   "rinkId": "leisure-rinks-w1245905884",
+   "adapter": "page",
+   "urls": [
+    "https://www.holidayrinks.com/page/show/3438061-ice-time-calendar"
+   ],
+   "auto": true
+  }
+ },
+ "long-beach-municipal-ice-arena-w329328728": {
+  "name": "Long Beach Municipal Ice Arena",
+  "website": "https://www.longbeachny.gov/icearena",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.longbeachny.gov/seniorcalendar",
+    "https://www.longbeachny.gov/vertical/sites/%7BC3C1054A-3D3A-41B3-8896-814D00B86D2A%7D/uploads/1119-4013_City_of_Long_Beach_TRANSPO_BROCHURE_UPDATED.pdf",
+    "https://www.longbeachny.gov/index.asp?Type=B_EV&amp;SEC={3B2FBA1A-DF24-4F0C-9964-B8F658D4F579}"
+   ]
+  },
+  "proposed": {
+   "rinkId": "long-beach-municipal-ice-arena-w329328728",
+   "adapter": "page",
+   "urls": [
+    "https://www.longbeachny.gov/seniorcalendar",
+    "https://www.longbeachny.gov/vertical/sites/%7BC3C1054A-3D3A-41B3-8896-814D00B86D2A%7D/uploads/1119-4013_City_of_Long_Beach_TRANSPO_BROCHURE_UPDATED.pdf"
+   ],
+   "auto": true
+  }
+ },
+ "nasser-civic-center-ice-rink-r7792933": {
+  "name": "Nasser Civic Center Ice Rink",
+  "website": "https://www.rinktime.com/skating_rinks/ny/nasser_civic_center_ice_rink_skating_rink_arena_corning_ny.cfm",
+  "checked": "2026-12-28",
+  "error": "robots.txt disallows /skating_rinks/ny/nasser_civic_center_ice_rink_skating_rink_arena_corning_ny.cfm"
+ },
+ "north-buffalo-ice-rink-w1009871226": {
+  "name": "North Buffalo Ice Rink",
+  "website": "https://www.northbuffalorink.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.northbuffalorink.com/publicskating",
+    "https://allin.finnlyconnect.com/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "north-buffalo-ice-rink-w1009871226",
+   "adapter": "page",
+   "urls": [
+    "https://www.northbuffalorink.com/publicskating",
+    "https://allin.finnlyconnect.com/"
+   ],
+   "auto": true
+  }
+ },
+ "rapid-fire-arena-n8791924497": {
+  "name": "Rapid Fire Arena",
+  "website": "https://rapidfirearena.hockeyshift.com",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "richmond-ice-zone-n12999596096": {
+  "name": "Richmond Ice Zone",
+  "website": "https://richmondskating.com/home/",
+  "checked": "2026-12-28",
+  "error": "HTTP 404 from richmondskating.com"
+ },
+ "rockville-ice-arena-w70738996": {
+  "name": "Rockville Ice Arena",
+  "website": "https://www.rockvilleicearena.com/home",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "rockville-outdoor-ice-skating-w433164181": {
+  "name": "Rockville Outdoor Ice Skating",
+  "website": "https://rockvilleiceskating.com/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://skatewithberyl.as.me/schedule.php",
+    "https://campscui.active.com/orgs/TristateIceManagement?season=3887241",
+    "https://campscui.active.com/orgs/TristateIceManagement?season=3555537"
+   ]
+  },
+  "proposed": {
+   "rinkId": "rockville-outdoor-ice-skating-w433164181",
+   "adapter": "page",
+   "urls": [
+    "https://skatewithberyl.as.me/schedule.php",
+    "https://campscui.active.com/orgs/TristateIceManagement?season=3887241"
+   ],
+   "auto": true
+  }
+ },
+ "rondout-ice-rink-at-ole-savannah-w1181449462": {
+  "name": "Rondout Ice Rink at Ole Savannah",
+  "website": "https://olesavannah.com/rondout-ice-rink-at-ole-savannah/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": []
+  },
+  "proposed": null
+ },
+ "sunnycrest-ice-rink-w172393976": {
+  "name": "Sunnycrest Ice Rink",
+  "website": "https://www.syrgov.net/parks/sunnycrestRink.html",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ },
+ "the-rink-at-brookfield-place-with-gregory-petukhov-n7297406011": {
+  "name": "The Rink at Brookfield Place with Gregory & Petukhov",
+  "website": "https://www.therinkatbrookfieldplace.net/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.therinkatbrookfieldplace.net/book-publicskating",
+    "https://www.therinkatbrookfieldplace.net/schedule"
+   ]
+  },
+  "proposed": {
+   "rinkId": "the-rink-at-brookfield-place-with-gregory-petukhov-n7297406011",
+   "adapter": "page",
+   "urls": [
+    "https://www.therinkatbrookfieldplace.net/book-publicskating",
+    "https://www.therinkatbrookfieldplace.net/schedule"
+   ],
+   "auto": true
+  }
+ },
+ "the-rink-at-massanutten-resort-n12434248898": {
+  "name": "The Rink at Massanutten Resort",
+  "website": "https://www.massresort.com/play/snow-sports/ice-skating/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://www.massresort.com/hours-calendar/43d24a9688988543dcebdec3.pdf",
+    "https://book.massresort.com/Ecomm/Shop/Calendar/6548646/en-us/?productcategoryid=117&amp;days=1&amp;mrmonth=0&amp;agecategory=8&amp;recordType=012TR000001weZBYAY",
+    "https://book.massresort.com/Ecomm/Shop/Calendar/6548646/en-us/?productcategoryid=1242&amp;days=1&amp;startmonth=12&amp;startyear=2026&amp;agecategory=12&amp;recordType=012TR000001weZBYAY"
+   ]
+  },
+  "proposed": {
+   "rinkId": "the-rink-at-massanutten-resort-n12434248898",
+   "adapter": "page",
+   "urls": [
+    "https://www.massresort.com/hours-calendar/43d24a9688988543dcebdec3.pdf",
+    "https://book.massresort.com/Ecomm/Shop/Calendar/6548646/en-us/?productcategoryid=117&amp;days=1&amp;mrmonth=0&amp;agecategory=8&amp;recordType=012TR000001weZBYAY"
+   ],
+   "auto": true
+  }
+ },
+ "wheaton-ice-arena-w93153480": {
+  "name": "Wheaton Ice Arena",
+  "website": "https://www.montgomeryparks.org/parks-and-trails/wheaton-ice-arena/",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedules-fees/wheaton-ice-arena-public-skating-sessions/",
+    "https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedules-fees/wheaton-ice-arena-hockey-sessions/",
+    "https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedules-fees/"
+   ]
+  },
+  "proposed": {
+   "rinkId": "wheaton-ice-arena-w93153480",
+   "adapter": "page",
+   "urls": [
+    "https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedules-fees/wheaton-ice-arena-public-skating-sessions/",
+    "https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedules-fees/wheaton-ice-arena-hockey-sessions/"
+   ],
+   "auto": true
+  }
+ },
+ "whitestown-ice-rink-w758013206": {
+  "name": "Whitestown Ice Rink",
+  "website": "https://townwhitestown.digitaltowpath.org:10034/content/Parks/View/2",
+  "checked": "2026-12-28",
+  "found": {
+   "daysmart": null,
+   "ics": [],
+   "pages": [
+    "https://whitestownny.gov/news-and-public-notices/town-board-2027-meeting-schedule",
+    "https://whitestownny.gov/application/files/4617/9625/1352/whitestown_December_2026Skate_schedule.pdf",
+    "https://whitestownny.gov/calendar"
+   ]
+  },
+  "proposed": {
+   "rinkId": "whitestown-ice-rink-w758013206",
+   "adapter": "page",
+   "urls": [
+    "https://whitestownny.gov/news-and-public-notices/town-board-2027-meeting-schedule",
+    "https://whitestownny.gov/application/files/4617/9625/1352/whitestown_December_2026Skate_schedule.pdf"
+   ],
+   "auto": true
+  }
+ },
+ "world-ice-arena-n11430169975": {
+  "name": "World Ice Arena",
+  "website": "https://www.worldice.com/",
+  "checked": "2026-12-28",
+  "error": "fetch failed"
+ }
+}

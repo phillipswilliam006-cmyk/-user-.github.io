@@ -164,5 +164,11 @@
   "urls": [
    "https://www.silverspringiceskating.com/"
   ]
+ },
+ {
+  "rinkId": "haymarket-iceplex-w225078630",
+  "adapter": "daysmart",
+  "company": "haymarketice",
+  "auto": true
  }
 ]
