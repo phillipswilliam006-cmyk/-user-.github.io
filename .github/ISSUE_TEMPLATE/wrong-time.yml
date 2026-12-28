@@ -1,0 +1,16 @@
+name: Wrong or missing session
+description: A time on Rink Radar doesn't match the rink, or a session is missing.
+title: "Wrong time: "
+labels: ["data"]
+body:
+  - type: input
+    id: rink
+    attributes: { label: Rink, placeholder: "Cabin John Ice Rink" }
+    validations: { required: true }
+  - type: input
+    id: when
+    attributes: { label: Date and time, placeholder: "Sat Jan 9, 1:00-3:00 PM" }
+  - type: textarea
+    id: what
+    attributes: { label: What's wrong?, description: "Link the rink's own schedule if you can." }
+    validations: { required: true }

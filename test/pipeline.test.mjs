@@ -232,3 +232,80 @@ test("source detection finds DaySmart, Google Calendar and schedule links", () =
   assert.ok(d.pages.includes("https://rink.test/files/stick-puck-jan.pdf"));
   assert.ok(!d.pages.some((u) => /facebook|about/.test(u)));
 });
+
+test("daysmart: falls back to the included event-type name when the event name is blank", async () => {
+  const body = { data: [
+    { id: "9", type: "events", attributes: { start: "2027-01-05T13:00:00-05:00", end: "2027-01-05T14:50:00-05:00", desc: "", publish: true }, relationships: { eventType: { data: { type: "event-types", id: "8" } } } },
+    { id: "10", type: "events", attributes: { start: "2027-01-05T15:00:00-05:00", end: "2027-01-05T16:00:00-05:00", desc: "", publish: true }, relationships: { eventType: { data: { type: "event-types", id: "3" } } } },
+  ], included: [
+    { type: "event-types", id: "8", attributes: { name: "Public Skate" } },
+    { type: "event-types", id: "3", attributes: { name: "Private Rental" } },
+  ], meta: { page: { "last-page": 1 } } };
+  const f = fakeFetch({ "events?": new Response(JSON.stringify(body)) });
+  const out = await daysmart.run({ source: { company: "caps" }, rink: RINK, today: TODAY, days: 14, fetchImpl: f });
+  assert.deepEqual(out.sessions.map((s) => [s.type, s.title]), [["skate", "Public Skate"]]);
+  assert.match(f.calls[0].url, /include=eventType/);
+});
+
+test("outdoor rinks: long open-hours sessions allowed, out-of-season skipped, sessions outside season dropped", async () => {
+  const now = new Date("2027-01-04T15:00:00Z");
+  const outdoor = { ...RINK, id: "out", outdoor: true, season: { from: "2026-11-23", until: "2027-01-08" } };
+  const adapter = { run: async () => ({ sessions: [
+    { date: "2027-01-05", start: "11:00", end: "21:00", type: "skate" },
+    { date: "2027-01-10", start: "11:00", end: "21:00", type: "skate" },
+  ] }) };
+  const r = await updateOne({ source: { adapter: "page" }, rink: outdoor, prev: null, prevStatus: null, now, adapters: { page: adapter } });
+  assert.equal(r.status.state, "ok");
+  assert.deepEqual(r.data.sessions.map((s) => s.date), ["2027-01-05"], "10-hour block kept, post-season date dropped");
+  const indoor = await updateOne({ source: { adapter: "page" }, rink: RINK, prev: null, prevStatus: null, now, adapters: { page: adapter } });
+  assert.equal(indoor.data.sessions.length, 0, "indoor rinks still reject 10-hour sessions");
+  let called = false;
+  const ended = await updateOne({ source: { adapter: "page" }, rink: { ...outdoor, season: { until: "2026-12-31" } }, prev: null, prevStatus: null, now, adapters: { page: { run: async () => { called = true; return { sessions: [] }; } } } });
+  assert.equal(ended.status.state, "off-season");
+  assert.equal(called, false, "no request made out of season");
+});
+
+test("page builder: rink pages, area pages, calendar feeds, sitemap", async () => {
+  const { mkdtemp, mkdir, writeFile, readFile, readdir } = await import("node:fs/promises");
+  const os = await import("node:os"); const path = await import("node:path");
+  const { build, buildIcs } = await import("../scripts/build-pages.mjs");
+  const root = await mkdtemp(path.join(os.tmpdir(), "rr-"));
+  const site = path.join(root, "site");
+  await mkdir(path.join(site, "data/sessions"), { recursive: true });
+  await mkdir(path.join(root, "config"), { recursive: true });
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+  const rinks = [
+    { id: "test-arena", name: "Test <Arena>", city: "Rockville", st: "MD", lat: 39.08, lng: -77.15, tz: "America/New_York", website: "https://rink.test/" },
+    { id: "pond", name: "City Pond", city: "Washington", st: "DC", lat: 38.9, lng: -77.03, outdoor: true, season: { until: "2099-03-01" } },
+  ];
+  await writeFile(path.join(site, "data/rinks.json"), JSON.stringify(rinks));
+  await writeFile(path.join(site, "data/sessions/test-arena.json"), JSON.stringify({ rinkId: "test-arena", updatedAt: new Date().toISOString(), sessions: [
+    { date: today, start: "13:00", end: "15:00", type: "skate", price: "$10", url: "https://rink.test/s" },
+    { date: today, start: "23:30", end: "00:45", type: "pickup" },
+  ] }));
+  await writeFile(path.join(site, "index.html"), '<head><meta property="og:type" content="website">\n<meta property="og:image" content="og.png"></head>');
+  await writeFile(path.join(root, "config/regions.json"), JSON.stringify([{ id: "dc", name: "DC area", short: "DC", lat: 38.9, lng: -77.03, radius: 40 }]));
+  const r = await build({ site, root, siteUrl: "https://me.github.io/rink-radar" });
+  assert.equal(r.rinkPages, 2, "tracked rink + outdoor rink get pages");
+  const page = await readFile(path.join(site, "rinks/test-arena.html"), "utf8");
+  assert.match(page, /Test &lt;Arena&gt;/, "names are escaped");
+  assert.match(page, /"@type":"IceRink"/);
+  assert.match(page, /1 PM|1<small>PM/);
+  assert.match(page, /calendar\.google\.com\/calendar\/r\?cid=webcal/);
+  const area = await readFile(path.join(site, "near/dc/stick-and-puck.html"), "utf8");
+  assert.match(area, /Stick &amp; puck near DC/);
+  assert.ok((await readdir(path.join(site, "near/dc"))).includes("outdoor-rinks.html"));
+  const ics = await readFile(path.join(site, "feeds/test-arena.ics"), "utf8");
+  assert.match(ics, /DTSTART;TZID=America\/New_York:\d{8}T130000/);
+  assert.match(ics, /DTEND;TZID=America\/New_York:\d{8}T004500/, "overnight end rolls to next day");
+  const [d1] = ics.match(/DTSTART;TZID=America\/New_York:(\d{8})T233000/).slice(1);
+  const [d2] = ics.match(/DTEND;TZID=America\/New_York:(\d{8})T004500/).slice(1);
+  assert.equal(Number(d2) > Number(d1) || d2.slice(4) < d1.slice(4), true);
+  assert.ok(ics.split("\r\n").every((l) => l.length <= 75), "lines folded");
+  const sitemap = await readFile(path.join(site, "sitemap.xml"), "utf8");
+  assert.match(sitemap, /https:\/\/me\.github\.io\/rink-radar\/rinks\/test-arena\.html/);
+  const index = await readFile(path.join(site, "index.html"), "utf8");
+  assert.match(index, /og:image" content="https:\/\/me\.github\.io\/rink-radar\/og\.png"/);
+  assert.match(index, /og:url" content="https:\/\/me\.github\.io\/rink-radar\/"/);
+  assert.match(buildIcs({ name: "x", items: [] }), /^BEGIN:VCALENDAR\r\n/);
+});

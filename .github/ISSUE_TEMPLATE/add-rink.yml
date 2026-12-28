@@ -1,0 +1,12 @@
+name: Add a rink
+description: Ask Rink Radar to track a rink's schedule.
+title: "Add rink: "
+labels: ["rink request"]
+body:
+  - type: input
+    id: rink
+    attributes: { label: Rink name and town }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Link to its public skate / stick & puck schedule }

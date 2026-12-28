@@ -1,0 +1,18 @@
+name: Coach or trainer listing (coming soon)
+description: Coaches and trainers can get on the list for Rink Radar's upcoming directory.
+title: "Coach listing: "
+labels: ["coaches"]
+body:
+  - type: input
+    id: name
+    attributes: { label: Name or business }
+    validations: { required: true }
+  - type: input
+    id: area
+    attributes: { label: Area and rinks you coach at }
+  - type: input
+    id: what
+    attributes: { label: What you teach, placeholder: "Learn to skate, hockey skills, goalie, figure..." }
+  - type: input
+    id: contact
+    attributes: { label: Public website or contact (optional) }
