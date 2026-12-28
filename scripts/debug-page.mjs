@@ -7,6 +7,7 @@ import { todayIn } from "./lib/time.mjs";
 const ids = (process.argv[2] || "").split(",").filter(Boolean);
 const sources = JSON.parse(await readFile(new URL("../config/sources.json", import.meta.url)));
 const rinks = JSON.parse(await readFile(new URL("../site/data/rinks.json", import.meta.url)));
+for (const m of JSON.parse(await readFile(new URL("../config/rinks.manual.json", import.meta.url)))) { const i = rinks.findIndex((r) => r.id === m.id); if (i >= 0) rinks[i] = { ...rinks[i], ...m }; else rinks.push(m); }
 for (const id of ids) {
   const source = sources.find((s) => s.rinkId === id); const rink = rinks.find((r) => r.id === id);
   console.log(`\n================ ${id}`);
