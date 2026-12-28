@@ -32,6 +32,9 @@ test("classify recognizes the four session types and rejects programs", () => {
   assert.equal(classify("Adult Stick & Puck"), "snp");
   assert.equal(classify("Stick N Puck (18+)"), "snp");
   assert.equal(classify("Stick Time - Rink 2"), "snp");
+  assert.equal(classify("Stick n Shoot-Afternoon"), "snp");
+  assert.equal(classify("Public shared with Camp"), "skate");
+  assert.equal(classify("Winter FUN Camp (Monday 12/28)"), null);
   assert.equal(classify("Adult Pick-Up Hockey"), "pickup");
   assert.equal(classify("Open Hockey 18+"), "pickup");
   assert.equal(classify("Rat Hockey"), "pickup");
