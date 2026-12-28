@@ -100,6 +100,20 @@ fill in their schedule with JavaScript (the bot loads them in a headless browser
 `"hint"` to give the page reader context, like `"Only Rink 1 is public"`. Add `"disabled": true`
 to pause a source.
 
+Two more options for page sources:
+
+- `"follow": "calendar of activities"` reads the links on the page whose text matches that
+  pattern (for example this month's and next month's calendar PDFs) instead of the page itself.
+  `"followMax"` caps how many links it reads (default 3).
+- `"model": "claude-sonnet-5-6"` uses a stronger model for that one source. Only use it for
+  dense calendars that the default model misreads; it costs more per read.
+
+The reader also drops any session whose start time doesn't appear in the quote it gives as
+evidence, so a time that was converted wrong never reaches the site.
+
+To see exactly what the reader sees and answers for a source, run
+`node scripts/debug-page.mjs <rinkId>` (needs `ANTHROPIC_API_KEY`).
+
 A rink that's missing or wrong in OpenStreetMap can be added or corrected in
 `config/rinks.manual.json`. Manual entries always win.
 
