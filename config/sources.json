@@ -63,7 +63,8 @@
   ],
   "follow": "calendar of activities",
   "followMax": 2,
-  "hint": "Monthly calendar of Bowie Ice Arena activities. Report public sessions (including Family Public Sessions and DJ sessions) as skate, and any stick & puck, pickup/drop-in hockey or freestyle sessions with their exact times."
+  "hint": "Monthly calendar of Bowie Ice Arena activities. Report public sessions (including Family Public Sessions and DJ sessions) as skate, and any stick & puck, pickup/drop-in hockey or freestyle sessions with their exact times.",
+  "model": "claude-sonnet-5-6"
  },
  {
   "rinkId": "frederick",
@@ -129,7 +130,7 @@
   "rinkId": "canal-park",
   "adapter": "page",
   "urls": [
-   "https://www.capitolriverfront.org/canal-park/ice-rink"
+   "https://capitolriverfront.org/canal-park/ice-rink"
   ],
   "hint": "The page lists daily operating hours for the ice rink. Report each open day's hours as one public skate session."
  },
@@ -140,7 +141,8 @@
   "urls": [
    "https://www.novaparks.com/events/ice-lights"
   ],
-  "hint": "Bright Nights winter village with an ice rink. The listed opening hours are when nighttime skating runs; report each open evening's hours as one public skate session. The season ends on the last date the page lists."
+  "hint": "Bright Nights winter village with an ice rink. The listed opening hours are when nighttime skating runs; report each open evening's hours as one public skate session. The season ends on the last date the page lists.",
+  "model": "claude-sonnet-5-6"
  },
  {
   "rinkId": "reston-town-center",
@@ -242,7 +244,7 @@
  {
   "rinkId": "junge-pavilion-w468824371",
   "adapter": "ics",
-  "url": "https://calendar.google.com/calendar/ical/NjAyNWYyNmZhMGUyY2RhNjI0MmNlZGI1ODhhZGNlODExZWI2Y2QyODJmZTNmOTIyYWI5Y2QyMWUyODA1YjI2MkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t/public/basic.ics",
+  "url": "https://calendar.google.com/calendar/ical/6025f26fa0e2cda6242cedb588adce811eb6cd282fe3f922ab9cd21e2805b262%40group.calendar.google.com/public/basic.ics",
   "auto": true
  },
  {
@@ -254,7 +256,7 @@
  {
   "rinkId": "norfolk-ice-arena-w214826017",
   "adapter": "ics",
-  "url": "https://calendar.google.com/calendar/ical/bm9yZm9sa2FyZW5hLmNvbV9mdDRwc3JmM3MzMjFzcTV2Y2hxb2ptZmkza0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t/public/basic.ics",
+  "url": "https://calendar.google.com/calendar/ical/norfolkarena.com_ft4psrf3s321sq5vchqojmfi3k%40group.calendar.google.com/public/basic.ics",
   "auto": true
  },
  {
@@ -278,7 +280,7 @@
  {
   "rinkId": "sherwood-ice-arena-w356300476",
   "adapter": "ics",
-  "url": "https://calendar.google.com/calendar/ical/a3ZkNGw2bWFhdDQ1N3QwNTY3aGJ0N21tNG9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ/public/basic.ics",
+  "url": "https://calendar.google.com/calendar/ical/kvd4l6maat457t0567hbt7mm4o%40group.calendar.google.com/public/basic.ics",
   "auto": true
  },
  {

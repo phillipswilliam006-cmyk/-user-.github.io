@@ -19,7 +19,7 @@ for (const id of ids) {
       const page = await loadPage(url, { render: source.render && !/\.pdf(\?|$)/i.test(url) });
       console.log(`--- ${url} (${page.kind}${page.text ? ", " + page.text.length + " chars" : ""})`);
       if (page.text) console.log(page.text.replace(/\n{2,}/g, "\n").slice(0, 2500));
-      const out = await askClaude({ page, prompt: buildPrompt({ rink, today, days: 14, hint: source.hint }), apiKey: process.env.ANTHROPIC_API_KEY, model: process.env.RR_MODEL });
+      const out = await askClaude({ page, prompt: buildPrompt({ rink, today, days: 14, hint: source.hint }), apiKey: process.env.ANTHROPIC_API_KEY, model: source.model || process.env.RR_MODEL });
       console.log(`>>> page_status=${out.page_status} sessions=${(out.sessions || []).length}`);
       for (const s of (out.sessions || []).slice(0, 6)) console.log(`   ${s.date} ${s.start}-${s.end} ${s.type} | evidence ok=${page.kind !== "text" || evidenceFound(s.evidence, page.text)} time ok=${timeMatchesEvidence(s.start, s.evidence)} | "${s.evidence}"`);
     } catch (e) { console.log(`ERROR ${url}: ${e.message}`); }

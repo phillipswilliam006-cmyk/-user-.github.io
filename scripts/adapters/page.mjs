@@ -188,7 +188,7 @@ export async function run({ source, rink, today, days = 14, fetchImpl, env = pro
   for (const url of urls) {
     const page = await loadPage(url, { fetchImpl, render: source.render && !/\.pdf(\?|$)/i.test(url) && !(source.follow && source.followRender === false) });
     if (page.kind === "text" && page.text.length < 200) { statuses.push("needs_javascript"); continue; }
-    const out = await askClaude({ page, prompt, apiKey, model: env.RR_MODEL, fetchImpl });
+    const out = await askClaude({ page, prompt, apiKey, model: source.model || env.RR_MODEL, fetchImpl });
     statuses.push(out.page_status);
     for (const s of out.sessions || []) {
       if (page.kind === "text" && !evidenceFound(s.evidence, page.text)) { dropped++; continue; }

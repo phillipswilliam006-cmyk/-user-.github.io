@@ -24,7 +24,9 @@ export function detect(html, baseUrl) {
   const ds = html.match(/daysmartrecreation\.com\/dash\/x\/#\/online\/([a-z0-9_-]+)/i) || html.match(/dash\.daysmartrecreation\.com\/#\/online\/([a-z0-9_-]+)/i);
   if (ds) found.daysmart = ds[1].toLowerCase();
   for (const m of html.matchAll(/calendar\.google\.com\/calendar\/(?:u\/\d\/)?embed\?[^"'\s>]*?src=([^&"'\s>]+)/gi)) {
-    const id = decodeURIComponent(m[1]);
+    let id = decodeURIComponent(m[1]);
+    // some embeds carry the calendar id base64-encoded
+    if (!id.includes("@")) { try { const d = Buffer.from(id, "base64").toString("utf8"); if (/^[\w.%+-]+@[\w.-]+$/.test(d)) id = d; } catch {} }
     found.ics.push(`https://calendar.google.com/calendar/ical/${encodeURIComponent(id)}/public/basic.ics`);
   }
   for (const m of html.matchAll(/href=["']([^"']+\.ics(?:\?[^"']*)?)["']/gi)) found.ics.push(abs(m[1], baseUrl));
