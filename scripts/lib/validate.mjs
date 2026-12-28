@@ -13,7 +13,7 @@ const httpsOnly = (u) => (typeof u === "string" && /^https:\/\/\S+$/.test(u) ? u
  * @param raw  {date,start,end,type,title?,price?,notes?,url?}
  * @param opts {today: "YYYY-MM-DD", days: window length}
  */
-export function normalizeSession(raw, { today, days = 14 } = {}) {
+export function normalizeSession(raw, { today, days = 14, maxMinutes = 360 } = {}) {
   if (!raw || typeof raw !== "object") return null;
   let { date, start, end, type } = raw;
   start = fixTime(start);
@@ -23,7 +23,7 @@ export function normalizeSession(raw, { today, days = 14 } = {}) {
   if (today && (date < today || date > addDays(today, days))) return null;
   let dur = toMin(end) - toMin(start);
   if (dur <= 0) dur += 1440; // overnight (e.g. 23:00–00:30)
-  if (dur < 15 || dur > 360) return null;
+  if (dur < 15 || dur > maxMinutes) return null;
   return {
     date, start, end, type,
     title: clip(raw.title, 80),
