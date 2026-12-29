@@ -1,339 +1,342 @@
 {
- "generatedAt": "2026-12-29T13:15:00.762Z",
+ "generatedAt": "2026-12-29T19:12:46.600Z",
  "rinks": {
   "skatequest": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 184,
-   "fetched": 438
+   "fetched": 456
   },
   "capitals": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
-   "count": 213,
-   "fetched": 710
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 220,
+   "fetched": 716
   },
   "ashburn": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
-   "count": 191,
-   "fetched": 750
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 192,
+   "fetched": 754
   },
   "cabin-john": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
-   "count": 32
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 42
   },
   "wheaton": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
-   "state": "ok",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
-   "count": 3
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
+   "state": "empty",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 0,
+   "note": "no_schedule_found"
   },
   "rockville": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
-   "count": 11
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 8,
+   "dropped": 2
   },
   "herbert-wells": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
-   "count": 3
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 10
   },
   "bowie": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
-   "count": 43
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 44
   },
   "frederick": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
-   "state": "ok",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
+   "state": "suspect",
    "lastSuccess": "2026-12-28T22:36:57.873Z",
-   "count": 22
+   "count": 22,
+   "error": "got 4 sessions, had 18; holding previous data until confirmed"
   },
   "fairfax": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
-   "count": 24,
-   "dropped": 1
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 27
   },
   "st-james": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "empty",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 0,
    "note": "no_schedule_found"
   },
   "haymarket": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
-   "state": "ok",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
+   "state": "suspect",
    "lastSuccess": "2026-12-28T22:36:57.873Z",
    "count": 11,
-   "dropped": 1
+   "dropped": 1,
+   "error": "got 2 sessions, had 10; holding previous data until confirmed"
   },
   "washington-harbour": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
-   "count": 5
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 25,
+   "dropped": 10
   },
   "wharf-ice-rink": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "empty",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 0,
    "note": "rink_closed"
   },
   "cameron-run": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 6
   },
   "reston-town-center": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 15
   },
   "rockville-town-square": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
-   "count": 14,
-   "dropped": 1
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 15
   },
   "haymarket-iceplex-w225078630": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 61,
    "fetched": 182
   },
   "aerodrome-ice-skating-complex-w568431861": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 127,
    "fetched": 330
   },
   "breakaway-ice-center-w212475810": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 0,
-   "fetched": 502
+   "fetched": 741
   },
   "bremerton-ice-center-r5321281": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 38,
    "fetched": 130
   },
   "city-ice-pavilion-w265159325": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 79,
    "fetched": 318
   },
   "flyers-training-center-w385459976": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 65,
-   "fetched": 557
+   "fetched": 561
   },
   "ford-ice-center-bellevue-n7832954151": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
-   "count": 259,
-   "fetched": 959
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 258,
+   "fetched": 978
   },
   "ford-ice-center-w513189581": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
-   "count": 259,
-   "fetched": 959
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 258,
+   "fetched": 978
   },
   "gallo-ice-arena-w212140875": {
    "adapter": "ics",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 0,
    "fetched": 1298
   },
   "ice-in-paradise-w471363437": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
-   "count": 66,
-   "fetched": 233
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 65,
+   "fetched": 232
   },
   "james-mcvann-louis-okeefe-memorial-skating-rink-w215000123": {
    "adapter": "ics",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 32,
    "fetched": 2959
   },
   "james-w-campion-iii-rink-w280649220": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 12,
-   "fetched": 140
+   "fetched": 141
   },
   "junge-pavilion-w468824371": {
    "adapter": "ics",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 26,
    "fetched": 984
   },
   "la-kings-ice-n9121210556": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 47,
    "fetched": 80
   },
   "norfolk-ice-arena-w214826017": {
    "adapter": "ics",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 12,
-   "fetched": 3438
+   "fetched": 3445
   },
   "oakland-ice-center-w36978310": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 404,
-   "fetched": 1660
+   "fetched": 1662
   },
   "peter-w-foote-vietnam-veterans-memorial-skating-rink-w224704776": {
    "adapter": "ics",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 0,
    "fetched": 1693
   },
   "polar-ice-garner-w442583960": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 352,
-   "fetched": 3013
+   "fetched": 3063
   },
   "sherwood-ice-arena-w356300476": {
    "adapter": "ics",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 0,
    "fetched": 107
   },
   "skatium-w78288344": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 49,
    "fetched": 273
   },
   "sky-rink-n3914890882": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 0,
-   "fetched": 2565
+   "fetched": 2597
   },
   "sno-king-ice-arena-n4470299294": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 467,
    "fetched": 1910
   },
   "sno-king-ice-arena-n5463399611": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 467,
    "fetched": 1910
   },
   "sno-king-ice-arena-w1066628551": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
    "count": 467,
    "fetched": 1910
   },
   "the-rinks-lakewood-ice-w295958152": {
    "adapter": "daysmart",
-   "lastAttempt": "2026-12-29T13:15:00.762Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-29T13:15:00.762Z",
-   "count": 987,
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 961,
    "fetched": 4000
   },
   "tennity": {
    "adapter": "page",
-   "lastAttempt": "2026-12-28T22:36:57.873Z",
+   "lastAttempt": "2026-12-29T19:12:46.600Z",
    "state": "ok",
-   "lastSuccess": "2026-12-28T22:36:57.873Z",
-   "count": 0
+   "lastSuccess": "2026-12-29T19:12:46.600Z",
+   "count": 1
   }
  }
 }

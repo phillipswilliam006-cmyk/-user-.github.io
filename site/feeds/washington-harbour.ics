@@ -7,4 +7,329 @@ X-WR-CALNAME:Washington Harbour Ice Rink · Rink Radar
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:washington-harbour-20261229-1100-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20261229T110000
+DTEND;TZID=America/New_York:20261229T123000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20261229-1300-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20261229T130000
+DTEND;TZID=America/New_York:20261229T143000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20261229-1500-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20261229T150000
+DTEND;TZID=America/New_York:20261229T163000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20261229-1700-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20261229T170000
+DTEND;TZID=America/New_York:20261229T183000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20261229-1900-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T203000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20261230-1100-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20261230T110000
+DTEND;TZID=America/New_York:20261230T123000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20261230-1300-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T143000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20261230-1500-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T163000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20261230-1700-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20261230T170000
+DTEND;TZID=America/New_York:20261230T183000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20261230-1900-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T203000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20261231-1100-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20261231T110000
+DTEND;TZID=America/New_York:20261231T123000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270101-1100-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270101T110000
+DTEND;TZID=America/New_York:20270101T123000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270101-1300-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270101T130000
+DTEND;TZID=America/New_York:20270101T143000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270101-2100-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270101T210000
+DTEND;TZID=America/New_York:20270101T223000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270102-1100-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270102T110000
+DTEND;TZID=America/New_York:20270102T123000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270102-1300-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270102T130000
+DTEND;TZID=America/New_York:20270102T143000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270102-2100-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270102T210000
+DTEND;TZID=America/New_York:20270102T223000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270103-1100-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T123000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270103-1300-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270103T130000
+DTEND;TZID=America/New_York:20270103T143000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270103-1500-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T163000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270103-1700-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270103T170000
+DTEND;TZID=America/New_York:20270103T183000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270103-1900-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270103T190000
+DTEND;TZID=America/New_York:20270103T203000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270104-1500-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270104T150000
+DTEND;TZID=America/New_York:20270104T163000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270104-1700-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270104T170000
+DTEND;TZID=America/New_York:20270104T183000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Military: $. Confirm with the rink before you go. https://thewashingt
+ onharbour.com/ice-skating/ Found on Rink Radar: https://phillipswilliam00
+ 6-cmyk.github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-harbour-20270104-1900-skate@rinkradar
+DTSTAMP:20261229T191808Z
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T203000
+SUMMARY:Public Skate · Washington Harbour Ice Rink
+LOCATION:Washington Harbour Ice Rink\, 3050 K St NW\, Washington\, DC
+DESCRIPTION:Public Skate · Adults: $12.00\; Children (12 & under)\, Senior
+ s & Míll. Confirm with the rink before you go. https://thewashingtonharbo
+ ur.com/ice-skating/ Found on Rink Radar: https://phillipswilliam006-cmyk.
+ github.io/Rink-Radar/
+URL:https://thewashingtonharbour.com/ice-skating/
+END:VEVENT
 END:VCALENDAR
