@@ -8,36 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:rockville-20261228-1200-skate@rinkradar
-DTSTAMP:20261229T020704Z
-DTSTART;TZID=America/New_York:20261228T120000
-DTEND;TZID=America/New_York:20261228T140000
-SUMMARY:Public Skate · Rockville Ice Arena
-LOCATION:Rockville Ice Arena\, 50 Southlawn Ct\, Rockville\, MD
-DESCRIPTION:Public Skating · $11 admission\; $4 skate rental. Confirm with
-  the rink before you go. https://www.rockvilleicearena.com/page/show/2944
- 804-public-and-stick-time-ice-schedules Found on Rink Radar: https://phil
- lipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
- ime-ice-schedules
-END:VEVENT
-BEGIN:VEVENT
-UID:rockville-20261228-1200-snp@rinkradar
-DTSTAMP:20261229T020704Z
-DTSTART;TZID=America/New_York:20261228T120000
-DTEND;TZID=America/New_York:20261228T140000
-SUMMARY:Stick & Puck · Rockville Ice Arena
-LOCATION:Rockville Ice Arena\, 50 Southlawn Ct\, Rockville\, MD
-DESCRIPTION:Stick Time · $18.00. Confirm with the rink before you go. http
- s://www.rockvilleicearena.com/page/show/2944804-public-and-stick-time-ice
- -schedules Found on Rink Radar: https://phillipswilliam006-cmyk.github.io
- /Rink-Radar/
-URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
- ime-ice-schedules
-END:VEVENT
-BEGIN:VEVENT
 UID:rockville-20261229-1300-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261229T130000
 DTEND;TZID=America/New_York:20261229T150000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -51,7 +23,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261229-1300-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261229T130000
 DTEND;TZID=America/New_York:20261229T150000
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -65,7 +37,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261230-1400-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261230T140000
 DTEND;TZID=America/New_York:20261230T170000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -79,7 +51,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261230-1400-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261230T140000
 DTEND;TZID=America/New_York:20261230T160000
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -93,7 +65,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261230-1430-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261230T143000
 DTEND;TZID=America/New_York:20261230T163000
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -107,7 +79,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261230-1900-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T210000
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -121,7 +93,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261231-1100-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261231T110000
 DTEND;TZID=America/New_York:20261231T124500
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -135,7 +107,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261231-1300-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261231T130000
 DTEND;TZID=America/New_York:20261231T144500
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -149,7 +121,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20261231-1400-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261231T140000
 DTEND;TZID=America/New_York:20261231T160000
 SUMMARY:Public Skate · Rockville Ice Arena

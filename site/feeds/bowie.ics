@@ -8,56 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:bowie-20261228-0930-skate@rinkradar
-DTSTAMP:20261229T020704Z
-DTSTART;TZID=America/New_York:20261228T093000
-DTEND;TZID=America/New_York:20261228T113000
-SUMMARY:Public Skate · Bowie Ice Arena
-LOCATION:Bowie Ice Arena\, 3330 Northview Dr\, Bowie\, MD
-DESCRIPTION:PS · Res $8 / Non-Res $10\; rental $3. Confirm with the rink b
- efore you go. https://www.cityofbowie.org/DocumentCenter/View/24065 Found
-  on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://www.cityofbowie.org/DocumentCenter/View/24065
-END:VEVENT
-BEGIN:VEVENT
-UID:bowie-20261228-1200-skate@rinkradar
-DTSTAMP:20261229T020704Z
-DTSTART;TZID=America/New_York:20261228T120000
-DTEND;TZID=America/New_York:20261228T140000
-SUMMARY:Public Skate · Bowie Ice Arena
-LOCATION:Bowie Ice Arena\, 3330 Northview Dr\, Bowie\, MD
-DESCRIPTION:PS · Res $8 / Non-Res $10\; rental $3. Confirm with the rink b
- efore you go. https://www.cityofbowie.org/DocumentCenter/View/24065 Found
-  on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://www.cityofbowie.org/DocumentCenter/View/24065
-END:VEVENT
-BEGIN:VEVENT
-UID:bowie-20261228-1415-skate@rinkradar
-DTSTAMP:20261229T020704Z
-DTSTART;TZID=America/New_York:20261228T141500
-DTEND;TZID=America/New_York:20261228T161500
-SUMMARY:Public Skate · Bowie Ice Arena
-LOCATION:Bowie Ice Arena\, 3330 Northview Dr\, Bowie\, MD
-DESCRIPTION:PS · Res $8 / Non-Res $10\; rental $3. Confirm with the rink b
- efore you go. https://www.cityofbowie.org/DocumentCenter/View/24065 Found
-  on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://www.cityofbowie.org/DocumentCenter/View/24065
-END:VEVENT
-BEGIN:VEVENT
-UID:bowie-20261228-1630-snp@rinkradar
-DTSTAMP:20261229T020704Z
-DTSTART;TZID=America/New_York:20261228T163000
-DTEND;TZID=America/New_York:20261228T180000
-SUMMARY:Stick & Puck · Bowie Ice Arena
-LOCATION:Bowie Ice Arena\, 3330 Northview Dr\, Bowie\, MD
-DESCRIPTION:Stick & Puck · Res $15 / Non-Res $20. Confirm with the rink be
- fore you go. https://www.cityofbowie.org/DocumentCenter/View/24065 Found 
- on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://www.cityofbowie.org/DocumentCenter/View/24065
-END:VEVENT
-BEGIN:VEVENT
 UID:bowie-20261229-0930-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261229T093000
 DTEND;TZID=America/New_York:20261229T113000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -69,7 +21,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20261229-1200-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T133000
 SUMMARY:Stick & Puck · Bowie Ice Arena
@@ -81,7 +33,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20261229-1345-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261229T134500
 DTEND;TZID=America/New_York:20261229T154500
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -93,7 +45,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20261229-1600-freestyle@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261229T160000
 DTEND;TZID=America/New_York:20261229T170000
 SUMMARY:Freestyle · Bowie Ice Arena
@@ -106,7 +58,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20261229-1715-freestyle@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261229T171500
 DTEND;TZID=America/New_York:20261229T181500
 SUMMARY:Freestyle · Bowie Ice Arena
@@ -119,7 +71,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20261229-1815-freestyle@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261229T181500
 DTEND;TZID=America/New_York:20261229T191500
 SUMMARY:Freestyle · Bowie Ice Arena
@@ -132,7 +84,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20261230-0930-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261230T093000
 DTEND;TZID=America/New_York:20261230T113000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -144,7 +96,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20261230-1200-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T133000
 SUMMARY:Stick & Puck · Bowie Ice Arena
@@ -156,7 +108,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20261230-1415-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261230T141500
 DTEND;TZID=America/New_York:20261230T161500
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -168,7 +120,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20261230-1630-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261230T163000
 DTEND;TZID=America/New_York:20261230T180000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -181,7 +133,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20261230-1815-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261230T181500
 DTEND;TZID=America/New_York:20261230T194500
 SUMMARY:Stick & Puck · Bowie Ice Arena
@@ -193,7 +145,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20261231-1230-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261231T123000
 DTEND;TZID=America/New_York:20261231T140000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -206,7 +158,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20261231-1430-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261231T143000
 DTEND;TZID=America/New_York:20261231T160000
 SUMMARY:Stick & Puck · Bowie Ice Arena
@@ -218,7 +170,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24065
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270102-1300-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270102T130000
 DTEND;TZID=America/New_York:20270102T144500
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -231,7 +183,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270104-0930-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270104T093000
 DTEND;TZID=America/New_York:20270104T113000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -244,7 +196,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270104-1200-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T140000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -257,7 +209,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270104-1415-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270104T141500
 DTEND;TZID=America/New_York:20270104T161500
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -270,7 +222,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270105-0930-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270105T093000
 DTEND;TZID=America/New_York:20270105T113000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -283,7 +235,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270105-1200-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T133000
 SUMMARY:Stick & Puck · Bowie Ice Arena
@@ -295,7 +247,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270105-1345-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270105T134500
 DTEND;TZID=America/New_York:20270105T154500
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -308,7 +260,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270105-1715-freestyle@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270105T171500
 DTEND;TZID=America/New_York:20270105T181500
 SUMMARY:Freestyle · Bowie Ice Arena
@@ -320,7 +272,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270105-1815-freestyle@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270105T181500
 DTEND;TZID=America/New_York:20270105T191500
 SUMMARY:Freestyle · Bowie Ice Arena
@@ -332,7 +284,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270106-0930-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270106T093000
 DTEND;TZID=America/New_York:20270106T113000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -345,7 +297,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270106-1200-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T133000
 SUMMARY:Stick & Puck · Bowie Ice Arena
@@ -357,7 +309,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270106-1415-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270106T141500
 DTEND;TZID=America/New_York:20270106T161500
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -370,7 +322,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270107-0930-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270107T093000
 DTEND;TZID=America/New_York:20270107T113000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -383,7 +335,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270107-1200-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270107T120000
 DTEND;TZID=America/New_York:20270107T140000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -396,7 +348,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270107-1415-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270107T141500
 DTEND;TZID=America/New_York:20270107T161500
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -409,7 +361,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270108-0930-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270108T093000
 DTEND;TZID=America/New_York:20270108T113000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -421,7 +373,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270108-1200-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270108T120000
 DTEND;TZID=America/New_York:20270108T140000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -434,7 +386,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270108-1415-snp@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270108T141500
 DTEND;TZID=America/New_York:20270108T153000
 SUMMARY:Stick & Puck · Bowie Ice Arena
@@ -446,7 +398,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270108-1545-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270108T154500
 DTEND;TZID=America/New_York:20270108T173000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -459,7 +411,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270109-0630-freestyle@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270109T063000
 DTEND;TZID=America/New_York:20270109T073000
 SUMMARY:Freestyle · Bowie Ice Arena
@@ -471,7 +423,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270109-0730-freestyle@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270109T073000
 DTEND;TZID=America/New_York:20270109T083000
 SUMMARY:Freestyle · Bowie Ice Arena
@@ -483,7 +435,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270109-1300-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T144500
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -496,7 +448,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270110-1400-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270110T140000
 DTEND;TZID=America/New_York:20270110T154500
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -509,7 +461,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270111-0930-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270111T093000
 DTEND;TZID=America/New_York:20270111T113000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -522,7 +474,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270111-1200-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270111T120000
 DTEND;TZID=America/New_York:20270111T140000
 SUMMARY:Public Skate · Bowie Ice Arena
@@ -535,7 +487,7 @@ URL:https://www.cityofbowie.org/DocumentCenter/View/24205
 END:VEVENT
 BEGIN:VEVENT
 UID:bowie-20270111-1415-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20270111T141500
 DTEND;TZID=America/New_York:20270111T161500
 SUMMARY:Public Skate · Bowie Ice Arena

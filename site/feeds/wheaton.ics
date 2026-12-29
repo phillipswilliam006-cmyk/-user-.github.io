@@ -8,22 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:wheaton-20261228-1130-skate@rinkradar
-DTSTAMP:20261229T020704Z
-DTSTART;TZID=America/New_York:20261228T113000
-DTEND;TZID=America/New_York:20261228T124500
-SUMMARY:Public Skate · Wheaton Ice Arena
-LOCATION:Wheaton Ice Arena\, 11717 Orebaugh Ave\, Wheaton\, MD
-DESCRIPTION:Frozen Family Fun. Confirm with the rink before you go. https:
- //montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedules-fees/ 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedul
- es-fees/
-END:VEVENT
-BEGIN:VEVENT
 UID:wheaton-20261229-1130-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261229T113000
 DTEND;TZID=America/New_York:20261229T124500
 SUMMARY:Public Skate · Wheaton Ice Arena
@@ -37,7 +23,7 @@ URL:https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedul
 END:VEVENT
 BEGIN:VEVENT
 UID:wheaton-20261231-1200-skate@rinkradar
-DTSTAMP:20261229T020704Z
+DTSTAMP:20261229T074112Z
 DTSTART;TZID=America/New_York:20261231T120000
 DTEND;TZID=America/New_York:20261231T140000
 SUMMARY:Public Skate · Wheaton Ice Arena
