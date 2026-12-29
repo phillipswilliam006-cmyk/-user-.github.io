@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:norfolk-ice-arena-w214826017-20261229-1300-skate@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/New_York:20261229T130000
 DTEND;TZID=America/New_York:20261229T145000
 SUMMARY:Public Skate · Norfolk Ice Arena
@@ -19,7 +19,7 @@ DESCRIPTION:Public skate. Confirm with the rink before you go. Found on Ri
 END:VEVENT
 BEGIN:VEVENT
 UID:norfolk-ice-arena-w214826017-20261230-1300-skate@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/New_York:20261230T130000
 DTEND;TZID=America/New_York:20261230T145000
 SUMMARY:Public Skate · Norfolk Ice Arena
@@ -29,7 +29,7 @@ DESCRIPTION:Public skate. Confirm with the rink before you go. Found on Ri
 END:VEVENT
 BEGIN:VEVENT
 UID:norfolk-ice-arena-w214826017-20261231-1300-skate@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/New_York:20261231T130000
 DTEND;TZID=America/New_York:20261231T145000
 SUMMARY:Public Skate · Norfolk Ice Arena
@@ -39,7 +39,7 @@ DESCRIPTION:Public skate. Confirm with the rink before you go. Found on Ri
 END:VEVENT
 BEGIN:VEVENT
 UID:norfolk-ice-arena-w214826017-20270101-1300-skate@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/New_York:20270101T130000
 DTEND;TZID=America/New_York:20270101T145000
 SUMMARY:Public Skate · Norfolk Ice Arena
@@ -49,7 +49,7 @@ DESCRIPTION:Public skate. Confirm with the rink before you go. Found on Ri
 END:VEVENT
 BEGIN:VEVENT
 UID:norfolk-ice-arena-w214826017-20270102-1900-skate@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/New_York:20270102T190000
 DTEND;TZID=America/New_York:20270102T205000
 SUMMARY:Public Skate · Norfolk Ice Arena
@@ -59,7 +59,7 @@ DESCRIPTION:Public Skate. Confirm with the rink before you go. Found on Ri
 END:VEVENT
 BEGIN:VEVENT
 UID:norfolk-ice-arena-w214826017-20270103-1100-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T120000
 SUMMARY:Freestyle · Norfolk Ice Arena
@@ -69,7 +69,7 @@ DESCRIPTION:Freestyle. Confirm with the rink before you go. Found on Rink
 END:VEVENT
 BEGIN:VEVENT
 UID:norfolk-ice-arena-w214826017-20270103-1200-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/New_York:20270103T120000
 DTEND;TZID=America/New_York:20270103T125000
 SUMMARY:Freestyle · Norfolk Ice Arena
@@ -79,7 +79,7 @@ DESCRIPTION:Freestyle/Bridge. Confirm with the rink before you go. Found o
 END:VEVENT
 BEGIN:VEVENT
 UID:norfolk-ice-arena-w214826017-20270103-1300-skate@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/New_York:20270103T130000
 DTEND;TZID=America/New_York:20270103T145000
 SUMMARY:Public Skate · Norfolk Ice Arena
@@ -89,7 +89,7 @@ DESCRIPTION:Public Skate. Confirm with the rink before you go. Found on Ri
 END:VEVENT
 BEGIN:VEVENT
 UID:norfolk-ice-arena-w214826017-20270109-1900-skate@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T205000
 SUMMARY:Public Skate · Norfolk Ice Arena
@@ -99,7 +99,7 @@ DESCRIPTION:Public Skate. Confirm with the rink before you go. Found on Ri
 END:VEVENT
 BEGIN:VEVENT
 UID:norfolk-ice-arena-w214826017-20270110-1100-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/New_York:20270110T110000
 DTEND;TZID=America/New_York:20270110T115000
 SUMMARY:Freestyle · Norfolk Ice Arena
@@ -109,7 +109,7 @@ DESCRIPTION:Freestyle/Bridge. Confirm with the rink before you go. Found o
 END:VEVENT
 BEGIN:VEVENT
 UID:norfolk-ice-arena-w214826017-20270110-1200-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/New_York:20270110T120000
 DTEND;TZID=America/New_York:20270110T125000
 SUMMARY:Freestyle · Norfolk Ice Arena
@@ -119,7 +119,7 @@ DESCRIPTION:Freestyle/Bridge. Confirm with the rink before you go. Found o
 END:VEVENT
 BEGIN:VEVENT
 UID:norfolk-ice-arena-w214826017-20270110-1300-skate@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/New_York:20270110T130000
 DTEND;TZID=America/New_York:20270110T145000
 SUMMARY:Public Skate · Norfolk Ice Arena

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20261229-1230-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20261229T123000
 DTEND;TZID=America/Los_Angeles:20261229T133000
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -23,7 +23,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20261230-0700-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20261230T070000
 DTEND;TZID=America/Los_Angeles:20261230T073000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -37,7 +37,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20261230-0730-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20261230T073000
 DTEND;TZID=America/Los_Angeles:20261230T080000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -51,7 +51,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20261230-0800-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20261230T080000
 DTEND;TZID=America/Los_Angeles:20261230T083000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -65,7 +65,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20261230-0830-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20261230T083000
 DTEND;TZID=America/Los_Angeles:20261230T090000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -78,7 +78,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20261230-1230-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20261230T123000
 DTEND;TZID=America/Los_Angeles:20261230T133000
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -92,7 +92,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20261231-1330-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20261231T133000
 DTEND;TZID=America/Los_Angeles:20261231T143000
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -106,7 +106,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20261231-1645-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20261231T164500
 DTEND;TZID=America/Los_Angeles:20261231T174500
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -120,7 +120,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270101-1130-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270101T113000
 DTEND;TZID=America/Los_Angeles:20270101T123000
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -134,7 +134,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270101-1445-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270101T144500
 DTEND;TZID=America/Los_Angeles:20270101T154500
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -148,7 +148,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270101-1745-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270101T174500
 DTEND;TZID=America/Los_Angeles:20270101T184500
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -162,7 +162,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270102-0645-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270102T064500
 DTEND;TZID=America/Los_Angeles:20270102T071500
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -176,7 +176,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270102-0715-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270102T071500
 DTEND;TZID=America/Los_Angeles:20270102T074500
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -190,7 +190,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270102-0745-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270102T074500
 DTEND;TZID=America/Los_Angeles:20270102T081500
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -204,7 +204,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270102-0815-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270102T081500
 DTEND;TZID=America/Los_Angeles:20270102T084500
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -218,7 +218,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270102-0845-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270102T084500
 DTEND;TZID=America/Los_Angeles:20270102T091500
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -232,7 +232,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270102-0915-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270102T091500
 DTEND;TZID=America/Los_Angeles:20270102T094500
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -246,7 +246,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270102-0945-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270102T094500
 DTEND;TZID=America/Los_Angeles:20270102T101500
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -260,7 +260,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270102-1030-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270102T103000
 DTEND;TZID=America/Los_Angeles:20270102T113000
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -274,7 +274,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270102-1345-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270102T134500
 DTEND;TZID=America/Los_Angeles:20270102T144500
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -288,7 +288,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270102-1700-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270102T170000
 DTEND;TZID=America/Los_Angeles:20270102T180000
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -302,7 +302,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270103-1045-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270103T104500
 DTEND;TZID=America/Los_Angeles:20270103T114500
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -316,7 +316,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270103-1345-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270103T134500
 DTEND;TZID=America/Los_Angeles:20270103T144500
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -330,7 +330,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270104-1230-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270104T123000
 DTEND;TZID=America/Los_Angeles:20270104T133000
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -344,7 +344,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270104-1345-pickup@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270104T134500
 DTEND;TZID=America/Los_Angeles:20270104T151500
 SUMMARY:Pickup Hockey · Bremerton Ice Center
@@ -358,7 +358,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270104-1530-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270104T153000
 DTEND;TZID=America/Los_Angeles:20270104T160000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -372,7 +372,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270104-1600-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270104T160000
 DTEND;TZID=America/Los_Angeles:20270104T163000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -386,7 +386,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270104-1630-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270104T163000
 DTEND;TZID=America/Los_Angeles:20270104T170000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -400,7 +400,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270104-1700-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270104T170000
 DTEND;TZID=America/Los_Angeles:20270104T173000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -414,7 +414,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270105-1315-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270105T131500
 DTEND;TZID=America/Los_Angeles:20270105T141500
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -428,7 +428,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270105-1430-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270105T143000
 DTEND;TZID=America/Los_Angeles:20270105T150000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -442,7 +442,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270105-1500-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270105T150000
 DTEND;TZID=America/Los_Angeles:20270105T153000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -456,7 +456,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270105-1530-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270105T153000
 DTEND;TZID=America/Los_Angeles:20270105T160000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -470,7 +470,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270105-1600-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270105T160000
 DTEND;TZID=America/Los_Angeles:20270105T163000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -484,7 +484,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270105-1630-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270105T163000
 DTEND;TZID=America/Los_Angeles:20270105T170000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -498,7 +498,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270105-1700-freestyle@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270105T170000
 DTEND;TZID=America/Los_Angeles:20270105T173000
 SUMMARY:Freestyle · Bremerton Ice Center
@@ -512,7 +512,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270106-1230-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270106T123000
 DTEND;TZID=America/Los_Angeles:20270106T133000
 SUMMARY:Stick & Puck · Bremerton Ice Center
@@ -526,7 +526,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/bremertonice/calen
 END:VEVENT
 BEGIN:VEVENT
 UID:bremerton-ice-center-r5321281-20270109-1245-snp@rinkradar
-DTSTAMP:20261229T074112Z
+DTSTAMP:20261229T131923Z
 DTSTART;TZID=America/Los_Angeles:20270109T124500
 DTEND;TZID=America/Los_Angeles:20270109T134500
 SUMMARY:Stick & Puck · Bremerton Ice Center
