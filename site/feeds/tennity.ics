@@ -8,19 +8,4 @@ X-WR-CALNAME:Tennity Ice Skating Pavilion (Syracuse University) · Rink Rad
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-UID:tennity-20261229-1200-skate@rinkradar
-DTSTAMP:20261230T012218Z
-DTSTART;TZID=America/New_York:20261229T120000
-DTEND;TZID=America/New_York:20261229T180000
-SUMMARY:Public Skate · Tennity Ice Skating Pavilion (Syracuse University)
-LOCATION:Tennity Ice Skating Pavilion (Syracuse University)\, 511 Skytop R
- d\, Syracuse\, NY
-DESCRIPTION:SU/ESF community: Studio Rink Open Skate · Free for SU/ESF stu
- dents with valid I.D.\; $8 for other eligi. Confirm with the rink before 
- you go. https://experience.syracuse.edu/bewell/tennity-ice-skating-pavili
- on/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-R
- adar/
-URL:https://experience.syracuse.edu/bewell/tennity-ice-skating-pavilion/
-END:VEVENT
 END:VCALENDAR

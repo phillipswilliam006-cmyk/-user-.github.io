@@ -8,36 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:haymarket-20261229-1530-skate@rinkradar
-DTSTAMP:20261230T012218Z
-DTSTART;TZID=America/New_York:20261229T153000
-DTEND;TZID=America/New_York:20261229T165000
-SUMMARY:Public Skate · Haymarket Iceplex
-LOCATION:Haymarket Iceplex\, Haymarket\, VA
-DESCRIPTION:Daily Public Skate Session · Admission $10\; skate rental $4. 
- Confirm with the rink before you go. https://www.haymarketiceplex.com/pag
- e/show/8615506-public-skate-schedule Found on Rink Radar: https://phillip
- swilliam006-cmyk.github.io/Rink-Radar/
-URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
- le
-END:VEVENT
-BEGIN:VEVENT
-UID:haymarket-20261229-1630-skate@rinkradar
-DTSTAMP:20261230T012218Z
-DTSTART;TZID=America/New_York:20261229T163000
-DTEND;TZID=America/New_York:20261229T180000
-SUMMARY:Public Skate · Haymarket Iceplex
-LOCATION:Haymarket Iceplex\, Haymarket\, VA
-DESCRIPTION:Daily Public Skate Session · Admission $10\; skate rental $4. 
- Confirm with the rink before you go. https://www.haymarketiceplex.com/pag
- e/show/8615506-public-skate-schedule Found on Rink Radar: https://phillip
- swilliam006-cmyk.github.io/Rink-Radar/
-URL:https://www.haymarketiceplex.com/page/show/8615506-public-skate-schedu
- le
-END:VEVENT
-BEGIN:VEVENT
 UID:haymarket-20261231-0900-skate@rinkradar
-DTSTAMP:20261230T012218Z
+DTSTAMP:20261230T072909Z
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T113000
 SUMMARY:Public Skate · Haymarket Iceplex
