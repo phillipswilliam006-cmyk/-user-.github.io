@@ -7,4 +7,18 @@ X-WR-CALNAME:Wheaton Ice Arena · Rink Radar
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:wheaton-20261231-1200-skate@rinkradar
+DTSTAMP:20261230T233441Z
+DTSTART;TZID=America/New_York:20261231T120000
+DTEND;TZID=America/New_York:20261231T140000
+SUMMARY:Public Skate · Wheaton Ice Arena
+LOCATION:Wheaton Ice Arena\, 11717 Orebaugh Ave\, Wheaton\, MD
+DESCRIPTION:New Year's Eve Skate and Celebrate. Confirm with the rink befo
+ re you go. https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena
+ /schedules-fees/ Found on Rink Radar: https://phillipswilliam006-cmyk.git
+ hub.io/Rink-Radar/
+URL:https://montgomeryparks.org/parks-and-trails/wheaton-ice-arena/schedul
+ es-fees/
+END:VEVENT
 END:VCALENDAR

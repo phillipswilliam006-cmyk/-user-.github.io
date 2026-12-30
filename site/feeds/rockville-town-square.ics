@@ -8,9 +8,9 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:rockville-town-square-20261230-1200-skate@rinkradar
-DTSTAMP:20261230T131648Z
-DTSTART;TZID=America/New_York:20261230T120000
+UID:rockville-town-square-20261230-1000-skate@rinkradar
+DTSTAMP:20261230T233441Z
+DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
@@ -21,21 +21,21 @@ DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:rockville-town-square-20261231-1200-skate@rinkradar
-DTSTAMP:20261230T131648Z
-DTSTART;TZID=America/New_York:20261231T120000
-DTEND;TZID=America/New_York:20261231T220000
+UID:rockville-town-square-20261231-1000-skate@rinkradar
+DTSTAMP:20261230T233441Z
+DTSTART;TZID=America/New_York:20261231T100000
+DTEND;TZID=America/New_York:20261231T210000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
-DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
-  and over). Confirm with the rink before you go. https://www.rockvilleice
- skating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.
- io/Rink-Radar/
+DESCRIPTION:Public skating (New Year's Eve hours) · $13 walk-up\; $12 onli
+ ne (13 and over). Confirm with the rink before you go. https://www.rockvi
+ lleiceskating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.g
+ ithub.io/Rink-Radar/
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270101-1000-skate@rinkradar
-DTSTAMP:20261230T131648Z
+DTSTAMP:20261230T233441Z
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T230000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -48,145 +48,146 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270102-1000-skate@rinkradar
-DTSTAMP:20261230T131648Z
+DTSTAMP:20261230T233441Z
 DTSTART;TZID=America/New_York:20270102T100000
 DTEND;TZID=America/New_York:20270102T230000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
-DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
-  and over). Confirm with the rink before you go. https://www.rockvilleice
- skating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.
- io/Rink-Radar/
+DESCRIPTION:Public skating · $13 walk-up\; $12 online (13 and over). Confi
+ rm with the rink before you go. https://www.rockvilleiceskating.com/ Foun
+ d on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270103-1000-skate@rinkradar
-DTSTAMP:20261230T131648Z
+DTSTAMP:20261230T233441Z
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
-DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
-  and over). Confirm with the rink before you go. https://www.rockvilleice
- skating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.
- io/Rink-Radar/
+DESCRIPTION:Public skating · $13 walk-up\; $12 online (13 and over). Confi
+ rm with the rink before you go. https://www.rockvilleiceskating.com/ Foun
+ d on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270104-1200-skate@rinkradar
-DTSTAMP:20261230T131648Z
+DTSTAMP:20261230T233441Z
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
-DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
-  and over). Confirm with the rink before you go. https://www.rockvilleice
- skating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.
- io/Rink-Radar/
+DESCRIPTION:Public skating · $13 walk-up\; $12 online (13 and over). Confi
+ rm with the rink before you go. https://www.rockvilleiceskating.com/ Foun
+ d on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270105-1200-skate@rinkradar
-DTSTAMP:20261230T131648Z
+DTSTAMP:20261230T233441Z
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
-DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
-  and over). Confirm with the rink before you go. https://www.rockvilleice
- skating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.
- io/Rink-Radar/
+DESCRIPTION:Public skating · $13 walk-up\; $12 online (13 and over). Confi
+ rm with the rink before you go. https://www.rockvilleiceskating.com/ Foun
+ d on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270106-1200-skate@rinkradar
-DTSTAMP:20261230T131648Z
+DTSTAMP:20261230T233441Z
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
-DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
-  and over). Confirm with the rink before you go. https://www.rockvilleice
- skating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.
- io/Rink-Radar/
+DESCRIPTION:Public skating · $13 walk-up\; $12 online (13 and over). Confi
+ rm with the rink before you go. https://www.rockvilleiceskating.com/ Foun
+ d on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270107-1200-skate@rinkradar
-DTSTAMP:20261230T131648Z
+DTSTAMP:20261230T233441Z
 DTSTART;TZID=America/New_York:20270107T120000
 DTEND;TZID=America/New_York:20270107T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
-DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
-  and over). Confirm with the rink before you go. https://www.rockvilleice
- skating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.
- io/Rink-Radar/
+DESCRIPTION:Public skating · $13 walk-up\; $12 online (13 and over). Confi
+ rm with the rink before you go. https://www.rockvilleiceskating.com/ Foun
+ d on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270108-1200-skate@rinkradar
-DTSTAMP:20261230T131648Z
+DTSTAMP:20261230T233441Z
 DTSTART;TZID=America/New_York:20270108T120000
 DTEND;TZID=America/New_York:20270108T230000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
-DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
-  and over). Confirm with the rink before you go. https://www.rockvilleice
- skating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.
- io/Rink-Radar/
+DESCRIPTION:Public skating · $13 walk-up\; $12 online (13 and over). Confi
+ rm with the rink before you go. https://www.rockvilleiceskating.com/ Foun
+ d on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270109-1000-skate@rinkradar
-DTSTAMP:20261230T131648Z
+DTSTAMP:20261230T233441Z
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T230000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
-DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
-  and over). Confirm with the rink before you go. https://www.rockvilleice
- skating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.
- io/Rink-Radar/
+DESCRIPTION:Public skating · $13 walk-up\; $12 online (13 and over). Confi
+ rm with the rink before you go. https://www.rockvilleiceskating.com/ Foun
+ d on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270110-1000-skate@rinkradar
-DTSTAMP:20261230T131648Z
+DTSTAMP:20261230T233441Z
 DTSTART;TZID=America/New_York:20270110T100000
 DTEND;TZID=America/New_York:20270110T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
-DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
-  and over). Confirm with the rink before you go. https://www.rockvilleice
- skating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.
- io/Rink-Radar/
+DESCRIPTION:Public skating · $13 walk-up\; $12 online (13 and over). Confi
+ rm with the rink before you go. https://www.rockvilleiceskating.com/ Foun
+ d on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270111-1200-skate@rinkradar
-DTSTAMP:20261230T131648Z
+DTSTAMP:20261230T233441Z
 DTSTART;TZID=America/New_York:20270111T120000
 DTEND;TZID=America/New_York:20270111T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
-DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
-  and over). Confirm with the rink before you go. https://www.rockvilleice
- skating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.
- io/Rink-Radar/
+DESCRIPTION:Public skating · $13 walk-up\; $12 online (13 and over). Confi
+ rm with the rink before you go. https://www.rockvilleiceskating.com/ Foun
+ d on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270112-1200-skate@rinkradar
-DTSTAMP:20261230T131648Z
+DTSTAMP:20261230T233441Z
 DTSTART;TZID=America/New_York:20270112T120000
 DTEND;TZID=America/New_York:20270112T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
 LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
-DESCRIPTION:Public skating (standard hours) · $13 walk-up\; $12 online (13
-  and over). Confirm with the rink before you go. https://www.rockvilleice
- skating.com/ Found on Rink Radar: https://phillipswilliam006-cmyk.github.
- io/Rink-Radar/
+DESCRIPTION:Public skating · $13 walk-up\; $12 online (13 and over). Confi
+ rm with the rink before you go. https://www.rockvilleiceskating.com/ Foun
+ d on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://www.rockvilleiceskating.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:rockville-town-square-20270113-1200-skate@rinkradar
+DTSTAMP:20261230T233441Z
+DTSTART;TZID=America/New_York:20270113T120000
+DTEND;TZID=America/New_York:20270113T220000
+SUMMARY:Public Skate · Rockville Town Square Ice Rink
+LOCATION:Rockville Town Square Ice Rink\, 131 Gibbs St\, Rockville\, MD
+DESCRIPTION:Public skating · $13 walk-up\; $12 online (13 and over). Confi
+ rm with the rink before you go. https://www.rockvilleiceskating.com/ Foun
+ d on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
 URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 END:VCALENDAR
