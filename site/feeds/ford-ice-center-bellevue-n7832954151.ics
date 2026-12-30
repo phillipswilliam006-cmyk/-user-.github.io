@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-0600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T060000
 DTEND;TZID=America/Chicago:20261230T080000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -21,7 +21,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-0600-pickup@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T060000
 DTEND;TZID=America/Chicago:20261230T080000
 SUMMARY:Pickup Hockey · Ford Ice Center Bellevue
@@ -34,7 +34,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-0600-pickup@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T060000
 DTEND;TZID=America/Chicago:20261230T074500
 SUMMARY:Pickup Hockey · Ford Ice Center Bellevue
@@ -47,7 +47,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-0630-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T063000
 DTEND;TZID=America/Chicago:20261230T073000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -59,7 +59,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-0815-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T081500
 DTEND;TZID=America/Chicago:20261230T111500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -71,7 +71,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-0930-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T093000
 DTEND;TZID=America/Chicago:20261230T103000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -84,7 +84,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1000-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T100000
 DTEND;TZID=America/Chicago:20261230T113000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -96,7 +96,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1030-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T103000
 DTEND;TZID=America/Chicago:20261230T123000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -109,7 +109,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1045-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T104500
 DTEND;TZID=America/Chicago:20261230T114500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -122,7 +122,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1200-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T120000
 DTEND;TZID=America/Chicago:20261230T133000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -135,7 +135,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1230-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T123000
 DTEND;TZID=America/Chicago:20261230T140000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -147,7 +147,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1245-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T124500
 DTEND;TZID=America/Chicago:20261230T144500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -159,7 +159,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1300-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T130000
 DTEND;TZID=America/Chicago:20261230T143000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -171,7 +171,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1345-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T134500
 DTEND;TZID=America/Chicago:20261230T141500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -184,7 +184,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1415-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T141500
 DTEND;TZID=America/Chicago:20261230T144500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -197,7 +197,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1445-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T144500
 DTEND;TZID=America/Chicago:20261230T151500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -210,7 +210,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1445-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T144500
 DTEND;TZID=America/Chicago:20261230T154500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -222,7 +222,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1500-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T150000
 DTEND;TZID=America/Chicago:20261230T170000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -235,7 +235,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1530-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T153000
 DTEND;TZID=America/Chicago:20261230T170000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -247,7 +247,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1530-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T153000
 DTEND;TZID=America/Chicago:20261230T160000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -260,7 +260,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1600-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T160000
 DTEND;TZID=America/Chicago:20261230T173000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -272,7 +272,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T160000
 DTEND;TZID=America/Chicago:20261230T163000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -285,7 +285,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1615-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T161500
 DTEND;TZID=America/Chicago:20261230T171500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -298,7 +298,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1630-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T163000
 DTEND;TZID=America/Chicago:20261230T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -311,7 +311,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1730-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T173000
 DTEND;TZID=America/Chicago:20261230T183000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -324,7 +324,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1730-pickup@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T173000
 DTEND;TZID=America/Chicago:20261230T190000
 SUMMARY:Pickup Hockey · Ford Ice Center Bellevue
@@ -337,7 +337,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1745-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T174500
 DTEND;TZID=America/Chicago:20261230T184500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -349,7 +349,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1900-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T190000
 DTEND;TZID=America/Chicago:20261230T203000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -361,7 +361,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1915-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T191500
 DTEND;TZID=America/Chicago:20261230T201500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -373,7 +373,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-1930-pickup@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T193000
 DTEND;TZID=America/Chicago:20261230T210000
 SUMMARY:Pickup Hockey · Ford Ice Center Bellevue
@@ -386,7 +386,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261230-2000-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261230T200000
 DTEND;TZID=America/Chicago:20261230T210000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -399,7 +399,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-0815-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T081500
 DTEND;TZID=America/Chicago:20261231T101500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -411,7 +411,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-0845-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T084500
 DTEND;TZID=America/Chicago:20261231T094500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -424,7 +424,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1000-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T100000
 DTEND;TZID=America/Chicago:20261231T113000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -436,7 +436,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1000-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T100000
 DTEND;TZID=America/Chicago:20261231T110000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -449,7 +449,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1030-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T103000
 DTEND;TZID=America/Chicago:20261231T123000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -462,7 +462,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1145-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T114500
 DTEND;TZID=America/Chicago:20261231T124500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -474,7 +474,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1230-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T123000
 DTEND;TZID=America/Chicago:20261231T140000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -486,7 +486,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1230-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T123000
 DTEND;TZID=America/Chicago:20261231T130000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -499,7 +499,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1300-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T130000
 DTEND;TZID=America/Chicago:20261231T143000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -511,7 +511,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1300-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T130000
 DTEND;TZID=America/Chicago:20261231T133000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -524,7 +524,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1330-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T133000
 DTEND;TZID=America/Chicago:20261231T140000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -537,7 +537,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1400-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T140000
 DTEND;TZID=America/Chicago:20261231T143000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -550,7 +550,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1430-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T143000
 DTEND;TZID=America/Chicago:20261231T163000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -563,7 +563,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1445-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T144500
 DTEND;TZID=America/Chicago:20261231T151500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -576,7 +576,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1515-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T151500
 DTEND;TZID=America/Chicago:20261231T164500
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -588,7 +588,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1515-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T151500
 DTEND;TZID=America/Chicago:20261231T154500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -601,7 +601,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1530-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T153000
 DTEND;TZID=America/Chicago:20261231T170000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -613,7 +613,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1530-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T153000
 DTEND;TZID=America/Chicago:20261231T163000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -626,7 +626,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1545-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T154500
 DTEND;TZID=America/Chicago:20261231T161500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -639,7 +639,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1615-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T161500
 DTEND;TZID=America/Chicago:20261231T164500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -652,7 +652,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1700-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T170000
 DTEND;TZID=America/Chicago:20261231T180000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -665,7 +665,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1815-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T181500
 DTEND;TZID=America/Chicago:20261231T191500
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -678,7 +678,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-1930-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T193000
 DTEND;TZID=America/Chicago:20261231T203000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -691,7 +691,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20261231-2045-pickup@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20261231T204500
 DTEND;TZID=America/Chicago:20261231T221500
 SUMMARY:Pickup Hockey · Ford Ice Center Bellevue
@@ -704,7 +704,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270101-1200-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270101T120000
 DTEND;TZID=America/Chicago:20270101T130000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -717,7 +717,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270101-1330-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270101T133000
 DTEND;TZID=America/Chicago:20270101T143000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -730,7 +730,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270101-1500-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270101T150000
 DTEND;TZID=America/Chicago:20270101T160000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -743,7 +743,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270101-1615-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270101T161500
 DTEND;TZID=America/Chicago:20270101T171500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -756,7 +756,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270101-1730-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270101T173000
 DTEND;TZID=America/Chicago:20270101T183000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -769,7 +769,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270101-1900-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270101T190000
 DTEND;TZID=America/Chicago:20270101T200000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -782,7 +782,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270101-2015-pickup@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270101T201500
 DTEND;TZID=America/Chicago:20270101T214500
 SUMMARY:Pickup Hockey · Ford Ice Center Bellevue
@@ -795,7 +795,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270102-0600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270102T060000
 DTEND;TZID=America/Chicago:20270102T093000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -808,7 +808,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270102-0715-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270102T071500
 DTEND;TZID=America/Chicago:20270102T084500
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -820,7 +820,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270102-0900-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270102T090000
 DTEND;TZID=America/Chicago:20270102T093000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -833,7 +833,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270102-0930-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270102T093000
 DTEND;TZID=America/Chicago:20270102T100000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -846,7 +846,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270102-1000-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270102T100000
 DTEND;TZID=America/Chicago:20270102T103000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -859,7 +859,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270102-1030-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270102T103000
 DTEND;TZID=America/Chicago:20270102T110000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -872,7 +872,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270102-1100-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270102T110000
 DTEND;TZID=America/Chicago:20270102T130000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -885,7 +885,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270102-1100-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270102T110000
 DTEND;TZID=America/Chicago:20270102T113000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -898,7 +898,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270102-1430-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270102T143000
 DTEND;TZID=America/Chicago:20270102T170000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -911,7 +911,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270102-1815-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270102T181500
 DTEND;TZID=America/Chicago:20270102T194500
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -924,7 +924,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270102-2000-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270102T200000
 DTEND;TZID=America/Chicago:20270102T213000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -937,7 +937,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270103-1245-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270103T124500
 DTEND;TZID=America/Chicago:20270103T134500
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -950,7 +950,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270103-1400-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270103T140000
 DTEND;TZID=America/Chicago:20270103T143000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -963,7 +963,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270103-1430-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270103T143000
 DTEND;TZID=America/Chicago:20270103T150000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -976,7 +976,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270103-1500-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270103T150000
 DTEND;TZID=America/Chicago:20270103T153000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -989,7 +989,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270103-1530-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270103T153000
 DTEND;TZID=America/Chicago:20270103T160000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1002,7 +1002,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270103-1615-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270103T161500
 DTEND;TZID=America/Chicago:20270103T164500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1015,7 +1015,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270103-1645-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270103T164500
 DTEND;TZID=America/Chicago:20270103T171500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1028,7 +1028,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270103-1715-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270103T171500
 DTEND;TZID=America/Chicago:20270103T174500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1041,7 +1041,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270103-1745-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270103T174500
 DTEND;TZID=America/Chicago:20270103T181500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1054,7 +1054,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-0600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T060000
 DTEND;TZID=America/Chicago:20270104T080000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1067,7 +1067,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-0815-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T081500
 DTEND;TZID=America/Chicago:20270104T111500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1080,7 +1080,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-0815-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T081500
 DTEND;TZID=America/Chicago:20270104T091500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -1092,7 +1092,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-0930-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T093000
 DTEND;TZID=America/Chicago:20270104T103000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -1105,7 +1105,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1015-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T101500
 DTEND;TZID=America/Chicago:20270104T124500
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -1118,7 +1118,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1045-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T104500
 DTEND;TZID=America/Chicago:20270104T114500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -1130,7 +1130,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1230-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T123000
 DTEND;TZID=America/Chicago:20270104T143000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1143,7 +1143,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1230-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T123000
 DTEND;TZID=America/Chicago:20270104T130000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1156,7 +1156,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1300-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T130000
 DTEND;TZID=America/Chicago:20270104T133000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1169,7 +1169,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1315-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T131500
 DTEND;TZID=America/Chicago:20270104T141500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1182,7 +1182,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1330-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T133000
 DTEND;TZID=America/Chicago:20270104T140000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1195,7 +1195,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1400-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T140000
 DTEND;TZID=America/Chicago:20270104T143000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1208,7 +1208,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1430-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T143000
 DTEND;TZID=America/Chicago:20270104T153000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1221,7 +1221,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1430-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T143000
 DTEND;TZID=America/Chicago:20270104T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1234,7 +1234,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1445-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T144500
 DTEND;TZID=America/Chicago:20270104T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1247,7 +1247,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1445-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T144500
 DTEND;TZID=America/Chicago:20270104T151500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1260,7 +1260,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1515-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T151500
 DTEND;TZID=America/Chicago:20270104T154500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1273,7 +1273,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1545-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T154500
 DTEND;TZID=America/Chicago:20270104T164500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1286,7 +1286,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1545-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T154500
 DTEND;TZID=America/Chicago:20270104T161500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1299,7 +1299,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1615-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T161500
 DTEND;TZID=America/Chicago:20270104T164500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1312,7 +1312,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1815-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T181500
 DTEND;TZID=America/Chicago:20270104T191500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1325,7 +1325,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1830-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T183000
 DTEND;TZID=America/Chicago:20270104T193000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1338,7 +1338,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1930-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T193000
 DTEND;TZID=America/Chicago:20270104T203000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1351,7 +1351,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-1945-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T194500
 DTEND;TZID=America/Chicago:20270104T204500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1364,7 +1364,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270104-2045-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270104T204500
 DTEND;TZID=America/Chicago:20270104T214500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1377,7 +1377,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-0600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T060000
 DTEND;TZID=America/Chicago:20270105T080000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1390,7 +1390,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-0600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T060000
 DTEND;TZID=America/Chicago:20270105T090000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1403,7 +1403,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-0815-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T081500
 DTEND;TZID=America/Chicago:20270105T100000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1416,7 +1416,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-0915-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T091500
 DTEND;TZID=America/Chicago:20270105T121500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1429,7 +1429,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1015-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T101500
 DTEND;TZID=America/Chicago:20270105T124500
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -1442,7 +1442,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1130-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T113000
 DTEND;TZID=America/Chicago:20270105T133000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1455,7 +1455,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1230-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T123000
 DTEND;TZID=America/Chicago:20270105T130000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1468,7 +1468,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1300-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T130000
 DTEND;TZID=America/Chicago:20270105T133000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1481,7 +1481,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1330-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T133000
 DTEND;TZID=America/Chicago:20270105T140000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1494,7 +1494,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1345-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T134500
 DTEND;TZID=America/Chicago:20270105T144500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1507,7 +1507,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1400-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T140000
 DTEND;TZID=America/Chicago:20270105T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1520,7 +1520,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1400-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T140000
 DTEND;TZID=America/Chicago:20270105T143000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1533,7 +1533,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1445-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T144500
 DTEND;TZID=America/Chicago:20270105T151500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1546,7 +1546,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1515-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T151500
 DTEND;TZID=America/Chicago:20270105T154500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1559,7 +1559,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1545-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T154500
 DTEND;TZID=America/Chicago:20270105T161500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1572,7 +1572,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T160000
 DTEND;TZID=America/Chicago:20270105T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1585,7 +1585,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1615-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T161500
 DTEND;TZID=America/Chicago:20270105T164500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1598,7 +1598,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1645-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T164500
 DTEND;TZID=America/Chicago:20270105T171500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1611,7 +1611,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1730-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T173000
 DTEND;TZID=America/Chicago:20270105T183000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -1624,7 +1624,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1830-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T183000
 DTEND;TZID=America/Chicago:20270105T193000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1637,7 +1637,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-1945-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T194500
 DTEND;TZID=America/Chicago:20270105T204500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1650,7 +1650,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-2000-pickup@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T200000
 DTEND;TZID=America/Chicago:20270105T213000
 SUMMARY:Pickup Hockey · Ford Ice Center Bellevue
@@ -1663,7 +1663,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270105-2045-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270105T204500
 DTEND;TZID=America/Chicago:20270105T214500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1676,7 +1676,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-0600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T060000
 DTEND;TZID=America/Chicago:20270106T080000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1689,7 +1689,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-0600-pickup@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T060000
 DTEND;TZID=America/Chicago:20270106T080000
 SUMMARY:Pickup Hockey · Ford Ice Center Bellevue
@@ -1702,7 +1702,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-0815-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T081500
 DTEND;TZID=America/Chicago:20270106T100000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1715,7 +1715,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-0930-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T093000
 DTEND;TZID=America/Chicago:20270106T103000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -1728,7 +1728,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1015-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T101500
 DTEND;TZID=America/Chicago:20270106T124500
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -1741,7 +1741,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1045-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T104500
 DTEND;TZID=America/Chicago:20270106T114500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -1754,7 +1754,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1130-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T113000
 DTEND;TZID=America/Chicago:20270106T131500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1767,7 +1767,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1245-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T124500
 DTEND;TZID=America/Chicago:20270106T131500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1780,7 +1780,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1315-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T131500
 DTEND;TZID=America/Chicago:20270106T134500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1793,7 +1793,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1330-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T133000
 DTEND;TZID=America/Chicago:20270106T163000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1806,7 +1806,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1345-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T134500
 DTEND;TZID=America/Chicago:20270106T144500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1819,7 +1819,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1400-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T140000
 DTEND;TZID=America/Chicago:20270106T143000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1832,7 +1832,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1430-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T143000
 DTEND;TZID=America/Chicago:20270106T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1845,7 +1845,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1430-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T143000
 DTEND;TZID=America/Chicago:20270106T150000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1858,7 +1858,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1500-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T150000
 DTEND;TZID=America/Chicago:20270106T170000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -1871,7 +1871,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1515-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T151500
 DTEND;TZID=America/Chicago:20270106T154500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1884,7 +1884,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1545-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T154500
 DTEND;TZID=America/Chicago:20270106T161500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1897,7 +1897,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T160000
 DTEND;TZID=America/Chicago:20270106T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1910,7 +1910,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1615-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T161500
 DTEND;TZID=America/Chicago:20270106T164500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1923,7 +1923,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1645-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T164500
 DTEND;TZID=America/Chicago:20270106T171500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1936,7 +1936,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-1900-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T190000
 DTEND;TZID=America/Chicago:20270106T200000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1949,7 +1949,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270106-2015-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270106T201500
 DTEND;TZID=America/Chicago:20270106T211500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1962,7 +1962,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-0600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T060000
 DTEND;TZID=America/Chicago:20270107T080000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1975,7 +1975,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-0600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T060000
 DTEND;TZID=America/Chicago:20270107T090000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -1988,7 +1988,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-0815-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T081500
 DTEND;TZID=America/Chicago:20270107T101500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2001,7 +2001,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-0915-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T091500
 DTEND;TZID=America/Chicago:20270107T121500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2014,7 +2014,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-0930-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T093000
 DTEND;TZID=America/Chicago:20270107T103000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2027,7 +2027,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1015-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T101500
 DTEND;TZID=America/Chicago:20270107T124500
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -2040,7 +2040,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1030-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T103000
 DTEND;TZID=America/Chicago:20270107T123000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2053,7 +2053,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1045-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T104500
 DTEND;TZID=America/Chicago:20270107T114500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2066,7 +2066,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1230-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T123000
 DTEND;TZID=America/Chicago:20270107T130000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2079,7 +2079,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1245-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T124500
 DTEND;TZID=America/Chicago:20270107T141500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2092,7 +2092,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1300-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T130000
 DTEND;TZID=America/Chicago:20270107T133000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2105,7 +2105,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1330-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T133000
 DTEND;TZID=America/Chicago:20270107T140000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2118,7 +2118,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1345-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T134500
 DTEND;TZID=America/Chicago:20270107T144500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2131,7 +2131,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1400-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T140000
 DTEND;TZID=America/Chicago:20270107T143000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2144,7 +2144,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1430-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T143000
 DTEND;TZID=America/Chicago:20270107T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2157,7 +2157,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1445-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T144500
 DTEND;TZID=America/Chicago:20270107T151500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2170,7 +2170,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1515-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T151500
 DTEND;TZID=America/Chicago:20270107T154500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2183,7 +2183,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1545-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T154500
 DTEND;TZID=America/Chicago:20270107T161500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2196,7 +2196,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T160000
 DTEND;TZID=America/Chicago:20270107T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2209,7 +2209,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1615-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T161500
 DTEND;TZID=America/Chicago:20270107T164500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2222,7 +2222,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1830-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T183000
 DTEND;TZID=America/Chicago:20270107T193000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2235,7 +2235,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1845-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T184500
 DTEND;TZID=America/Chicago:20270107T194500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2248,7 +2248,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-1945-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T194500
 DTEND;TZID=America/Chicago:20270107T204500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2261,7 +2261,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-2045-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T204500
 DTEND;TZID=America/Chicago:20270107T214500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2274,7 +2274,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270107-2100-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270107T210000
 DTEND;TZID=America/Chicago:20270107T220000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2287,7 +2287,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270108-0645-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270108T064500
 DTEND;TZID=America/Chicago:20270108T071500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2300,7 +2300,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270108-0715-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270108T071500
 DTEND;TZID=America/Chicago:20270108T074500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2313,7 +2313,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270108-0745-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270108T074500
 DTEND;TZID=America/Chicago:20270108T081500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2326,7 +2326,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270108-0815-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270108T081500
 DTEND;TZID=America/Chicago:20270108T084500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2339,7 +2339,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270108-0930-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270108T093000
 DTEND;TZID=America/Chicago:20270108T103000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2351,7 +2351,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270108-1015-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270108T101500
 DTEND;TZID=America/Chicago:20270108T124500
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -2364,7 +2364,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270108-1045-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270108T104500
 DTEND;TZID=America/Chicago:20270108T114500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2377,7 +2377,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270108-1315-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270108T131500
 DTEND;TZID=America/Chicago:20270108T141500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2389,7 +2389,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270108-1515-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270108T151500
 DTEND;TZID=America/Chicago:20270108T171500
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -2402,7 +2402,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270108-1930-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270108T193000
 DTEND;TZID=America/Chicago:20270108T211500
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -2415,7 +2415,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270109-0500-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270109T050000
 DTEND;TZID=America/Chicago:20270109T053000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2428,7 +2428,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270109-0530-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270109T053000
 DTEND;TZID=America/Chicago:20270109T060000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2441,7 +2441,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270109-0600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270109T060000
 DTEND;TZID=America/Chicago:20270109T093000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2454,7 +2454,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270109-1000-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270109T100000
 DTEND;TZID=America/Chicago:20270109T113000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -2466,7 +2466,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270109-1100-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270109T110000
 DTEND;TZID=America/Chicago:20270109T130000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -2479,7 +2479,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270109-1200-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270109T120000
 DTEND;TZID=America/Chicago:20270109T133000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -2491,7 +2491,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270109-1230-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270109T123000
 DTEND;TZID=America/Chicago:20270109T133000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2503,7 +2503,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270109-1510-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270109T151000
 DTEND;TZID=America/Chicago:20270109T171000
 SUMMARY:Public Skate · Ford Ice Center Bellevue
@@ -2516,7 +2516,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270110-1515-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270110T151500
 DTEND;TZID=America/Chicago:20270110T154500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2529,7 +2529,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270110-1730-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270110T173000
 DTEND;TZID=America/Chicago:20270110T180000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2542,7 +2542,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270110-1800-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270110T180000
 DTEND;TZID=America/Chicago:20270110T183000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2555,7 +2555,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-0600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T060000
 DTEND;TZID=America/Chicago:20270111T080000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2568,7 +2568,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-0645-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T064500
 DTEND;TZID=America/Chicago:20270111T071500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2581,7 +2581,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-0715-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T071500
 DTEND;TZID=America/Chicago:20270111T074500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2594,7 +2594,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-0745-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T074500
 DTEND;TZID=America/Chicago:20270111T081500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2607,7 +2607,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-0815-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T081500
 DTEND;TZID=America/Chicago:20270111T111500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2620,7 +2620,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-0815-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T081500
 DTEND;TZID=America/Chicago:20270111T091500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2632,7 +2632,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-0815-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T081500
 DTEND;TZID=America/Chicago:20270111T084500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2645,7 +2645,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-0900-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T090000
 DTEND;TZID=America/Chicago:20270111T100000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2658,7 +2658,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-0930-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T093000
 DTEND;TZID=America/Chicago:20270111T103000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2671,7 +2671,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1045-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T104500
 DTEND;TZID=America/Chicago:20270111T114500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2683,7 +2683,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1230-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T123000
 DTEND;TZID=America/Chicago:20270111T143000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2696,7 +2696,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1230-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T123000
 DTEND;TZID=America/Chicago:20270111T130000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2709,7 +2709,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1300-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T130000
 DTEND;TZID=America/Chicago:20270111T133000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2722,7 +2722,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1315-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T131500
 DTEND;TZID=America/Chicago:20270111T141500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2735,7 +2735,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1330-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T133000
 DTEND;TZID=America/Chicago:20270111T140000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2748,7 +2748,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1400-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T140000
 DTEND;TZID=America/Chicago:20270111T143000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2761,7 +2761,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1430-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T143000
 DTEND;TZID=America/Chicago:20270111T153000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2774,7 +2774,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1430-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T143000
 DTEND;TZID=America/Chicago:20270111T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2787,7 +2787,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1445-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T144500
 DTEND;TZID=America/Chicago:20270111T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2800,7 +2800,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1445-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T144500
 DTEND;TZID=America/Chicago:20270111T151500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2813,7 +2813,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1515-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T151500
 DTEND;TZID=America/Chicago:20270111T154500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2826,7 +2826,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1545-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T154500
 DTEND;TZID=America/Chicago:20270111T164500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2839,7 +2839,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1545-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T154500
 DTEND;TZID=America/Chicago:20270111T161500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2852,7 +2852,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1615-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T161500
 DTEND;TZID=America/Chicago:20270111T164500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2865,7 +2865,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1815-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T181500
 DTEND;TZID=America/Chicago:20270111T191500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2878,7 +2878,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1830-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T183000
 DTEND;TZID=America/Chicago:20270111T193000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2891,7 +2891,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1930-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T193000
 DTEND;TZID=America/Chicago:20270111T203000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2904,7 +2904,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1945-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T194500
 DTEND;TZID=America/Chicago:20270111T204500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2917,7 +2917,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-1945-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T194500
 DTEND;TZID=America/Chicago:20270111T204500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2930,7 +2930,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270111-2045-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270111T204500
 DTEND;TZID=America/Chicago:20270111T214500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2943,7 +2943,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-0600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T060000
 DTEND;TZID=America/Chicago:20270112T080000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2956,7 +2956,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-0600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T060000
 DTEND;TZID=America/Chicago:20270112T090000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2969,7 +2969,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-0815-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T081500
 DTEND;TZID=America/Chicago:20270112T100000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -2982,7 +2982,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-0900-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T090000
 DTEND;TZID=America/Chicago:20270112T100000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -2995,7 +2995,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-0915-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T091500
 DTEND;TZID=America/Chicago:20270112T121500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3008,7 +3008,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1130-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T113000
 DTEND;TZID=America/Chicago:20270112T133000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3021,7 +3021,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1230-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T123000
 DTEND;TZID=America/Chicago:20270112T130000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3034,7 +3034,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1300-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T130000
 DTEND;TZID=America/Chicago:20270112T133000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3047,7 +3047,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1330-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T133000
 DTEND;TZID=America/Chicago:20270112T140000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3060,7 +3060,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1345-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T134500
 DTEND;TZID=America/Chicago:20270112T144500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3073,7 +3073,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1400-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T140000
 DTEND;TZID=America/Chicago:20270112T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3086,7 +3086,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1400-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T140000
 DTEND;TZID=America/Chicago:20270112T143000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3099,7 +3099,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1445-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T144500
 DTEND;TZID=America/Chicago:20270112T151500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3112,7 +3112,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1515-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T151500
 DTEND;TZID=America/Chicago:20270112T154500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3125,7 +3125,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1545-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T154500
 DTEND;TZID=America/Chicago:20270112T161500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3138,7 +3138,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1600-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T160000
 DTEND;TZID=America/Chicago:20270112T170000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3151,7 +3151,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1615-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T161500
 DTEND;TZID=America/Chicago:20270112T164500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3164,7 +3164,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1645-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T164500
 DTEND;TZID=America/Chicago:20270112T171500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3177,7 +3177,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1730-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T173000
 DTEND;TZID=America/Chicago:20270112T183000
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -3190,7 +3190,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1830-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T183000
 DTEND;TZID=America/Chicago:20270112T193000
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3203,7 +3203,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1845-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T184500
 DTEND;TZID=America/Chicago:20270112T194500
 SUMMARY:Stick & Puck · Ford Ice Center Bellevue
@@ -3216,7 +3216,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-1945-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T194500
 DTEND;TZID=America/Chicago:20270112T204500
 SUMMARY:Freestyle · Ford Ice Center Bellevue
@@ -3229,7 +3229,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-2000-pickup@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T200000
 DTEND;TZID=America/Chicago:20270112T213000
 SUMMARY:Pickup Hockey · Ford Ice Center Bellevue
@@ -3242,7 +3242,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/predators/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ford-ice-center-bellevue-n7832954151-20270112-2045-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/Chicago:20270112T204500
 DTEND;TZID=America/Chicago:20270112T214500
 SUMMARY:Freestyle · Ford Ice Center Bellevue

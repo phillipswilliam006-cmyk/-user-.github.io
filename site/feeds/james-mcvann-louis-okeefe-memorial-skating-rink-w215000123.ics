@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20261230-07
  00-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20261230T070000
 DTEND;TZID=America/New_York:20261230T095000
 SUMMARY:Freestyle · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -22,7 +22,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20261230-10
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T114500
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -34,7 +34,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20261231-10
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20261231T100000
 DTEND;TZID=America/New_York:20261231T114500
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -46,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20261231-13
  00-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20261231T130000
 DTEND;TZID=America/New_York:20261231T145000
 SUMMARY:Stick & Puck · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -58,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270101-07
  00-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T085000
 SUMMARY:Freestyle · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -70,7 +70,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270101-07
  00-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270101T070000
 DTEND;TZID=America/New_York:20270101T095000
 SUMMARY:Freestyle · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -82,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270101-10
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T114500
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -94,7 +94,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270101-20
  15-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270101T201500
 DTEND;TZID=America/New_York:20270101T213000
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -106,7 +106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270102-14
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270102T140000
 DTEND;TZID=America/New_York:20270102T155000
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -118,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270103-14
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270103T140000
 DTEND;TZID=America/New_York:20270103T155000
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -130,7 +130,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270104-07
  00-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270104T070000
 DTEND;TZID=America/New_York:20270104T095000
 SUMMARY:Freestyle · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -142,7 +142,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270104-10
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270104T100000
 DTEND;TZID=America/New_York:20270104T114500
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -154,7 +154,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270105-07
  00-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270105T070000
 DTEND;TZID=America/New_York:20270105T095000
 SUMMARY:Freestyle · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -166,7 +166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270105-10
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T114500
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -178,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270105-12
  00-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T135000
 SUMMARY:Stick & Puck · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -190,7 +190,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270106-07
  00-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270106T070000
 DTEND;TZID=America/New_York:20270106T095000
 SUMMARY:Freestyle · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -202,7 +202,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270106-10
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270106T100000
 DTEND;TZID=America/New_York:20270106T114500
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -214,7 +214,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270107-10
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T114500
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -226,7 +226,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270108-07
  00-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270108T070000
 DTEND;TZID=America/New_York:20270108T085000
 SUMMARY:Freestyle · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -238,7 +238,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270108-10
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270108T100000
 DTEND;TZID=America/New_York:20270108T114500
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -250,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270108-20
  15-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270108T201500
 DTEND;TZID=America/New_York:20270108T213000
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -262,7 +262,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270109-14
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270109T140000
 DTEND;TZID=America/New_York:20270109T155000
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -274,7 +274,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270110-14
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270110T140000
 DTEND;TZID=America/New_York:20270110T155000
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -286,7 +286,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270111-07
  00-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270111T070000
 DTEND;TZID=America/New_York:20270111T095000
 SUMMARY:Freestyle · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -298,7 +298,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270111-10
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270111T100000
 DTEND;TZID=America/New_York:20270111T114500
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -310,7 +310,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270112-07
  00-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270112T070000
 DTEND;TZID=America/New_York:20270112T095000
 SUMMARY:Freestyle · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -322,7 +322,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270112-10
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270112T100000
 DTEND;TZID=America/New_York:20270112T114500
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -334,7 +334,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270112-12
  00-snp@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270112T120000
 DTEND;TZID=America/New_York:20270112T135000
 SUMMARY:Stick & Puck · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -346,7 +346,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270113-07
  00-freestyle@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270113T070000
 DTEND;TZID=America/New_York:20270113T095000
 SUMMARY:Freestyle · James McVann-Louis O’Keefe Memorial Skating Rink
@@ -358,7 +358,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:james-mcvann-louis-okeefe-memorial-skating-rink-w215000123-20270113-10
  00-skate@rinkradar
-DTSTAMP:20261230T072909Z
+DTSTAMP:20261230T131648Z
 DTSTART;TZID=America/New_York:20270113T100000
 DTEND;TZID=America/New_York:20270113T114500
 SUMMARY:Public Skate · James McVann-Louis O’Keefe Memorial Skating Rink
