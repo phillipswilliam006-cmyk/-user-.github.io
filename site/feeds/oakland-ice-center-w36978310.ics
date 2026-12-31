@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0530-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T053000
 DTEND;TZID=America/Los_Angeles:20261231T063000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -21,7 +21,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T054500
 DTEND;TZID=America/Los_Angeles:20261231T064500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -33,7 +33,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T060000
 DTEND;TZID=America/Los_Angeles:20261231T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -46,7 +46,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T063000
 DTEND;TZID=America/Los_Angeles:20261231T073000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -58,7 +58,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T064500
 DTEND;TZID=America/Los_Angeles:20261231T074500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -70,7 +70,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T070000
 DTEND;TZID=America/Los_Angeles:20261231T080000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -83,7 +83,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T073000
 DTEND;TZID=America/Los_Angeles:20261231T083000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -95,7 +95,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0745-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T074500
 DTEND;TZID=America/Los_Angeles:20261231T084500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -107,7 +107,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0815-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T081500
 DTEND;TZID=America/Los_Angeles:20261231T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -120,7 +120,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0830-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T083000
 DTEND;TZID=America/Los_Angeles:20261231T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -132,7 +132,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0900-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T090000
 DTEND;TZID=America/Los_Angeles:20261231T103000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -145,7 +145,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0900-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T090000
 DTEND;TZID=America/Los_Angeles:20261231T100000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -157,7 +157,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-0930-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T093000
 DTEND;TZID=America/Los_Angeles:20261231T110000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -170,7 +170,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-1000-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T100000
 DTEND;TZID=America/Los_Angeles:20261231T110000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -182,7 +182,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-1100-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T110000
 DTEND;TZID=America/Los_Angeles:20261231T130000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -194,7 +194,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-1115-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T111500
 DTEND;TZID=America/Los_Angeles:20261231T124500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -207,7 +207,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-1115-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T111500
 DTEND;TZID=America/Los_Angeles:20261231T121500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -219,7 +219,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-1115-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T111500
 DTEND;TZID=America/Los_Angeles:20261231T131500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -231,7 +231,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-1200-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T120000
 DTEND;TZID=America/Los_Angeles:20261231T133000
 SUMMARY:Pickup Hockey · Oakland Ice Center
@@ -244,7 +244,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-1230-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T123000
 DTEND;TZID=America/Los_Angeles:20261231T133000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -256,7 +256,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-1300-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T130000
 DTEND;TZID=America/Los_Angeles:20261231T143000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -269,7 +269,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-1315-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T131500
 DTEND;TZID=America/Los_Angeles:20261231T141500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -281,20 +281,20 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-1330-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T133000
 DTEND;TZID=America/Los_Angeles:20261231T150000
 SUMMARY:Public Skate · Oakland Ice Center
 LOCATION:Oakland Ice Center\, 519
-DESCRIPTION:SJ - Public Skate General Admission. Confirm with the rink bef
- ore you go. https://apps.daysmartrecreation.com/dash/x/#/online/sharks/ca
- lendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
- k-Radar/
+DESCRIPTION:OIC - Public Skate Admission December 2026. Confirm with the r
+ ink before you go. https://apps.daysmartrecreation.com/dash/x/#/online/sh
+ arks/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github
+ .io/Rink-Radar/
 URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20261231-1515-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20261231T151500
 DTEND;TZID=America/Los_Angeles:20261231T164500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -307,7 +307,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T060000
 DTEND;TZID=America/Los_Angeles:20270101T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -320,7 +320,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-0600-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T060000
 DTEND;TZID=America/Los_Angeles:20270101T073000
 SUMMARY:Pickup Hockey · Oakland Ice Center
@@ -333,7 +333,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-0700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T070000
 DTEND;TZID=America/Los_Angeles:20270101T080000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -346,7 +346,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-0815-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T081500
 DTEND;TZID=America/Los_Angeles:20270101T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -359,7 +359,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-0930-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T093000
 DTEND;TZID=America/Los_Angeles:20270101T110000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -372,7 +372,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1030-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T103000
 DTEND;TZID=America/Los_Angeles:20270101T120000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -385,7 +385,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1045-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T104500
 DTEND;TZID=America/Los_Angeles:20270101T121500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -398,7 +398,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1100-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T110000
 DTEND;TZID=America/Los_Angeles:20270101T120000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -410,7 +410,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1115-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T111500
 DTEND;TZID=America/Los_Angeles:20270101T124500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -423,7 +423,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1200-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T120000
 DTEND;TZID=America/Los_Angeles:20270101T133000
 SUMMARY:Pickup Hockey · Oakland Ice Center
@@ -436,7 +436,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1200-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T120000
 DTEND;TZID=America/Los_Angeles:20270101T130000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -448,7 +448,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1215-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T121500
 DTEND;TZID=America/Los_Angeles:20270101T134500
 SUMMARY:Pickup Hockey · Oakland Ice Center
@@ -461,7 +461,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1215-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T121500
 DTEND;TZID=America/Los_Angeles:20270101T134500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -474,7 +474,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1215-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T121500
 DTEND;TZID=America/Los_Angeles:20270101T131500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -486,7 +486,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1245-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T124500
 DTEND;TZID=America/Los_Angeles:20270101T141500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -499,7 +499,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1300-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T130000
 DTEND;TZID=America/Los_Angeles:20270101T143000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -512,7 +512,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1315-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T131500
 DTEND;TZID=America/Los_Angeles:20270101T141500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -524,7 +524,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1330-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T133000
 DTEND;TZID=America/Los_Angeles:20270101T143000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -536,7 +536,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1400-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T140000
 DTEND;TZID=America/Los_Angeles:20270101T150000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -549,7 +549,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1400-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T140000
 DTEND;TZID=America/Los_Angeles:20270101T153000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -562,7 +562,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1430-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T143000
 DTEND;TZID=America/Los_Angeles:20270101T153000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -574,7 +574,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1430-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T143000
 DTEND;TZID=America/Los_Angeles:20270101T160000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -587,7 +587,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1445-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T144500
 DTEND;TZID=America/Los_Angeles:20270101T161500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -600,7 +600,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1500-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T150000
 DTEND;TZID=America/Los_Angeles:20270101T160000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -613,7 +613,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T154500
 DTEND;TZID=America/Los_Angeles:20270101T164500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -625,7 +625,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1600-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T160000
 DTEND;TZID=America/Los_Angeles:20270101T173000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -638,7 +638,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1630-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T163000
 DTEND;TZID=America/Los_Angeles:20270101T180000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -651,7 +651,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T170000
 DTEND;TZID=America/Los_Angeles:20270101T180000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -663,7 +663,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-1815-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T181500
 DTEND;TZID=America/Los_Angeles:20270101T194500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -676,7 +676,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270101-2000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270101T200000
 DTEND;TZID=America/Los_Angeles:20270101T213000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -689,7 +689,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-0530-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T053000
 DTEND;TZID=America/Los_Angeles:20270102T063000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -701,7 +701,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T060000
 DTEND;TZID=America/Los_Angeles:20270102T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -714,7 +714,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-0630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T063000
 DTEND;TZID=America/Los_Angeles:20270102T073000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -726,7 +726,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-0700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T070000
 DTEND;TZID=America/Los_Angeles:20270102T080000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -739,7 +739,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-0745-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T074500
 DTEND;TZID=America/Los_Angeles:20270102T084500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -751,7 +751,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-0815-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T081500
 DTEND;TZID=America/Los_Angeles:20270102T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -764,7 +764,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-0845-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T084500
 DTEND;TZID=America/Los_Angeles:20270102T094500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -776,7 +776,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-0900-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T090000
 DTEND;TZID=America/Los_Angeles:20270102T103000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -789,7 +789,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-0930-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T093000
 DTEND;TZID=America/Los_Angeles:20270102T110000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -802,7 +802,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-0945-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T094500
 DTEND;TZID=America/Los_Angeles:20270102T104500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -814,7 +814,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1045-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T104500
 DTEND;TZID=America/Los_Angeles:20270102T121500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -827,7 +827,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1115-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T111500
 DTEND;TZID=America/Los_Angeles:20270102T124500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -840,7 +840,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1215-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T121500
 DTEND;TZID=America/Los_Angeles:20270102T131500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -852,7 +852,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1245-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T124500
 DTEND;TZID=America/Los_Angeles:20270102T141500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -865,7 +865,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1300-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T130000
 DTEND;TZID=America/Los_Angeles:20270102T143000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -878,7 +878,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1315-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T131500
 DTEND;TZID=America/Los_Angeles:20270102T144500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -891,7 +891,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1430-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T143000
 DTEND;TZID=America/Los_Angeles:20270102T160000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -904,7 +904,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1445-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T144500
 DTEND;TZID=America/Los_Angeles:20270102T161500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -917,7 +917,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1500-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T150000
 DTEND;TZID=America/Los_Angeles:20270102T163000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -930,7 +930,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1630-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T163000
 DTEND;TZID=America/Los_Angeles:20270102T180000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -943,7 +943,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1700-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T170000
 DTEND;TZID=America/Los_Angeles:20270102T183000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -956,7 +956,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1815-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T181500
 DTEND;TZID=America/Los_Angeles:20270102T194500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -969,7 +969,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-1845-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T184500
 DTEND;TZID=America/Los_Angeles:20270102T201500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -982,7 +982,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-2000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T200000
 DTEND;TZID=America/Los_Angeles:20270102T213000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -995,7 +995,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-2015-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T201500
 DTEND;TZID=America/Los_Angeles:20270102T214500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1008,7 +1008,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-2030-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T203000
 DTEND;TZID=America/Los_Angeles:20270102T220000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1021,7 +1021,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270102-2200-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270102T220000
 DTEND;TZID=America/Los_Angeles:20270102T233000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1034,7 +1034,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-0545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T054500
 DTEND;TZID=America/Los_Angeles:20270103T064500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1046,7 +1046,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T060000
 DTEND;TZID=America/Los_Angeles:20270103T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1058,7 +1058,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-0645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T064500
 DTEND;TZID=America/Los_Angeles:20270103T074500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1070,7 +1070,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-0800-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T080000
 DTEND;TZID=America/Los_Angeles:20270103T090000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1082,7 +1082,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-0900-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T090000
 DTEND;TZID=America/Los_Angeles:20270103T103000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1095,7 +1095,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-0930-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T093000
 DTEND;TZID=America/Los_Angeles:20270103T110000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1108,7 +1108,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1045-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T104500
 DTEND;TZID=America/Los_Angeles:20270103T121500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1121,7 +1121,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1115-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T111500
 DTEND;TZID=America/Los_Angeles:20270103T124500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1134,7 +1134,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1215-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T121500
 DTEND;TZID=America/Los_Angeles:20270103T134500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1147,7 +1147,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1245-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T124500
 DTEND;TZID=America/Los_Angeles:20270103T141500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1160,7 +1160,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1300-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T130000
 DTEND;TZID=America/Los_Angeles:20270103T143000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1173,7 +1173,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1400-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T140000
 DTEND;TZID=America/Los_Angeles:20270103T153000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1186,7 +1186,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1430-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T143000
 DTEND;TZID=America/Los_Angeles:20270103T160000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1199,7 +1199,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1445-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T144500
 DTEND;TZID=America/Los_Angeles:20270103T161500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1212,7 +1212,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1600-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T160000
 DTEND;TZID=America/Los_Angeles:20270103T173000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1225,7 +1225,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1630-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T163000
 DTEND;TZID=America/Los_Angeles:20270103T180000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1238,7 +1238,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1745-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T174500
 DTEND;TZID=America/Los_Angeles:20270103T191500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1251,7 +1251,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1815-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T181500
 DTEND;TZID=America/Los_Angeles:20270103T194500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1264,7 +1264,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-1930-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T193000
 DTEND;TZID=America/Los_Angeles:20270103T210000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1277,7 +1277,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-2000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T200000
 DTEND;TZID=America/Los_Angeles:20270103T213000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1290,7 +1290,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-2015-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T201500
 DTEND;TZID=America/Los_Angeles:20270103T214500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1303,7 +1303,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270103-2200-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270103T220000
 DTEND;TZID=America/Los_Angeles:20270103T233000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1316,7 +1316,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0530-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T053000
 DTEND;TZID=America/Los_Angeles:20270104T063000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1328,7 +1328,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T054500
 DTEND;TZID=America/Los_Angeles:20270104T064500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1340,7 +1340,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T060000
 DTEND;TZID=America/Los_Angeles:20270104T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1353,7 +1353,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T063000
 DTEND;TZID=America/Los_Angeles:20270104T073000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1365,7 +1365,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T064500
 DTEND;TZID=America/Los_Angeles:20270104T074500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1377,7 +1377,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T070000
 DTEND;TZID=America/Los_Angeles:20270104T080000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1390,7 +1390,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T073000
 DTEND;TZID=America/Los_Angeles:20270104T083000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1403,7 +1403,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0745-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T074500
 DTEND;TZID=America/Los_Angeles:20270104T084500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1415,7 +1415,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0815-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T081500
 DTEND;TZID=America/Los_Angeles:20270104T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1428,7 +1428,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0830-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T083000
 DTEND;TZID=America/Los_Angeles:20270104T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1440,7 +1440,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0845-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T084500
 DTEND;TZID=America/Los_Angeles:20270104T094500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1452,7 +1452,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0900-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T090000
 DTEND;TZID=America/Los_Angeles:20270104T100000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1464,7 +1464,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0915-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T091500
 DTEND;TZID=America/Los_Angeles:20270104T101500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1477,7 +1477,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0930-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T093000
 DTEND;TZID=America/Los_Angeles:20270104T110000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1490,7 +1490,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-0945-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T094500
 DTEND;TZID=America/Los_Angeles:20270104T104500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1502,7 +1502,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1030-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T103000
 DTEND;TZID=America/Los_Angeles:20270104T123000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1515,7 +1515,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1100-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T110000
 DTEND;TZID=America/Los_Angeles:20270104T120000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1527,7 +1527,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1115-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T111500
 DTEND;TZID=America/Los_Angeles:20270104T124500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1540,7 +1540,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1215-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T121500
 DTEND;TZID=America/Los_Angeles:20270104T134500
 SUMMARY:Pickup Hockey · Oakland Ice Center
@@ -1553,7 +1553,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1230-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T123000
 DTEND;TZID=America/Los_Angeles:20270104T133000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1565,7 +1565,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1245-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T124500
 DTEND;TZID=America/Los_Angeles:20270104T144500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1578,7 +1578,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1315-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T131500
 DTEND;TZID=America/Los_Angeles:20270104T144500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1591,7 +1591,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1400-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T140000
 DTEND;TZID=America/Los_Angeles:20270104T150000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1604,7 +1604,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1500-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T150000
 DTEND;TZID=America/Los_Angeles:20270104T160000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1617,7 +1617,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1500-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T150000
 DTEND;TZID=America/Los_Angeles:20270104T170000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1630,7 +1630,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1500-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T150000
 DTEND;TZID=America/Los_Angeles:20270104T163000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1643,7 +1643,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1515-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T151500
 DTEND;TZID=America/Los_Angeles:20270104T161500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1655,7 +1655,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T154500
 DTEND;TZID=America/Los_Angeles:20270104T164500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1667,7 +1667,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T163000
 DTEND;TZID=America/Los_Angeles:20270104T173000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1679,7 +1679,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1700-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T170000
 DTEND;TZID=America/Los_Angeles:20270104T183000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1692,7 +1692,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270104-1730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270104T173000
 DTEND;TZID=America/Los_Angeles:20270104T183000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1704,7 +1704,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0530-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T053000
 DTEND;TZID=America/Los_Angeles:20270105T063000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1716,7 +1716,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T054500
 DTEND;TZID=America/Los_Angeles:20270105T064500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1728,7 +1728,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T060000
 DTEND;TZID=America/Los_Angeles:20270105T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1741,7 +1741,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T063000
 DTEND;TZID=America/Los_Angeles:20270105T073000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1753,7 +1753,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T064500
 DTEND;TZID=America/Los_Angeles:20270105T074500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1765,7 +1765,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T070000
 DTEND;TZID=America/Los_Angeles:20270105T080000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1778,7 +1778,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T073000
 DTEND;TZID=America/Los_Angeles:20270105T083000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1791,7 +1791,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0745-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T074500
 DTEND;TZID=America/Los_Angeles:20270105T084500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1803,7 +1803,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0815-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T081500
 DTEND;TZID=America/Los_Angeles:20270105T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1816,7 +1816,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0830-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T083000
 DTEND;TZID=America/Los_Angeles:20270105T093000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1828,7 +1828,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0845-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T084500
 DTEND;TZID=America/Los_Angeles:20270105T094500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1840,7 +1840,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0900-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T090000
 DTEND;TZID=America/Los_Angeles:20270105T100000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1852,7 +1852,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0915-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T091500
 DTEND;TZID=America/Los_Angeles:20270105T101500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1865,7 +1865,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-0945-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T094500
 DTEND;TZID=America/Los_Angeles:20270105T104500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1877,7 +1877,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T100000
 DTEND;TZID=America/Los_Angeles:20270105T113000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1889,7 +1889,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1015-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T101500
 DTEND;TZID=America/Los_Angeles:20270105T111500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1901,7 +1901,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1030-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T103000
 DTEND;TZID=America/Los_Angeles:20270105T123000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1914,7 +1914,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1045-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T104500
 DTEND;TZID=America/Los_Angeles:20270105T114500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1926,7 +1926,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1100-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T110000
 DTEND;TZID=America/Los_Angeles:20270105T120000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1938,7 +1938,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1130-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T113000
 DTEND;TZID=America/Los_Angeles:20270105T123000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1950,7 +1950,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1145-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T114500
 DTEND;TZID=America/Los_Angeles:20270105T134500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -1963,7 +1963,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1200-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T120000
 DTEND;TZID=America/Los_Angeles:20270105T130000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1975,7 +1975,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1230-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T123000
 DTEND;TZID=America/Los_Angeles:20270105T133000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -1987,7 +1987,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1245-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T124500
 DTEND;TZID=America/Los_Angeles:20270105T144500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2000,7 +2000,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1330-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T133000
 DTEND;TZID=America/Los_Angeles:20270105T163000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2013,7 +2013,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1330-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T133000
 DTEND;TZID=America/Los_Angeles:20270105T143000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2025,7 +2025,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1400-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T140000
 DTEND;TZID=America/Los_Angeles:20270105T150000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2038,7 +2038,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1400-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T140000
 DTEND;TZID=America/Los_Angeles:20270105T160000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2051,7 +2051,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1430-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T143000
 DTEND;TZID=America/Los_Angeles:20270105T153000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2063,7 +2063,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1500-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T150000
 DTEND;TZID=America/Los_Angeles:20270105T160000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2076,7 +2076,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1500-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T150000
 DTEND;TZID=America/Los_Angeles:20270105T170000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2089,7 +2089,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1900-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T190000
 DTEND;TZID=America/Los_Angeles:20270105T210000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2102,7 +2102,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270105-1930-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270105T193000
 DTEND;TZID=America/Los_Angeles:20270105T203000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2115,7 +2115,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0530-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T053000
 DTEND;TZID=America/Los_Angeles:20270106T063000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2127,7 +2127,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T054500
 DTEND;TZID=America/Los_Angeles:20270106T064500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2139,7 +2139,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T060000
 DTEND;TZID=America/Los_Angeles:20270106T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2152,7 +2152,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0600-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T060000
 DTEND;TZID=America/Los_Angeles:20270106T073000
 SUMMARY:Pickup Hockey · Oakland Ice Center
@@ -2165,7 +2165,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T063000
 DTEND;TZID=America/Los_Angeles:20270106T073000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2177,7 +2177,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T064500
 DTEND;TZID=America/Los_Angeles:20270106T074500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2189,7 +2189,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T070000
 DTEND;TZID=America/Los_Angeles:20270106T080000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2202,7 +2202,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T073000
 DTEND;TZID=America/Los_Angeles:20270106T083000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2215,7 +2215,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0745-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T074500
 DTEND;TZID=America/Los_Angeles:20270106T084500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2227,7 +2227,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0815-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T081500
 DTEND;TZID=America/Los_Angeles:20270106T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2240,7 +2240,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0830-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T083000
 DTEND;TZID=America/Los_Angeles:20270106T093000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2252,7 +2252,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0845-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T084500
 DTEND;TZID=America/Los_Angeles:20270106T094500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2264,7 +2264,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0900-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T090000
 DTEND;TZID=America/Los_Angeles:20270106T100000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2276,7 +2276,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0915-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T091500
 DTEND;TZID=America/Los_Angeles:20270106T101500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2289,7 +2289,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-0945-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T094500
 DTEND;TZID=America/Los_Angeles:20270106T104500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2301,7 +2301,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T100000
 DTEND;TZID=America/Los_Angeles:20270106T113000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2313,7 +2313,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1030-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T103000
 DTEND;TZID=America/Los_Angeles:20270106T123000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2326,7 +2326,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1045-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T104500
 DTEND;TZID=America/Los_Angeles:20270106T114500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2338,7 +2338,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1145-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T114500
 DTEND;TZID=America/Los_Angeles:20270106T134500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2351,7 +2351,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1215-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T121500
 DTEND;TZID=America/Los_Angeles:20270106T134500
 SUMMARY:Pickup Hockey · Oakland Ice Center
@@ -2364,7 +2364,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1215-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T121500
 DTEND;TZID=America/Los_Angeles:20270106T134500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2377,7 +2377,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1245-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T124500
 DTEND;TZID=America/Los_Angeles:20270106T144500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2390,7 +2390,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1245-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T124500
 DTEND;TZID=America/Los_Angeles:20270106T134500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2402,7 +2402,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1345-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T134500
 DTEND;TZID=America/Los_Angeles:20270106T144500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2414,7 +2414,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1400-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T140000
 DTEND;TZID=America/Los_Angeles:20270106T150000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2427,7 +2427,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1400-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T140000
 DTEND;TZID=America/Los_Angeles:20270106T160000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2440,7 +2440,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1500-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T150000
 DTEND;TZID=America/Los_Angeles:20270106T160000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2453,7 +2453,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1500-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T150000
 DTEND;TZID=America/Los_Angeles:20270106T170000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2466,7 +2466,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T173000
 DTEND;TZID=America/Los_Angeles:20270106T183000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2479,7 +2479,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1845-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T184500
 DTEND;TZID=America/Los_Angeles:20270106T194500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2491,7 +2491,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270106-1930-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270106T193000
 DTEND;TZID=America/Los_Angeles:20270106T213000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2504,7 +2504,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0530-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T053000
 DTEND;TZID=America/Los_Angeles:20270107T063000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2516,7 +2516,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T054500
 DTEND;TZID=America/Los_Angeles:20270107T064500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2528,7 +2528,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T060000
 DTEND;TZID=America/Los_Angeles:20270107T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2541,7 +2541,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T063000
 DTEND;TZID=America/Los_Angeles:20270107T073000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2553,7 +2553,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T064500
 DTEND;TZID=America/Los_Angeles:20270107T074500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2565,7 +2565,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T070000
 DTEND;TZID=America/Los_Angeles:20270107T080000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2578,7 +2578,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T073000
 DTEND;TZID=America/Los_Angeles:20270107T083000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2591,7 +2591,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0745-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T074500
 DTEND;TZID=America/Los_Angeles:20270107T084500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2603,7 +2603,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0800-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T080000
 DTEND;TZID=America/Los_Angeles:20270107T090000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2615,7 +2615,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0815-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T081500
 DTEND;TZID=America/Los_Angeles:20270107T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2628,7 +2628,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0830-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T083000
 DTEND;TZID=America/Los_Angeles:20270107T093000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2640,7 +2640,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0900-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T090000
 DTEND;TZID=America/Los_Angeles:20270107T100000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2652,7 +2652,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0915-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T091500
 DTEND;TZID=America/Los_Angeles:20270107T101500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2665,7 +2665,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-0945-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T094500
 DTEND;TZID=America/Los_Angeles:20270107T104500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2677,7 +2677,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T100000
 DTEND;TZID=America/Los_Angeles:20270107T113000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2689,7 +2689,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1000-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T100000
 DTEND;TZID=America/Los_Angeles:20270107T110000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2701,7 +2701,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1030-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T103000
 DTEND;TZID=America/Los_Angeles:20270107T123000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2714,7 +2714,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1045-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T104500
 DTEND;TZID=America/Los_Angeles:20270107T114500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2726,7 +2726,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1115-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T111500
 DTEND;TZID=America/Los_Angeles:20270107T121500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2738,7 +2738,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1145-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T114500
 DTEND;TZID=America/Los_Angeles:20270107T134500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2751,7 +2751,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1200-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T120000
 DTEND;TZID=America/Los_Angeles:20270107T130000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2763,7 +2763,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1215-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T121500
 DTEND;TZID=America/Los_Angeles:20270107T131500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2775,7 +2775,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1245-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T124500
 DTEND;TZID=America/Los_Angeles:20270107T144500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2788,7 +2788,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1315-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T131500
 DTEND;TZID=America/Los_Angeles:20270107T141500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2800,7 +2800,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1330-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T133000
 DTEND;TZID=America/Los_Angeles:20270107T163000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2813,7 +2813,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1400-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T140000
 DTEND;TZID=America/Los_Angeles:20270107T150000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2826,7 +2826,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1400-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T140000
 DTEND;TZID=America/Los_Angeles:20270107T160000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2839,7 +2839,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1430-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T143000
 DTEND;TZID=America/Los_Angeles:20270107T153000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2851,7 +2851,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1500-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T150000
 DTEND;TZID=America/Los_Angeles:20270107T160000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2864,7 +2864,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1500-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T150000
 DTEND;TZID=America/Los_Angeles:20270107T170000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2877,7 +2877,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1930-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T193000
 DTEND;TZID=America/Los_Angeles:20270107T213000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2890,7 +2890,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270107-1945-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270107T194500
 DTEND;TZID=America/Los_Angeles:20270107T204500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -2903,7 +2903,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0530-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T053000
 DTEND;TZID=America/Los_Angeles:20270108T063000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2915,7 +2915,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T054500
 DTEND;TZID=America/Los_Angeles:20270108T064500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2927,7 +2927,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T060000
 DTEND;TZID=America/Los_Angeles:20270108T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2940,7 +2940,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0600-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T060000
 DTEND;TZID=America/Los_Angeles:20270108T073000
 SUMMARY:Pickup Hockey · Oakland Ice Center
@@ -2953,7 +2953,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T063000
 DTEND;TZID=America/Los_Angeles:20270108T073000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2965,7 +2965,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T064500
 DTEND;TZID=America/Los_Angeles:20270108T074500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2977,7 +2977,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T070000
 DTEND;TZID=America/Los_Angeles:20270108T080000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -2990,7 +2990,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T073000
 DTEND;TZID=America/Los_Angeles:20270108T083000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3002,7 +3002,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0745-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T074500
 DTEND;TZID=America/Los_Angeles:20270108T084500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3014,7 +3014,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0815-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T081500
 DTEND;TZID=America/Los_Angeles:20270108T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3027,7 +3027,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0830-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T083000
 DTEND;TZID=America/Los_Angeles:20270108T093000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3039,7 +3039,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0845-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T084500
 DTEND;TZID=America/Los_Angeles:20270108T094500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3051,7 +3051,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0900-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T090000
 DTEND;TZID=America/Los_Angeles:20270108T100000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3063,7 +3063,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0915-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T091500
 DTEND;TZID=America/Los_Angeles:20270108T101500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3076,7 +3076,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-0945-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T094500
 DTEND;TZID=America/Los_Angeles:20270108T104500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3088,7 +3088,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1030-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T103000
 DTEND;TZID=America/Los_Angeles:20270108T123000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3101,7 +3101,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1045-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T104500
 DTEND;TZID=America/Los_Angeles:20270108T114500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3113,7 +3113,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1100-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T110000
 DTEND;TZID=America/Los_Angeles:20270108T120000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3125,7 +3125,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1200-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T120000
 DTEND;TZID=America/Los_Angeles:20270108T130000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3137,7 +3137,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1215-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T121500
 DTEND;TZID=America/Los_Angeles:20270108T134500
 SUMMARY:Pickup Hockey · Oakland Ice Center
@@ -3150,7 +3150,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1215-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T121500
 DTEND;TZID=America/Los_Angeles:20270108T134500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3163,7 +3163,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1245-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T124500
 DTEND;TZID=America/Los_Angeles:20270108T144500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3176,7 +3176,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1330-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T133000
 DTEND;TZID=America/Los_Angeles:20270108T143000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3188,7 +3188,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1400-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T140000
 DTEND;TZID=America/Los_Angeles:20270108T150000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3201,7 +3201,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1400-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T140000
 DTEND;TZID=America/Los_Angeles:20270108T163000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3214,7 +3214,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1430-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T143000
 DTEND;TZID=America/Los_Angeles:20270108T153000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3226,7 +3226,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1500-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T150000
 DTEND;TZID=America/Los_Angeles:20270108T160000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3239,7 +3239,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1500-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T150000
 DTEND;TZID=America/Los_Angeles:20270108T170000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3252,7 +3252,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1530-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T153000
 DTEND;TZID=America/Los_Angeles:20270108T163000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3264,7 +3264,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1615-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T161500
 DTEND;TZID=America/Los_Angeles:20270108T171500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3276,7 +3276,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1715-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T171500
 DTEND;TZID=America/Los_Angeles:20270108T181500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3289,7 +3289,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T173000
 DTEND;TZID=America/Los_Angeles:20270108T183000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3301,7 +3301,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1900-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T190000
 DTEND;TZID=America/Los_Angeles:20270108T210000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3314,7 +3314,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-1915-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T191500
 DTEND;TZID=America/Los_Angeles:20270108T211500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3327,7 +3327,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270108-2115-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270108T211500
 DTEND;TZID=America/Los_Angeles:20270108T231500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3340,7 +3340,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-0530-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T053000
 DTEND;TZID=America/Los_Angeles:20270109T063000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3352,7 +3352,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-0545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T054500
 DTEND;TZID=America/Los_Angeles:20270109T064500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3364,7 +3364,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T060000
 DTEND;TZID=America/Los_Angeles:20270109T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3377,7 +3377,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-0630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T063000
 DTEND;TZID=America/Los_Angeles:20270109T073000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3389,7 +3389,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-0645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T064500
 DTEND;TZID=America/Los_Angeles:20270109T074500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3401,7 +3401,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-0700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T070000
 DTEND;TZID=America/Los_Angeles:20270109T080000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3414,7 +3414,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-0915-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T091500
 DTEND;TZID=America/Los_Angeles:20270109T101500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3426,7 +3426,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-1100-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T110000
 DTEND;TZID=America/Los_Angeles:20270109T120000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3439,7 +3439,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-1215-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T121500
 DTEND;TZID=America/Los_Angeles:20270109T141500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3452,7 +3452,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-1300-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T130000
 DTEND;TZID=America/Los_Angeles:20270109T150000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3465,7 +3465,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-1330-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T133000
 DTEND;TZID=America/Los_Angeles:20270109T153000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3478,7 +3478,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-1515-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T151500
 DTEND;TZID=America/Los_Angeles:20270109T171500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3491,7 +3491,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-1545-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T154500
 DTEND;TZID=America/Los_Angeles:20270109T174500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3504,7 +3504,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-1800-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T180000
 DTEND;TZID=America/Los_Angeles:20270109T200000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3517,7 +3517,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-1915-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T191500
 DTEND;TZID=America/Los_Angeles:20270109T211500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3530,7 +3530,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270109-2015-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270109T201500
 DTEND;TZID=America/Los_Angeles:20270109T221500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3543,7 +3543,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270110-0545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270110T054500
 DTEND;TZID=America/Los_Angeles:20270110T064500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3555,7 +3555,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270110-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270110T060000
 DTEND;TZID=America/Los_Angeles:20270110T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3568,7 +3568,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270110-0645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270110T064500
 DTEND;TZID=America/Los_Angeles:20270110T074500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3580,7 +3580,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270110-0800-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270110T080000
 DTEND;TZID=America/Los_Angeles:20270110T090000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3592,7 +3592,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270110-1100-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270110T110000
 DTEND;TZID=America/Los_Angeles:20270110T120000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3604,7 +3604,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270110-1300-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270110T130000
 DTEND;TZID=America/Los_Angeles:20270110T150000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3617,7 +3617,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270110-1315-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270110T131500
 DTEND;TZID=America/Los_Angeles:20270110T151500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3630,7 +3630,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270110-1400-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270110T140000
 DTEND;TZID=America/Los_Angeles:20270110T160000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3643,7 +3643,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270110-1515-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270110T151500
 DTEND;TZID=America/Los_Angeles:20270110T171500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3656,7 +3656,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270110-1545-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270110T154500
 DTEND;TZID=America/Los_Angeles:20270110T174500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3669,7 +3669,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270110-1800-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270110T180000
 DTEND;TZID=America/Los_Angeles:20270110T200000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3682,7 +3682,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0530-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T053000
 DTEND;TZID=America/Los_Angeles:20270111T063000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3694,7 +3694,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T054500
 DTEND;TZID=America/Los_Angeles:20270111T064500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3706,7 +3706,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T060000
 DTEND;TZID=America/Los_Angeles:20270111T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3719,7 +3719,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T063000
 DTEND;TZID=America/Los_Angeles:20270111T073000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3731,7 +3731,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T064500
 DTEND;TZID=America/Los_Angeles:20270111T074500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3743,7 +3743,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T070000
 DTEND;TZID=America/Los_Angeles:20270111T080000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3756,7 +3756,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T073000
 DTEND;TZID=America/Los_Angeles:20270111T083000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3768,7 +3768,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0745-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T074500
 DTEND;TZID=America/Los_Angeles:20270111T084500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3780,7 +3780,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0815-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T081500
 DTEND;TZID=America/Los_Angeles:20270111T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3793,7 +3793,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0830-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T083000
 DTEND;TZID=America/Los_Angeles:20270111T093000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3805,7 +3805,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0900-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T090000
 DTEND;TZID=America/Los_Angeles:20270111T100000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3817,7 +3817,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0915-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T091500
 DTEND;TZID=America/Los_Angeles:20270111T101500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3830,7 +3830,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-0945-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T094500
 DTEND;TZID=America/Los_Angeles:20270111T104500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3842,7 +3842,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1030-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T103000
 DTEND;TZID=America/Los_Angeles:20270111T123000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3855,7 +3855,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1045-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T104500
 DTEND;TZID=America/Los_Angeles:20270111T114500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3867,7 +3867,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1215-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T121500
 DTEND;TZID=America/Los_Angeles:20270111T134500
 SUMMARY:Pickup Hockey · Oakland Ice Center
@@ -3880,7 +3880,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1215-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T121500
 DTEND;TZID=America/Los_Angeles:20270111T134500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3893,7 +3893,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1245-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T124500
 DTEND;TZID=America/Los_Angeles:20270111T144500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3906,7 +3906,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1400-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T140000
 DTEND;TZID=America/Los_Angeles:20270111T150000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3919,7 +3919,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1400-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T140000
 DTEND;TZID=America/Los_Angeles:20270111T163000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3932,7 +3932,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1500-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T150000
 DTEND;TZID=America/Los_Angeles:20270111T160000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3945,7 +3945,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1500-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T150000
 DTEND;TZID=America/Los_Angeles:20270111T170000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -3958,7 +3958,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1515-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T151500
 DTEND;TZID=America/Los_Angeles:20270111T161500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3970,7 +3970,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T163000
 DTEND;TZID=America/Los_Angeles:20270111T173000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3982,7 +3982,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T164500
 DTEND;TZID=America/Los_Angeles:20270111T174500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -3994,7 +3994,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270111-1730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270111T173000
 DTEND;TZID=America/Los_Angeles:20270111T183000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4006,7 +4006,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0530-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T053000
 DTEND;TZID=America/Los_Angeles:20270112T063000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4018,7 +4018,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T054500
 DTEND;TZID=America/Los_Angeles:20270112T064500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4030,7 +4030,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T060000
 DTEND;TZID=America/Los_Angeles:20270112T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4043,7 +4043,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T063000
 DTEND;TZID=America/Los_Angeles:20270112T073000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4055,7 +4055,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T064500
 DTEND;TZID=America/Los_Angeles:20270112T074500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4067,7 +4067,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T070000
 DTEND;TZID=America/Los_Angeles:20270112T080000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4080,7 +4080,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T073000
 DTEND;TZID=America/Los_Angeles:20270112T083000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4093,7 +4093,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0745-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T074500
 DTEND;TZID=America/Los_Angeles:20270112T084500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4105,7 +4105,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0815-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T081500
 DTEND;TZID=America/Los_Angeles:20270112T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4118,7 +4118,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0830-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T083000
 DTEND;TZID=America/Los_Angeles:20270112T093000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4130,7 +4130,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0845-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T084500
 DTEND;TZID=America/Los_Angeles:20270112T094500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4142,7 +4142,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0900-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T090000
 DTEND;TZID=America/Los_Angeles:20270112T100000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4154,7 +4154,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0915-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T091500
 DTEND;TZID=America/Los_Angeles:20270112T101500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4167,7 +4167,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-0945-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T094500
 DTEND;TZID=America/Los_Angeles:20270112T104500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4179,7 +4179,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T100000
 DTEND;TZID=America/Los_Angeles:20270112T113000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4191,7 +4191,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1000-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T100000
 DTEND;TZID=America/Los_Angeles:20270112T110000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4203,7 +4203,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1030-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T103000
 DTEND;TZID=America/Los_Angeles:20270112T123000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4216,7 +4216,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1045-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T104500
 DTEND;TZID=America/Los_Angeles:20270112T114500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4228,7 +4228,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1100-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T110000
 DTEND;TZID=America/Los_Angeles:20270112T120000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4240,7 +4240,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1145-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T114500
 DTEND;TZID=America/Los_Angeles:20270112T134500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4253,7 +4253,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1200-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T120000
 DTEND;TZID=America/Los_Angeles:20270112T130000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4265,7 +4265,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1245-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T124500
 DTEND;TZID=America/Los_Angeles:20270112T144500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4278,7 +4278,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1330-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T133000
 DTEND;TZID=America/Los_Angeles:20270112T163000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4291,7 +4291,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1330-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T133000
 DTEND;TZID=America/Los_Angeles:20270112T143000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4303,7 +4303,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1345-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T134500
 DTEND;TZID=America/Los_Angeles:20270112T144500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4315,7 +4315,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1400-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T140000
 DTEND;TZID=America/Los_Angeles:20270112T150000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4328,7 +4328,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1400-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T140000
 DTEND;TZID=America/Los_Angeles:20270112T160000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4341,7 +4341,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1430-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T143000
 DTEND;TZID=America/Los_Angeles:20270112T153000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4353,7 +4353,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1445-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T144500
 DTEND;TZID=America/Los_Angeles:20270112T154500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4365,7 +4365,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1500-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T150000
 DTEND;TZID=America/Los_Angeles:20270112T160000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4378,7 +4378,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1500-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T150000
 DTEND;TZID=America/Los_Angeles:20270112T170000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4391,7 +4391,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T160000
 DTEND;TZID=America/Los_Angeles:20270112T170000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4403,7 +4403,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T170000
 DTEND;TZID=America/Los_Angeles:20270112T180000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4415,7 +4415,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1815-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T181500
 DTEND;TZID=America/Los_Angeles:20270112T191500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4427,7 +4427,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1900-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T190000
 DTEND;TZID=America/Los_Angeles:20270112T210000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4440,7 +4440,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270112-1930-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270112T193000
 DTEND;TZID=America/Los_Angeles:20270112T203000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4453,7 +4453,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0530-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T053000
 DTEND;TZID=America/Los_Angeles:20270113T063000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4465,7 +4465,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0545-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T054500
 DTEND;TZID=America/Los_Angeles:20270113T064500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4477,7 +4477,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T060000
 DTEND;TZID=America/Los_Angeles:20270113T070000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4490,7 +4490,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0600-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T060000
 DTEND;TZID=America/Los_Angeles:20270113T073000
 SUMMARY:Pickup Hockey · Oakland Ice Center
@@ -4503,7 +4503,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0630-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T063000
 DTEND;TZID=America/Los_Angeles:20270113T073000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4515,7 +4515,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0645-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T064500
 DTEND;TZID=America/Los_Angeles:20270113T074500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4527,7 +4527,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0700-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T070000
 DTEND;TZID=America/Los_Angeles:20270113T080000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4540,7 +4540,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T073000
 DTEND;TZID=America/Los_Angeles:20270113T083000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4553,7 +4553,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0745-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T074500
 DTEND;TZID=America/Los_Angeles:20270113T084500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4565,7 +4565,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0815-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T081500
 DTEND;TZID=America/Los_Angeles:20270113T091500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4578,7 +4578,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0830-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T083000
 DTEND;TZID=America/Los_Angeles:20270113T093000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4590,7 +4590,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0845-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T084500
 DTEND;TZID=America/Los_Angeles:20270113T094500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4602,7 +4602,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0900-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T090000
 DTEND;TZID=America/Los_Angeles:20270113T100000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4614,7 +4614,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0915-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T091500
 DTEND;TZID=America/Los_Angeles:20270113T101500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4627,7 +4627,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-0945-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T094500
 DTEND;TZID=America/Los_Angeles:20270113T104500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4639,7 +4639,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T100000
 DTEND;TZID=America/Los_Angeles:20270113T113000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4651,7 +4651,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1030-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T103000
 DTEND;TZID=America/Los_Angeles:20270113T123000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4664,7 +4664,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1045-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T104500
 DTEND;TZID=America/Los_Angeles:20270113T114500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4676,7 +4676,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1145-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T114500
 DTEND;TZID=America/Los_Angeles:20270113T134500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4689,7 +4689,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1215-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T121500
 DTEND;TZID=America/Los_Angeles:20270113T134500
 SUMMARY:Pickup Hockey · Oakland Ice Center
@@ -4702,7 +4702,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1215-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T121500
 DTEND;TZID=America/Los_Angeles:20270113T134500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4715,7 +4715,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1245-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T124500
 DTEND;TZID=America/Los_Angeles:20270113T144500
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4728,7 +4728,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1245-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T124500
 DTEND;TZID=America/Los_Angeles:20270113T134500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4740,7 +4740,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1345-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T134500
 DTEND;TZID=America/Los_Angeles:20270113T144500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4752,7 +4752,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1400-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T140000
 DTEND;TZID=America/Los_Angeles:20270113T150000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4765,7 +4765,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1400-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T140000
 DTEND;TZID=America/Los_Angeles:20270113T160000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4778,7 +4778,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1500-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T150000
 DTEND;TZID=America/Los_Angeles:20270113T160000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4791,7 +4791,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1500-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T150000
 DTEND;TZID=America/Los_Angeles:20270113T170000
 SUMMARY:Public Skate · Oakland Ice Center
@@ -4804,7 +4804,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T173000
 DTEND;TZID=America/Los_Angeles:20270113T183000
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4817,7 +4817,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1845-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T184500
 DTEND;TZID=America/Los_Angeles:20270113T194500
 SUMMARY:Freestyle · Oakland Ice Center
@@ -4829,7 +4829,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/sharks/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-ice-center-w36978310-20270113-1930-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/Los_Angeles:20270113T193000
 DTEND;TZID=America/Los_Angeles:20270113T213000
 SUMMARY:Public Skate · Oakland Ice Center

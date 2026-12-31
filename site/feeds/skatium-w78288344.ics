@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:skatium-w78288344-20261231-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20261231T060000
 DTEND;TZID=America/New_York:20261231T093000
 SUMMARY:Freestyle · Skatium
@@ -21,7 +21,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20261231-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20261231T100000
 DTEND;TZID=America/New_York:20261231T113000
 SUMMARY:Public Skate · Skatium
@@ -33,7 +33,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270101-0815-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270101T081500
 DTEND;TZID=America/New_York:20270101T094500
 SUMMARY:Pickup Hockey · Skatium
@@ -45,7 +45,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270101-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270101T100000
 DTEND;TZID=America/New_York:20270101T113000
 SUMMARY:Public Skate · Skatium
@@ -57,7 +57,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270101-1145-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270101T114500
 DTEND;TZID=America/New_York:20270101T134500
 SUMMARY:Freestyle · Skatium
@@ -69,7 +69,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270101-1400-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270101T140000
 DTEND;TZID=America/New_York:20270101T153000
 SUMMARY:Public Skate · Skatium
@@ -81,7 +81,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270101-1600-snp@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270101T160000
 DTEND;TZID=America/New_York:20270101T170000
 SUMMARY:Stick & Puck · Skatium
@@ -93,7 +93,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270101-1900-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T203000
 SUMMARY:Public Skate · Skatium
@@ -105,7 +105,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270102-1100-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270102T110000
 DTEND;TZID=America/New_York:20270102T123000
 SUMMARY:Public Skate · Skatium
@@ -117,7 +117,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270103-1210-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270103T121000
 DTEND;TZID=America/New_York:20270103T134000
 SUMMARY:Public Skate · Skatium
@@ -129,7 +129,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270104-0600-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270104T060000
 DTEND;TZID=America/New_York:20270104T071500
 SUMMARY:Pickup Hockey · Skatium
@@ -141,7 +141,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270104-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270104T073000
 DTEND;TZID=America/New_York:20270104T093000
 SUMMARY:Freestyle · Skatium
@@ -153,7 +153,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270104-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270104T100000
 DTEND;TZID=America/New_York:20270104T113000
 SUMMARY:Public Skate · Skatium
@@ -165,7 +165,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270104-1145-snp@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270104T114500
 DTEND;TZID=America/New_York:20270104T124500
 SUMMARY:Stick & Puck · Skatium
@@ -177,7 +177,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270105-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270105T060000
 DTEND;TZID=America/New_York:20270105T093000
 SUMMARY:Freestyle · Skatium
@@ -189,7 +189,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270105-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T113000
 SUMMARY:Public Skate · Skatium
@@ -201,7 +201,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270105-1145-snp@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270105T114500
 DTEND;TZID=America/New_York:20270105T124500
 SUMMARY:Stick & Puck · Skatium
@@ -213,7 +213,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270105-1430-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270105T143000
 DTEND;TZID=America/New_York:20270105T171500
 SUMMARY:Freestyle · Skatium
@@ -225,7 +225,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270106-0600-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270106T060000
 DTEND;TZID=America/New_York:20270106T071500
 SUMMARY:Pickup Hockey · Skatium
@@ -237,7 +237,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270106-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270106T073000
 DTEND;TZID=America/New_York:20270106T093000
 SUMMARY:Freestyle · Skatium
@@ -249,7 +249,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270106-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270106T100000
 DTEND;TZID=America/New_York:20270106T113000
 SUMMARY:Public Skate · Skatium
@@ -261,7 +261,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270106-1145-snp@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270106T114500
 DTEND;TZID=America/New_York:20270106T124500
 SUMMARY:Stick & Puck · Skatium
@@ -273,7 +273,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270106-1300-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270106T130000
 DTEND;TZID=America/New_York:20270106T143000
 SUMMARY:Public Skate · Skatium
@@ -286,7 +286,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270106-1445-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270106T144500
 DTEND;TZID=America/New_York:20270106T171500
 SUMMARY:Freestyle · Skatium
@@ -298,7 +298,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270107-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270107T060000
 DTEND;TZID=America/New_York:20270107T093000
 SUMMARY:Freestyle · Skatium
@@ -310,7 +310,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270107-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T113000
 SUMMARY:Public Skate · Skatium
@@ -322,7 +322,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270107-1145-snp@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270107T114500
 DTEND;TZID=America/New_York:20270107T124500
 SUMMARY:Stick & Puck · Skatium
@@ -334,7 +334,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270107-1430-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270107T143000
 DTEND;TZID=America/New_York:20270107T171500
 SUMMARY:Freestyle · Skatium
@@ -346,7 +346,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270108-0600-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270108T060000
 DTEND;TZID=America/New_York:20270108T071500
 SUMMARY:Pickup Hockey · Skatium
@@ -358,7 +358,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270108-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270108T073000
 DTEND;TZID=America/New_York:20270108T093000
 SUMMARY:Freestyle · Skatium
@@ -370,7 +370,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270108-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270108T100000
 DTEND;TZID=America/New_York:20270108T113000
 SUMMARY:Public Skate · Skatium
@@ -382,7 +382,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270108-1315-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270108T131500
 DTEND;TZID=America/New_York:20270108T144500
 SUMMARY:Pickup Hockey · Skatium
@@ -394,7 +394,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270109-1100-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270109T110000
 DTEND;TZID=America/New_York:20270109T123000
 SUMMARY:Public Skate · Skatium
@@ -406,7 +406,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270110-1210-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270110T121000
 DTEND;TZID=America/New_York:20270110T134000
 SUMMARY:Public Skate · Skatium
@@ -418,7 +418,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270111-0600-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270111T060000
 DTEND;TZID=America/New_York:20270111T071500
 SUMMARY:Pickup Hockey · Skatium
@@ -430,7 +430,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270111-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270111T073000
 DTEND;TZID=America/New_York:20270111T093000
 SUMMARY:Freestyle · Skatium
@@ -442,7 +442,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270111-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270111T100000
 DTEND;TZID=America/New_York:20270111T113000
 SUMMARY:Public Skate · Skatium
@@ -454,7 +454,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270111-1145-snp@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270111T114500
 DTEND;TZID=America/New_York:20270111T124500
 SUMMARY:Stick & Puck · Skatium
@@ -466,7 +466,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270112-0600-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270112T060000
 DTEND;TZID=America/New_York:20270112T093000
 SUMMARY:Freestyle · Skatium
@@ -478,7 +478,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270112-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270112T100000
 DTEND;TZID=America/New_York:20270112T113000
 SUMMARY:Public Skate · Skatium
@@ -490,7 +490,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270112-1145-snp@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270112T114500
 DTEND;TZID=America/New_York:20270112T124500
 SUMMARY:Stick & Puck · Skatium
@@ -502,7 +502,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270112-1430-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270112T143000
 DTEND;TZID=America/New_York:20270112T171500
 SUMMARY:Freestyle · Skatium
@@ -514,7 +514,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270113-0600-pickup@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270113T060000
 DTEND;TZID=America/New_York:20270113T071500
 SUMMARY:Pickup Hockey · Skatium
@@ -526,7 +526,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270113-0730-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270113T073000
 DTEND;TZID=America/New_York:20270113T093000
 SUMMARY:Freestyle · Skatium
@@ -538,7 +538,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270113-1000-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270113T100000
 DTEND;TZID=America/New_York:20270113T113000
 SUMMARY:Public Skate · Skatium
@@ -550,7 +550,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270113-1145-snp@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270113T114500
 DTEND;TZID=America/New_York:20270113T124500
 SUMMARY:Stick & Puck · Skatium
@@ -562,7 +562,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270113-1300-skate@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270113T130000
 DTEND;TZID=America/New_York:20270113T143000
 SUMMARY:Public Skate · Skatium
@@ -575,7 +575,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/haverford/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:skatium-w78288344-20270113-1445-freestyle@rinkradar
-DTSTAMP:20261231T131456Z
+DTSTAMP:20261231T190349Z
 DTSTART;TZID=America/New_York:20270113T144500
 DTEND;TZID=America/New_York:20270113T171500
 SUMMARY:Freestyle · Skatium
