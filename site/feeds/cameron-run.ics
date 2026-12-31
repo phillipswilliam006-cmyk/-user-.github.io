@@ -8,21 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:cameron-run-20261230-1700-skate@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T170000
-DTEND;TZID=America/New_York:20261230T220000
-SUMMARY:Public Skate · Cameron Run Ice Skating
-LOCATION:Cameron Run Ice Skating\, 4001 Eisenhower Ave\, Alexandria\, VA
-DESCRIPTION:Bright Nights nighttime skating · Bright Nights admission: $9 
- online\, $12 on-site\, plus tax/fe. Confirm with the rink before you go. 
- https://www.novaparks.com/events/ice-lights Found on Rink Radar: https://
- phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://www.novaparks.com/events/ice-lights
-END:VEVENT
-BEGIN:VEVENT
 UID:cameron-run-20261231-1700-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T220000
 SUMMARY:Public Skate · Cameron Run Ice Skating
@@ -35,7 +22,7 @@ URL:https://www.novaparks.com/events/ice-lights
 END:VEVENT
 BEGIN:VEVENT
 UID:cameron-run-20270101-1700-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T220000
 SUMMARY:Public Skate · Cameron Run Ice Skating
@@ -48,7 +35,7 @@ URL:https://www.novaparks.com/events/ice-lights
 END:VEVENT
 BEGIN:VEVENT
 UID:cameron-run-20270102-1700-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270102T170000
 DTEND;TZID=America/New_York:20270102T220000
 SUMMARY:Public Skate · Cameron Run Ice Skating
@@ -61,7 +48,7 @@ URL:https://www.novaparks.com/events/ice-lights
 END:VEVENT
 BEGIN:VEVENT
 UID:cameron-run-20270103-1700-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270103T170000
 DTEND;TZID=America/New_York:20270103T220000
 SUMMARY:Public Skate · Cameron Run Ice Skating

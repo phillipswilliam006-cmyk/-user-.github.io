@@ -8,521 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0600-pickup@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T060000
-DTEND;TZID=America/New_York:20261230T070000
-SUMMARY:Pickup Hockey · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:Peak Hockey Coaches Corner. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T060000
-DTEND;TZID=America/New_York:20261230T061500
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T061500
-DTEND;TZID=America/New_York:20261230T063000
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T063000
-DTEND;TZID=America/New_York:20261230T064500
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T064500
-DTEND;TZID=America/New_York:20261230T070000
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T070000
-DTEND;TZID=America/New_York:20261230T071500
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0715-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T071500
-DTEND;TZID=America/New_York:20261230T073000
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0730-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T073000
-DTEND;TZID=America/New_York:20261230T074500
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0745-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T074500
-DTEND;TZID=America/New_York:20261230T080000
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0800-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T080000
-DTEND;TZID=America/New_York:20261230T081500
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0815-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T081500
-DTEND;TZID=America/New_York:20261230T083000
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0830-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T083000
-DTEND;TZID=America/New_York:20261230T084500
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-0900-skate@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T090000
-DTEND;TZID=America/New_York:20261230T110000
-SUMMARY:Public Skate · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:CAR - Dec Age 5 & Under Admission. Confirm with the rink befor
- e you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/ca
- lendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
- k-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1000-skate@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T100000
-DTEND;TZID=America/New_York:20261230T120000
-SUMMARY:Public Skate · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:WF December- Peak Weekend/Holiday Public Admission. Confirm wi
- th the rink before you go. https://apps.daysmartrecreation.com/dash/x/#/o
- nline/polarice/calendar Found on Rink Radar: https://phillipswilliam006-c
- myk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1015-skate@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T101500
-DTEND;TZID=America/New_York:20261230T121500
-SUMMARY:Public Skate · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:Public Skating. Confirm with the rink before you go. https://a
- pps.daysmartrecreation.com/dash/x/#/online/polarice/calendar Found on Rin
- k Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1115-pickup@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T111500
-DTEND;TZID=America/New_York:20261230T121500
-SUMMARY:Pickup Hockey · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:WF December- Peak S&P. Confirm with the rink before you go. ht
- tps://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar Found
-  on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1130-snp@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T113000
-DTEND;TZID=America/New_York:20261230T123000
-SUMMARY:Stick & Puck · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:Stick & Puck. Confirm with the rink before you go. https://app
- s.daysmartrecreation.com/dash/x/#/online/polarice/calendar Found on Rink 
- Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T123000
-DTEND;TZID=America/New_York:20261230T143000
-SUMMARY:Public Skate · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:CAR - Dec Age 5 & Under Admission. Confirm with the rink befor
- e you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/ca
- lendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
- k-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1245-pickup@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T124500
-DTEND;TZID=America/New_York:20261230T134500
-SUMMARY:Pickup Hockey · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:Peak Hockey Coaches Corner. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1400-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T140000
-DTEND;TZID=America/New_York:20261230T141500
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1400-skate@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T140000
-DTEND;TZID=America/New_York:20261230T160000
-SUMMARY:Public Skate · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:Public Skating. Confirm with the rink before you go. https://a
- pps.daysmartrecreation.com/dash/x/#/online/polarice/calendar Found on Rin
- k Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1415-skate@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T141500
-DTEND;TZID=America/New_York:20261230T161500
-SUMMARY:Public Skate · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:GAR DEC - Age 5 & Under Admission. Confirm with the rink befor
- e you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/ca
- lendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
- k-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1415-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T141500
-DTEND;TZID=America/New_York:20261230T143000
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1430-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T143000
-DTEND;TZID=America/New_York:20261230T144500
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1445-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T144500
-DTEND;TZID=America/New_York:20261230T150000
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1500-skate@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T150000
-DTEND;TZID=America/New_York:20261230T170000
-SUMMARY:Public Skate · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:CAR - Dec Age 5 & Under Admission. Confirm with the rink befor
- e you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/ca
- lendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
- k-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1500-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T150000
-DTEND;TZID=America/New_York:20261230T151500
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1515-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T151500
-DTEND;TZID=America/New_York:20261230T153000
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1515-pickup@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T151500
-DTEND;TZID=America/New_York:20261230T161500
-SUMMARY:Pickup Hockey · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:Peak S&P. Confirm with the rink before you go. https://apps.da
- ysmartrecreation.com/dash/x/#/online/polarice/calendar Found on Rink Rada
- r: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1530-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T153000
-DTEND;TZID=America/New_York:20261230T154500
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1545-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T154500
-DTEND;TZID=America/New_York:20261230T160000
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T160000
-DTEND;TZID=America/New_York:20261230T161500
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1615-snp@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T161500
-DTEND;TZID=America/New_York:20261230T171500
-SUMMARY:Stick & Puck · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:Stick & Puck. Confirm with the rink before you go. https://app
- s.daysmartrecreation.com/dash/x/#/online/polarice/calendar Found on Rink 
- Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T161500
-DTEND;TZID=America/New_York:20261230T163000
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T163000
-DTEND;TZID=America/New_York:20261230T164500
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T164500
-DTEND;TZID=America/New_York:20261230T170000
-SUMMARY:Freestyle · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:LA Peak Freestyle Dec 2026. Confirm with the rink before you g
- o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
- Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
- /
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1730-skate@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T173000
-DTEND;TZID=America/New_York:20261230T193000
-SUMMARY:Public Skate · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:CAR - Dec Age 5 & Under Admission. Confirm with the rink befor
- e you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/ca
- lendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
- k-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1745-pickup@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T174500
-DTEND;TZID=America/New_York:20261230T184500
-SUMMARY:Pickup Hockey · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:WF December- Peak S&P. Confirm with the rink before you go. ht
- tps://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar Found
-  on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-1900-skate@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T210000
-SUMMARY:Public Skate · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:GAR DEC - Age 5 & Under Admission. Confirm with the rink befor
- e you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/ca
- lendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
- k-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:polar-ice-garner-w442583960-20261230-2000-skate@rinkradar
-DTSTAMP:20261231T012018Z
-DTSTART;TZID=America/New_York:20261230T200000
-DTEND;TZID=America/New_York:20261230T220000
-SUMMARY:Public Skate · Polar Ice Garner
-LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
-DESCRIPTION:CAR - Dec Age 5 & Under Admission. Confirm with the rink befor
- e you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/ca
- lendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rin
- k-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
-END:VEVENT
-BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-0900-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T090000
 DTEND;TZID=America/New_York:20261231T110000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -535,7 +22,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1000-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T100000
 DTEND;TZID=America/New_York:20261231T120000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -548,7 +35,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1030-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T103000
 DTEND;TZID=America/New_York:20261231T123000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -561,7 +48,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1115-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T111500
 DTEND;TZID=America/New_York:20261231T121500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -573,7 +60,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1130-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T113000
 DTEND;TZID=America/New_York:20261231T133000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -586,7 +73,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1130-snp@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T113000
 DTEND;TZID=America/New_York:20261231T123000
 SUMMARY:Stick & Puck · Polar Ice Garner
@@ -598,7 +85,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T123000
 DTEND;TZID=America/New_York:20261231T143000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -611,7 +98,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1245-snp@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T124500
 DTEND;TZID=America/New_York:20261231T134500
 SUMMARY:Stick & Puck · Polar Ice Garner
@@ -624,7 +111,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1245-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T124500
 DTEND;TZID=America/New_York:20261231T134500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -637,7 +124,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1400-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T140000
 DTEND;TZID=America/New_York:20261231T160000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -650,7 +137,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1400-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T140000
 DTEND;TZID=America/New_York:20261231T141500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -663,7 +150,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1415-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T141500
 DTEND;TZID=America/New_York:20261231T143000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -676,7 +163,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1430-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T143000
 DTEND;TZID=America/New_York:20261231T144500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -689,7 +176,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1445-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T144500
 DTEND;TZID=America/New_York:20261231T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -702,7 +189,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1500-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T170000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -715,7 +202,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1500-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T150000
 DTEND;TZID=America/New_York:20261231T151500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -728,7 +215,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1515-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T151500
 DTEND;TZID=America/New_York:20261231T153000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -741,7 +228,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1530-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T153000
 DTEND;TZID=America/New_York:20261231T154500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -754,7 +241,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1545-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T154500
 DTEND;TZID=America/New_York:20261231T160000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -767,7 +254,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20261231T161500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -780,7 +267,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T161500
 DTEND;TZID=America/New_York:20261231T163000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -793,7 +280,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1615-snp@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T161500
 DTEND;TZID=America/New_York:20261231T171500
 SUMMARY:Stick & Puck · Polar Ice Garner
@@ -805,7 +292,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1630-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T183000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -818,7 +305,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T163000
 DTEND;TZID=America/New_York:20261231T164500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -831,7 +318,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20261231-1645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20261231T164500
 DTEND;TZID=America/New_York:20261231T170000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -844,7 +331,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-0900-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T090000
 DTEND;TZID=America/New_York:20270101T110000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -857,7 +344,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1030-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T103000
 DTEND;TZID=America/New_York:20270101T123000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -870,7 +357,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1130-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T113000
 DTEND;TZID=America/New_York:20270101T133000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -883,7 +370,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T123000
 DTEND;TZID=America/New_York:20270101T143000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -896,7 +383,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1245-snp@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T124500
 DTEND;TZID=America/New_York:20270101T134500
 SUMMARY:Stick & Puck · Polar Ice Garner
@@ -909,7 +396,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1400-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T140000
 DTEND;TZID=America/New_York:20270101T160000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -922,7 +409,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1400-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T140000
 DTEND;TZID=America/New_York:20270101T141500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -935,7 +422,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1415-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T141500
 DTEND;TZID=America/New_York:20270101T151500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -947,7 +434,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1415-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T141500
 DTEND;TZID=America/New_York:20270101T143000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -960,7 +447,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1430-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T143000
 DTEND;TZID=America/New_York:20270101T144500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -973,7 +460,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1445-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T144500
 DTEND;TZID=America/New_York:20270101T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -986,7 +473,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1500-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T150000
 DTEND;TZID=America/New_York:20270101T170000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -999,7 +486,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1500-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T150000
 DTEND;TZID=America/New_York:20270101T151500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1012,7 +499,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1515-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T151500
 DTEND;TZID=America/New_York:20270101T153000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1025,7 +512,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1530-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T153000
 DTEND;TZID=America/New_York:20270101T154500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1038,7 +525,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1545-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T154500
 DTEND;TZID=America/New_York:20270101T160000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1051,7 +538,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T160000
 DTEND;TZID=America/New_York:20270101T161500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1064,7 +551,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1615-snp@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T161500
 DTEND;TZID=America/New_York:20270101T171500
 SUMMARY:Stick & Puck · Polar Ice Garner
@@ -1077,7 +564,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T161500
 DTEND;TZID=America/New_York:20270101T163000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1090,7 +577,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1630-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T163000
 DTEND;TZID=America/New_York:20270101T183000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -1103,7 +590,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T163000
 DTEND;TZID=America/New_York:20270101T164500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1116,7 +603,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1645-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T164500
 DTEND;TZID=America/New_York:20270101T174500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -1128,7 +615,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T164500
 DTEND;TZID=America/New_York:20270101T170000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1141,7 +628,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1730-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T173000
 DTEND;TZID=America/New_York:20270101T193000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -1154,7 +641,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1900-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T210000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -1167,7 +654,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-1915-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T191500
 DTEND;TZID=America/New_York:20270101T201500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -1179,7 +666,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270101-2000-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270101T200000
 DTEND;TZID=America/New_York:20270101T220000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -1192,7 +679,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270102-0615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270102T061500
 DTEND;TZID=America/New_York:20270102T064500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1205,7 +692,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270102-0645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270102T064500
 DTEND;TZID=America/New_York:20270102T071500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1218,7 +705,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270102-0715-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270102T071500
 DTEND;TZID=America/New_York:20270102T074500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1231,7 +718,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270102-0745-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270102T074500
 DTEND;TZID=America/New_York:20270102T081500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1244,7 +731,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270102-1200-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270102T120000
 DTEND;TZID=America/New_York:20270102T140000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -1257,7 +744,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270102-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270102T123000
 DTEND;TZID=America/New_York:20270102T141500
 SUMMARY:Public Skate · Polar Ice Garner
@@ -1270,7 +757,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270102-1500-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270102T150000
 DTEND;TZID=America/New_York:20270102T170000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -1283,7 +770,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270103-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270103T123000
 DTEND;TZID=America/New_York:20270103T143000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -1296,7 +783,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270103-1445-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270103T144500
 DTEND;TZID=America/New_York:20270103T163000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -1309,7 +796,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-0600-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T060000
 DTEND;TZID=America/New_York:20270104T070000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -1322,7 +809,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-0600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T060000
 DTEND;TZID=America/New_York:20270104T061500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1335,7 +822,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-0615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T061500
 DTEND;TZID=America/New_York:20270104T063000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1348,7 +835,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-0630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T063000
 DTEND;TZID=America/New_York:20270104T064500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1361,7 +848,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-0645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T064500
 DTEND;TZID=America/New_York:20270104T070000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1374,7 +861,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-0700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T070000
 DTEND;TZID=America/New_York:20270104T071500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1387,7 +874,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-0715-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T071500
 DTEND;TZID=America/New_York:20270104T073000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1400,7 +887,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-0730-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T073000
 DTEND;TZID=America/New_York:20270104T074500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1413,7 +900,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-0745-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T074500
 DTEND;TZID=America/New_York:20270104T080000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1426,7 +913,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-0800-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T080000
 DTEND;TZID=America/New_York:20270104T083000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1439,7 +926,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-0830-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T083000
 DTEND;TZID=America/New_York:20270104T090000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1452,7 +939,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1045-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T104500
 DTEND;TZID=America/New_York:20270104T111500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1465,7 +952,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1115-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T111500
 DTEND;TZID=America/New_York:20270104T121500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -1477,7 +964,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1115-snp@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T111500
 DTEND;TZID=America/New_York:20270104T121500
 SUMMARY:Stick & Puck · Polar Ice Garner
@@ -1490,7 +977,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1115-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T111500
 DTEND;TZID=America/New_York:20270104T114500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1503,7 +990,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1145-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T114500
 DTEND;TZID=America/New_York:20270104T121500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1516,7 +1003,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1215-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T121500
 DTEND;TZID=America/New_York:20270104T124500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1529,7 +1016,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1230-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T123000
 DTEND;TZID=America/New_York:20270104T133000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -1541,7 +1028,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T123000
 DTEND;TZID=America/New_York:20270104T153000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -1554,7 +1041,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T123000
 DTEND;TZID=America/New_York:20270104T143000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -1567,7 +1054,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1245-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T124500
 DTEND;TZID=America/New_York:20270104T131500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1580,7 +1067,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1315-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T131500
 DTEND;TZID=America/New_York:20270104T134500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1593,7 +1080,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1345-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T134500
 DTEND;TZID=America/New_York:20270104T154500
 SUMMARY:Public Skate · Polar Ice Garner
@@ -1606,7 +1093,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1345-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T134500
 DTEND;TZID=America/New_York:20270104T141500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1619,7 +1106,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1400-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T140000
 DTEND;TZID=America/New_York:20270104T143000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1632,7 +1119,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1430-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T143000
 DTEND;TZID=America/New_York:20270104T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1645,7 +1132,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1500-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T150000
 DTEND;TZID=America/New_York:20270104T160000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -1658,7 +1145,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1500-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T150000
 DTEND;TZID=America/New_York:20270104T151500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1671,7 +1158,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1515-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T151500
 DTEND;TZID=America/New_York:20270104T153000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1684,7 +1171,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1530-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T153000
 DTEND;TZID=America/New_York:20270104T154500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1697,7 +1184,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1545-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T154500
 DTEND;TZID=America/New_York:20270104T164500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -1709,7 +1196,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1545-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T154500
 DTEND;TZID=America/New_York:20270104T160000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1722,7 +1209,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T160000
 DTEND;TZID=America/New_York:20270104T161500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1735,7 +1222,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1615-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T161500
 DTEND;TZID=America/New_York:20270104T171500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -1748,7 +1235,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T161500
 DTEND;TZID=America/New_York:20270104T163000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1761,7 +1248,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T163000
 DTEND;TZID=America/New_York:20270104T164500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1774,7 +1261,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270104-1645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270104T164500
 DTEND;TZID=America/New_York:20270104T170000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1787,7 +1274,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0600-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T060000
 DTEND;TZID=America/New_York:20270105T070000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -1799,7 +1286,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T060000
 DTEND;TZID=America/New_York:20270105T061500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1812,7 +1299,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T061500
 DTEND;TZID=America/New_York:20270105T063000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1825,7 +1312,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T063000
 DTEND;TZID=America/New_York:20270105T064500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1838,7 +1325,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T064500
 DTEND;TZID=America/New_York:20270105T070000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1851,7 +1338,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T070000
 DTEND;TZID=America/New_York:20270105T071500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1864,7 +1351,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0715-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T071500
 DTEND;TZID=America/New_York:20270105T073000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1877,7 +1364,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0730-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T073000
 DTEND;TZID=America/New_York:20270105T074500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1890,7 +1377,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0745-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T074500
 DTEND;TZID=America/New_York:20270105T080000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1903,7 +1390,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0800-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T080000
 DTEND;TZID=America/New_York:20270105T083000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1916,7 +1403,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0830-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T083000
 DTEND;TZID=America/New_York:20270105T090000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1929,7 +1416,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0900-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T090000
 DTEND;TZID=America/New_York:20270105T093000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1942,7 +1429,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-0930-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T093000
 DTEND;TZID=America/New_York:20270105T100000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1955,7 +1442,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1015-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T101500
 DTEND;TZID=America/New_York:20270105T104500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1968,7 +1455,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1045-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T104500
 DTEND;TZID=America/New_York:20270105T111500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -1981,7 +1468,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1100-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T110000
 DTEND;TZID=America/New_York:20270105T120000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -1994,7 +1481,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1115-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T111500
 DTEND;TZID=America/New_York:20270105T121500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -2006,7 +1493,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1115-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T111500
 DTEND;TZID=America/New_York:20270105T114500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2019,7 +1506,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1145-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T114500
 DTEND;TZID=America/New_York:20270105T121500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2032,7 +1519,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1215-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T121500
 DTEND;TZID=America/New_York:20270105T134500
 SUMMARY:Public Skate · Polar Ice Garner
@@ -2045,7 +1532,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1215-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T121500
 DTEND;TZID=America/New_York:20270105T124500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2058,7 +1545,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T143000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -2071,7 +1558,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1230-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T123000
 DTEND;TZID=America/New_York:20270105T133000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -2083,7 +1570,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1245-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T124500
 DTEND;TZID=America/New_York:20270105T131500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2096,7 +1583,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1315-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T131500
 DTEND;TZID=America/New_York:20270105T134500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2109,7 +1596,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1345-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T134500
 DTEND;TZID=America/New_York:20270105T141500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2122,7 +1609,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1400-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T140000
 DTEND;TZID=America/New_York:20270105T160000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -2135,7 +1622,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1400-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T140000
 DTEND;TZID=America/New_York:20270105T143000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2148,7 +1635,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1415-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T141500
 DTEND;TZID=America/New_York:20270105T144500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2161,7 +1648,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1430-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T143000
 DTEND;TZID=America/New_York:20270105T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2174,7 +1661,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1445-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T144500
 DTEND;TZID=America/New_York:20270105T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2187,7 +1674,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1500-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T150000
 DTEND;TZID=America/New_York:20270105T151500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2200,7 +1687,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1515-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T151500
 DTEND;TZID=America/New_York:20270105T153000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2213,7 +1700,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1530-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T153000
 DTEND;TZID=America/New_York:20270105T154500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2226,7 +1713,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1545-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T154500
 DTEND;TZID=America/New_York:20270105T160000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2239,7 +1726,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T160000
 DTEND;TZID=America/New_York:20270105T161500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2252,7 +1739,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T161500
 DTEND;TZID=America/New_York:20270105T163000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2265,7 +1752,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T163000
 DTEND;TZID=America/New_York:20270105T164500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2278,7 +1765,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T164500
 DTEND;TZID=America/New_York:20270105T170000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2291,7 +1778,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270105-1700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T171500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2304,7 +1791,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-0600-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T060000
 DTEND;TZID=America/New_York:20270106T070000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -2317,7 +1804,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-0600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T060000
 DTEND;TZID=America/New_York:20270106T061500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2330,7 +1817,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-0615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T061500
 DTEND;TZID=America/New_York:20270106T063000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2343,7 +1830,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-0630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T063000
 DTEND;TZID=America/New_York:20270106T064500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2356,7 +1843,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-0645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T064500
 DTEND;TZID=America/New_York:20270106T070000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2369,7 +1856,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-0700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T070000
 DTEND;TZID=America/New_York:20270106T071500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2382,7 +1869,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-0715-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T071500
 DTEND;TZID=America/New_York:20270106T073000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2395,7 +1882,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-0730-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T073000
 DTEND;TZID=America/New_York:20270106T074500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2408,7 +1895,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-0745-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T074500
 DTEND;TZID=America/New_York:20270106T080000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2421,7 +1908,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1045-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T104500
 DTEND;TZID=America/New_York:20270106T111500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2434,7 +1921,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1115-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T111500
 DTEND;TZID=America/New_York:20270106T121500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -2446,7 +1933,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1115-snp@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T111500
 DTEND;TZID=America/New_York:20270106T121500
 SUMMARY:Stick & Puck · Polar Ice Garner
@@ -2459,7 +1946,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1115-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T111500
 DTEND;TZID=America/New_York:20270106T114500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2472,7 +1959,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1145-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T114500
 DTEND;TZID=America/New_York:20270106T121500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2485,7 +1972,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1215-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T121500
 DTEND;TZID=America/New_York:20270106T124500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2498,7 +1985,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T123000
 DTEND;TZID=America/New_York:20270106T143000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -2511,7 +1998,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T123000
 DTEND;TZID=America/New_York:20270106T160000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -2524,7 +2011,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1245-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T124500
 DTEND;TZID=America/New_York:20270106T131500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2537,7 +2024,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1315-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T131500
 DTEND;TZID=America/New_York:20270106T134500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2550,7 +2037,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1345-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T134500
 DTEND;TZID=America/New_York:20270106T141500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2563,7 +2050,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1430-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T143000
 DTEND;TZID=America/New_York:20270106T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2576,7 +2063,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1445-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T144500
 DTEND;TZID=America/New_York:20270106T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2589,7 +2076,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1500-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T150000
 DTEND;TZID=America/New_York:20270106T151500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2602,7 +2089,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1515-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T151500
 DTEND;TZID=America/New_York:20270106T153000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2615,7 +2102,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1530-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T153000
 DTEND;TZID=America/New_York:20270106T154500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2628,7 +2115,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1545-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T154500
 DTEND;TZID=America/New_York:20270106T160000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2641,7 +2128,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T160000
 DTEND;TZID=America/New_York:20270106T161500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2654,7 +2141,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T161500
 DTEND;TZID=America/New_York:20270106T163000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2667,7 +2154,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T163000
 DTEND;TZID=America/New_York:20270106T164500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2680,7 +2167,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T164500
 DTEND;TZID=America/New_York:20270106T170000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2693,7 +2180,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270106-1700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T171500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2706,7 +2193,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0600-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T060000
 DTEND;TZID=America/New_York:20270107T070000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -2718,7 +2205,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T060000
 DTEND;TZID=America/New_York:20270107T061500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2731,7 +2218,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T061500
 DTEND;TZID=America/New_York:20270107T063000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2744,7 +2231,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T063000
 DTEND;TZID=America/New_York:20270107T064500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2757,7 +2244,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T064500
 DTEND;TZID=America/New_York:20270107T070000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2770,7 +2257,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T070000
 DTEND;TZID=America/New_York:20270107T071500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2783,7 +2270,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0715-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T071500
 DTEND;TZID=America/New_York:20270107T073000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2796,7 +2283,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0730-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T073000
 DTEND;TZID=America/New_York:20270107T074500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2809,7 +2296,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0745-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T074500
 DTEND;TZID=America/New_York:20270107T080000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2822,7 +2309,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0800-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T080000
 DTEND;TZID=America/New_York:20270107T083000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2835,7 +2322,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0830-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T083000
 DTEND;TZID=America/New_York:20270107T090000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2848,7 +2335,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0900-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T090000
 DTEND;TZID=America/New_York:20270107T093000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2861,7 +2348,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-0930-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T093000
 DTEND;TZID=America/New_York:20270107T100000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2874,7 +2361,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1015-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T101500
 DTEND;TZID=America/New_York:20270107T104500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2887,7 +2374,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1045-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T104500
 DTEND;TZID=America/New_York:20270107T111500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2900,7 +2387,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1100-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T110000
 DTEND;TZID=America/New_York:20270107T120000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -2913,7 +2400,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1115-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T111500
 DTEND;TZID=America/New_York:20270107T123000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -2926,7 +2413,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1115-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T111500
 DTEND;TZID=America/New_York:20270107T121500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -2938,7 +2425,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1115-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T111500
 DTEND;TZID=America/New_York:20270107T114500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2951,7 +2438,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1145-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T114500
 DTEND;TZID=America/New_York:20270107T121500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2964,7 +2451,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1215-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T121500
 DTEND;TZID=America/New_York:20270107T124500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -2977,7 +2464,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1230-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T123000
 DTEND;TZID=America/New_York:20270107T133000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -2989,7 +2476,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T123000
 DTEND;TZID=America/New_York:20270107T143000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -3002,7 +2489,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1245-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T124500
 DTEND;TZID=America/New_York:20270107T131500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3015,7 +2502,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1315-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T131500
 DTEND;TZID=America/New_York:20270107T134500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3028,7 +2515,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1345-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T134500
 DTEND;TZID=America/New_York:20270107T141500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3041,7 +2528,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1400-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T140000
 DTEND;TZID=America/New_York:20270107T160000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -3054,7 +2541,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1415-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T141500
 DTEND;TZID=America/New_York:20270107T144500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3067,7 +2554,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1430-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T143000
 DTEND;TZID=America/New_York:20270107T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3080,7 +2567,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1445-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T144500
 DTEND;TZID=America/New_York:20270107T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3093,7 +2580,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1500-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T150000
 DTEND;TZID=America/New_York:20270107T151500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3106,7 +2593,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1515-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T151500
 DTEND;TZID=America/New_York:20270107T153000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3119,7 +2606,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1530-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T153000
 DTEND;TZID=America/New_York:20270107T154500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3132,7 +2619,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1545-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T154500
 DTEND;TZID=America/New_York:20270107T160000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3145,7 +2632,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T161500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3158,7 +2645,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T161500
 DTEND;TZID=America/New_York:20270107T163000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3171,7 +2658,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T163000
 DTEND;TZID=America/New_York:20270107T164500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3184,7 +2671,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T164500
 DTEND;TZID=America/New_York:20270107T170000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3197,7 +2684,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270107-1700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270107T170000
 DTEND;TZID=America/New_York:20270107T171500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3210,7 +2697,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0600-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T060000
 DTEND;TZID=America/New_York:20270108T070000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -3223,7 +2710,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T060000
 DTEND;TZID=America/New_York:20270108T061500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3236,7 +2723,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T061500
 DTEND;TZID=America/New_York:20270108T063000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3249,7 +2736,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T063000
 DTEND;TZID=America/New_York:20270108T064500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3262,7 +2749,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T064500
 DTEND;TZID=America/New_York:20270108T070000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3275,7 +2762,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T070000
 DTEND;TZID=America/New_York:20270108T071500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3288,7 +2775,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0715-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T071500
 DTEND;TZID=America/New_York:20270108T073000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3301,7 +2788,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0730-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T073000
 DTEND;TZID=America/New_York:20270108T074500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3314,7 +2801,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0745-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T074500
 DTEND;TZID=America/New_York:20270108T080000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3327,7 +2814,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0800-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T080000
 DTEND;TZID=America/New_York:20270108T083000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3340,7 +2827,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0830-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T083000
 DTEND;TZID=America/New_York:20270108T090000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3353,7 +2840,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0900-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T090000
 DTEND;TZID=America/New_York:20270108T093000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3366,7 +2853,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-0930-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T093000
 DTEND;TZID=America/New_York:20270108T100000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3379,7 +2866,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1000-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T100000
 DTEND;TZID=America/New_York:20270108T103000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3392,7 +2879,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1015-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T101500
 DTEND;TZID=America/New_York:20270108T104500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3405,7 +2892,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1045-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T104500
 DTEND;TZID=America/New_York:20270108T111500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3418,7 +2905,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1115-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T111500
 DTEND;TZID=America/New_York:20270108T121500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -3430,7 +2917,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1115-snp@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T111500
 DTEND;TZID=America/New_York:20270108T121500
 SUMMARY:Stick & Puck · Polar Ice Garner
@@ -3443,7 +2930,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1115-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T111500
 DTEND;TZID=America/New_York:20270108T114500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3456,7 +2943,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1145-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T114500
 DTEND;TZID=America/New_York:20270108T121500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3469,7 +2956,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1215-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T121500
 DTEND;TZID=America/New_York:20270108T124500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3482,7 +2969,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1230-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T123000
 DTEND;TZID=America/New_York:20270108T133000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -3494,7 +2981,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T123000
 DTEND;TZID=America/New_York:20270108T160000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -3507,7 +2994,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T123000
 DTEND;TZID=America/New_York:20270108T143000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -3520,7 +3007,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1245-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T124500
 DTEND;TZID=America/New_York:20270108T131500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3533,7 +3020,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1315-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T131500
 DTEND;TZID=America/New_York:20270108T134500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3546,7 +3033,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1345-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T134500
 DTEND;TZID=America/New_York:20270108T164500
 SUMMARY:Public Skate · Polar Ice Garner
@@ -3559,7 +3046,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1345-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T134500
 DTEND;TZID=America/New_York:20270108T141500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3572,7 +3059,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1400-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T140000
 DTEND;TZID=America/New_York:20270108T143000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3585,7 +3072,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1430-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T143000
 DTEND;TZID=America/New_York:20270108T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3598,7 +3085,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1445-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T144500
 DTEND;TZID=America/New_York:20270108T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3611,7 +3098,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1500-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T150000
 DTEND;TZID=America/New_York:20270108T151500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3624,7 +3111,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1515-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T151500
 DTEND;TZID=America/New_York:20270108T153000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3637,7 +3124,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1530-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T153000
 DTEND;TZID=America/New_York:20270108T154500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3650,7 +3137,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1545-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T154500
 DTEND;TZID=America/New_York:20270108T164500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -3663,7 +3150,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1545-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T154500
 DTEND;TZID=America/New_York:20270108T160000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3676,7 +3163,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T160000
 DTEND;TZID=America/New_York:20270108T161500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3689,7 +3176,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T161500
 DTEND;TZID=America/New_York:20270108T163000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3702,7 +3189,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T163000
 DTEND;TZID=America/New_York:20270108T164500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3715,7 +3202,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T164500
 DTEND;TZID=America/New_York:20270108T170000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3728,7 +3215,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270108-1700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270108T170000
 DTEND;TZID=America/New_York:20270108T171500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3741,7 +3228,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270109-0615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270109T061500
 DTEND;TZID=America/New_York:20270109T064500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3754,7 +3241,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270109-0645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270109T064500
 DTEND;TZID=America/New_York:20270109T071500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3767,7 +3254,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270109-0715-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270109T071500
 DTEND;TZID=America/New_York:20270109T074500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3780,7 +3267,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270109-0745-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270109T074500
 DTEND;TZID=America/New_York:20270109T081500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3793,7 +3280,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270109-1200-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270109T120000
 DTEND;TZID=America/New_York:20270109T140000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -3806,7 +3293,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270109-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270109T123000
 DTEND;TZID=America/New_York:20270109T141500
 SUMMARY:Public Skate · Polar Ice Garner
@@ -3819,7 +3306,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270109-1500-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270109T150000
 DTEND;TZID=America/New_York:20270109T170000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -3832,7 +3319,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270110-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270110T123000
 DTEND;TZID=America/New_York:20270110T143000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -3845,7 +3332,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270110-1445-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270110T144500
 DTEND;TZID=America/New_York:20270110T163000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -3858,7 +3345,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-0600-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T060000
 DTEND;TZID=America/New_York:20270111T070000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -3871,7 +3358,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-0600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T060000
 DTEND;TZID=America/New_York:20270111T061500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3884,7 +3371,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-0615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T061500
 DTEND;TZID=America/New_York:20270111T063000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3897,7 +3384,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-0630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T063000
 DTEND;TZID=America/New_York:20270111T064500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3910,7 +3397,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-0645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T064500
 DTEND;TZID=America/New_York:20270111T070000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3923,7 +3410,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-0700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T070000
 DTEND;TZID=America/New_York:20270111T071500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3936,7 +3423,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-0715-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T071500
 DTEND;TZID=America/New_York:20270111T073000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3949,7 +3436,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-0730-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T073000
 DTEND;TZID=America/New_York:20270111T074500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3962,7 +3449,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-0745-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T074500
 DTEND;TZID=America/New_York:20270111T080000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3975,7 +3462,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-0800-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T080000
 DTEND;TZID=America/New_York:20270111T083000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -3988,7 +3475,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-0830-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T083000
 DTEND;TZID=America/New_York:20270111T090000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4001,7 +3488,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1045-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T104500
 DTEND;TZID=America/New_York:20270111T111500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4014,7 +3501,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1115-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T111500
 DTEND;TZID=America/New_York:20270111T121500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -4026,7 +3513,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1115-snp@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T111500
 DTEND;TZID=America/New_York:20270111T121500
 SUMMARY:Stick & Puck · Polar Ice Garner
@@ -4039,7 +3526,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1115-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T111500
 DTEND;TZID=America/New_York:20270111T114500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4052,7 +3539,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1145-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T114500
 DTEND;TZID=America/New_York:20270111T121500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4065,7 +3552,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1215-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T121500
 DTEND;TZID=America/New_York:20270111T124500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4078,7 +3565,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1230-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T123000
 DTEND;TZID=America/New_York:20270111T133000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -4090,7 +3577,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T123000
 DTEND;TZID=America/New_York:20270111T153000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -4103,7 +3590,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T123000
 DTEND;TZID=America/New_York:20270111T143000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -4116,7 +3603,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1245-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T124500
 DTEND;TZID=America/New_York:20270111T131500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4129,7 +3616,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1315-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T131500
 DTEND;TZID=America/New_York:20270111T134500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4142,7 +3629,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1345-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T134500
 DTEND;TZID=America/New_York:20270111T154500
 SUMMARY:Public Skate · Polar Ice Garner
@@ -4155,7 +3642,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1345-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T134500
 DTEND;TZID=America/New_York:20270111T141500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4168,7 +3655,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1400-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T140000
 DTEND;TZID=America/New_York:20270111T143000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4181,7 +3668,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1430-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T143000
 DTEND;TZID=America/New_York:20270111T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4194,7 +3681,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1500-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T150000
 DTEND;TZID=America/New_York:20270111T160000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -4207,7 +3694,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1500-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T150000
 DTEND;TZID=America/New_York:20270111T151500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4220,7 +3707,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1515-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T151500
 DTEND;TZID=America/New_York:20270111T153000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4233,7 +3720,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1530-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T153000
 DTEND;TZID=America/New_York:20270111T154500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4246,7 +3733,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1545-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T154500
 DTEND;TZID=America/New_York:20270111T164500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -4258,7 +3745,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1545-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T154500
 DTEND;TZID=America/New_York:20270111T160000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4271,7 +3758,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T160000
 DTEND;TZID=America/New_York:20270111T161500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4284,7 +3771,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1615-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T161500
 DTEND;TZID=America/New_York:20270111T171500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -4297,7 +3784,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T161500
 DTEND;TZID=America/New_York:20270111T163000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4310,7 +3797,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T163000
 DTEND;TZID=America/New_York:20270111T164500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4323,7 +3810,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270111-1645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270111T164500
 DTEND;TZID=America/New_York:20270111T170000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4336,7 +3823,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0600-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T060000
 DTEND;TZID=America/New_York:20270112T070000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -4348,7 +3835,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T060000
 DTEND;TZID=America/New_York:20270112T061500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4361,7 +3848,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T061500
 DTEND;TZID=America/New_York:20270112T063000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4374,7 +3861,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T063000
 DTEND;TZID=America/New_York:20270112T064500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4387,7 +3874,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T064500
 DTEND;TZID=America/New_York:20270112T070000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4400,7 +3887,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T070000
 DTEND;TZID=America/New_York:20270112T071500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4413,7 +3900,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0715-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T071500
 DTEND;TZID=America/New_York:20270112T073000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4426,7 +3913,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0730-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T073000
 DTEND;TZID=America/New_York:20270112T074500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4439,7 +3926,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0745-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T074500
 DTEND;TZID=America/New_York:20270112T080000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4452,7 +3939,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0800-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T080000
 DTEND;TZID=America/New_York:20270112T083000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4465,7 +3952,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0830-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T083000
 DTEND;TZID=America/New_York:20270112T090000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4478,7 +3965,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0900-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T090000
 DTEND;TZID=America/New_York:20270112T093000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4491,7 +3978,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-0930-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T093000
 DTEND;TZID=America/New_York:20270112T100000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4504,7 +3991,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1015-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T101500
 DTEND;TZID=America/New_York:20270112T104500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4517,7 +4004,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1045-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T104500
 DTEND;TZID=America/New_York:20270112T111500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4530,7 +4017,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1100-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T110000
 DTEND;TZID=America/New_York:20270112T120000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -4543,7 +4030,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1115-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T111500
 DTEND;TZID=America/New_York:20270112T121500
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -4555,7 +4042,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1115-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T111500
 DTEND;TZID=America/New_York:20270112T114500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4568,7 +4055,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1145-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T114500
 DTEND;TZID=America/New_York:20270112T121500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4581,7 +4068,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1215-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T121500
 DTEND;TZID=America/New_York:20270112T134500
 SUMMARY:Public Skate · Polar Ice Garner
@@ -4594,7 +4081,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1215-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T121500
 DTEND;TZID=America/New_York:20270112T124500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4607,7 +4094,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1230-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T123000
 DTEND;TZID=America/New_York:20270112T143000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -4620,7 +4107,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1230-pickup@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T123000
 DTEND;TZID=America/New_York:20270112T133000
 SUMMARY:Pickup Hockey · Polar Ice Garner
@@ -4632,7 +4119,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1245-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T124500
 DTEND;TZID=America/New_York:20270112T131500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4645,7 +4132,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1315-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T131500
 DTEND;TZID=America/New_York:20270112T134500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4658,7 +4145,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1345-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T134500
 DTEND;TZID=America/New_York:20270112T141500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4671,7 +4158,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1400-skate@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T140000
 DTEND;TZID=America/New_York:20270112T160000
 SUMMARY:Public Skate · Polar Ice Garner
@@ -4684,7 +4171,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1400-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T140000
 DTEND;TZID=America/New_York:20270112T143000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4697,7 +4184,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1415-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T141500
 DTEND;TZID=America/New_York:20270112T144500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4710,7 +4197,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1430-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T143000
 DTEND;TZID=America/New_York:20270112T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4723,7 +4210,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1445-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T144500
 DTEND;TZID=America/New_York:20270112T150000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4736,7 +4223,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1500-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T150000
 DTEND;TZID=America/New_York:20270112T151500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4749,7 +4236,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1515-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T151500
 DTEND;TZID=America/New_York:20270112T153000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4762,7 +4249,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1530-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T153000
 DTEND;TZID=America/New_York:20270112T154500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4775,7 +4262,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1545-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T154500
 DTEND;TZID=America/New_York:20270112T160000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4788,7 +4275,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1600-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T160000
 DTEND;TZID=America/New_York:20270112T161500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4801,7 +4288,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1615-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T161500
 DTEND;TZID=America/New_York:20270112T163000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4814,7 +4301,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1630-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T163000
 DTEND;TZID=America/New_York:20270112T164500
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4827,7 +4314,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1645-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T164500
 DTEND;TZID=America/New_York:20270112T170000
 SUMMARY:Freestyle · Polar Ice Garner
@@ -4840,12 +4327,414 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:polar-ice-garner-w442583960-20270112-1700-freestyle@rinkradar
-DTSTAMP:20261231T012018Z
+DTSTAMP:20261231T073311Z
 DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T171500
 SUMMARY:Freestyle · Polar Ice Garner
 LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
 DESCRIPTION:RAL Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-0600-pickup@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T060000
+DTEND;TZID=America/New_York:20270113T070000
+SUMMARY:Pickup Hockey · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:Peak Hockey Coaches Corner. Confirm with the rink before you g
+ o. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar 
+ Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar
+ /
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-0600-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T060000
+DTEND;TZID=America/New_York:20270113T061500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-0615-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T061500
+DTEND;TZID=America/New_York:20270113T063000
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-0630-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T063000
+DTEND;TZID=America/New_York:20270113T064500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-0645-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T064500
+DTEND;TZID=America/New_York:20270113T070000
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-0700-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T070000
+DTEND;TZID=America/New_York:20270113T071500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-0715-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T071500
+DTEND;TZID=America/New_York:20270113T073000
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-0730-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T073000
+DTEND;TZID=America/New_York:20270113T074500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-0745-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T074500
+DTEND;TZID=America/New_York:20270113T080000
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1045-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T104500
+DTEND;TZID=America/New_York:20270113T111500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Off Peak Freestyle Jan 2027. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/cale
+ ndar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-
+ Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1115-pickup@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T111500
+DTEND;TZID=America/New_York:20270113T121500
+SUMMARY:Pickup Hockey · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:RAL January- Off Peak S&P. Confirm with the rink before you go
+ . https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar F
+ ound on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1115-snp@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T111500
+DTEND;TZID=America/New_York:20270113T121500
+SUMMARY:Stick & Puck · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:CAR JAN - Off-Peak Stick & Puck. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/cale
+ ndar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-
+ Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1115-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T111500
+DTEND;TZID=America/New_York:20270113T114500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Off Peak Freestyle Jan 2027. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/cale
+ ndar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-
+ Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1145-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T114500
+DTEND;TZID=America/New_York:20270113T121500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Off Peak Freestyle Jan 2027. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/cale
+ ndar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-
+ Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1215-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T121500
+DTEND;TZID=America/New_York:20270113T124500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Off Peak Freestyle Jan 2027. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/cale
+ ndar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-
+ Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1230-skate@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T123000
+DTEND;TZID=America/New_York:20270113T143000
+SUMMARY:Public Skate · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:RAL January- Weekday Public Admission. Confirm with the rink b
+ efore you go. https://apps.daysmartrecreation.com/dash/x/#/online/polaric
+ e/calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io
+ /Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1230-skate@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T123000
+DTEND;TZID=America/New_York:20270113T160000
+SUMMARY:Public Skate · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WF January- Weekday Public Admission. Confirm with the rink be
+ fore you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice
+ /calendar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/
+ Rink-Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1245-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T124500
+DTEND;TZID=America/New_York:20270113T131500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Off Peak Freestyle Jan 2027. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/cale
+ ndar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-
+ Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1315-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T131500
+DTEND;TZID=America/New_York:20270113T134500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Off Peak Freestyle Jan 2027. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/cale
+ ndar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-
+ Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1345-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T134500
+DTEND;TZID=America/New_York:20270113T141500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Off Peak Freestyle Jan 2027. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/cale
+ ndar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-
+ Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1430-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T143000
+DTEND;TZID=America/New_York:20270113T150000
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:WCC Off Peak Freestyle Jan 2027. Confirm with the rink before 
+ you go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/cale
+ ndar Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-
+ Radar/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1445-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T144500
+DTEND;TZID=America/New_York:20270113T150000
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:CAR Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1500-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T150000
+DTEND;TZID=America/New_York:20270113T151500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:CAR Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1515-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T151500
+DTEND;TZID=America/New_York:20270113T153000
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:CAR Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1530-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T153000
+DTEND;TZID=America/New_York:20270113T154500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:CAR Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1545-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T154500
+DTEND;TZID=America/New_York:20270113T160000
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:CAR Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1600-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T160000
+DTEND;TZID=America/New_York:20270113T161500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:CAR Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1615-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T161500
+DTEND;TZID=America/New_York:20270113T163000
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:CAR Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1630-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T163000
+DTEND;TZID=America/New_York:20270113T164500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:CAR Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1645-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T164500
+DTEND;TZID=America/New_York:20270113T170000
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:CAR Peak Freestyle Jan 2027. Confirm with the rink before you 
+ go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+  Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
+ r/
+URL:https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-ice-garner-w442583960-20270113-1700-freestyle@rinkradar
+DTSTAMP:20261231T073311Z
+DTSTART;TZID=America/New_York:20270113T170000
+DTEND;TZID=America/New_York:20270113T171500
+SUMMARY:Freestyle · Polar Ice Garner
+LOCATION:Polar Ice Garner\, 103 New Rand Road\, Garner\, NC
+DESCRIPTION:CAR Peak Freestyle Jan 2027. Confirm with the rink before you 
  go. https://apps.daysmartrecreation.com/dash/x/#/online/polarice/calendar
   Found on Rink Radar: https://phillipswilliam006-cmyk.github.io/Rink-Rada
  r/
