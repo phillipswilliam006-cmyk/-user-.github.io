@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270101-0700-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270101T070000
 DTEND;TZID=America/Los_Angeles:20270101T080000
 SUMMARY:Freestyle · Ice in Paradise
@@ -21,7 +21,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270101-0800-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270101T080000
 DTEND;TZID=America/Los_Angeles:20270101T090000
 SUMMARY:Freestyle · Ice in Paradise
@@ -33,7 +33,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270102-0815-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270102T081500
 DTEND;TZID=America/Los_Angeles:20270102T091500
 SUMMARY:Freestyle · Ice in Paradise
@@ -44,20 +44,8 @@ DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
 URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
-UID:ice-in-paradise-w471363437-20270102-0815-snp@rinkradar
-DTSTAMP:20270101T131421Z
-DTSTART;TZID=America/Los_Angeles:20270102T081500
-DTEND;TZID=America/Los_Angeles:20270102T110000
-SUMMARY:Stick & Puck · Ice in Paradise
-LOCATION:Ice in Paradise\, 6985 Santa Felicia Drive\, Goleta\, CA
-DESCRIPTION:Stick N Puck. Confirm with the rink before you go. https://app
- s.daysmartrecreation.com/dash/x/#/online/paradise/calendar Found on Rink 
- Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
-END:VEVENT
-BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270102-0915-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270102T091500
 DTEND;TZID=America/Los_Angeles:20270102T101500
 SUMMARY:Freestyle · Ice in Paradise
@@ -69,7 +57,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270102-1015-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270102T101500
 DTEND;TZID=America/Los_Angeles:20270102T111500
 SUMMARY:Freestyle · Ice in Paradise
@@ -81,7 +69,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270102-1115-pickup@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270102T111500
 DTEND;TZID=America/Los_Angeles:20270102T124500
 SUMMARY:Pickup Hockey · Ice in Paradise
@@ -93,7 +81,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270102-1130-snp@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270102T113000
 DTEND;TZID=America/Los_Angeles:20270102T131500
 SUMMARY:Stick & Puck · Ice in Paradise
@@ -104,20 +92,8 @@ DESCRIPTION:Stick and Puck. Confirm with the rink before you go. https://a
 URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
-UID:ice-in-paradise-w471363437-20270102-1300-snp@rinkradar
-DTSTAMP:20270101T131421Z
-DTSTART;TZID=America/Los_Angeles:20270102T130000
-DTEND;TZID=America/Los_Angeles:20270102T170000
-SUMMARY:Stick & Puck · Ice in Paradise
-LOCATION:Ice in Paradise\, 6985 Santa Felicia Drive\, Goleta\, CA
-DESCRIPTION:Stick N Puck. Confirm with the rink before you go. https://app
- s.daysmartrecreation.com/dash/x/#/online/paradise/calendar Found on Rink 
- Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
-END:VEVENT
-BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270102-1645-pickup@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270102T164500
 DTEND;TZID=America/Los_Angeles:20270102T181500
 SUMMARY:Pickup Hockey · Ice in Paradise
@@ -128,20 +104,8 @@ DESCRIPTION:PRL Pick Up. Confirm with the rink before you go. https://apps
 URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
-UID:ice-in-paradise-w471363437-20270103-0815-snp@rinkradar
-DTSTAMP:20270101T131421Z
-DTSTART;TZID=America/Los_Angeles:20270103T081500
-DTEND;TZID=America/Los_Angeles:20270103T103000
-SUMMARY:Stick & Puck · Ice in Paradise
-LOCATION:Ice in Paradise\, 6985 Santa Felicia Drive\, Goleta\, CA
-DESCRIPTION:Stick N Puck. Confirm with the rink before you go. https://app
- s.daysmartrecreation.com/dash/x/#/online/paradise/calendar Found on Rink 
- Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
-END:VEVENT
-BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270103-0945-snp@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270103T094500
 DTEND;TZID=America/Los_Angeles:20270103T110000
 SUMMARY:Stick & Puck · Ice in Paradise
@@ -153,7 +117,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270103-1100-pickup@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270103T110000
 DTEND;TZID=America/Los_Angeles:20270103T123000
 SUMMARY:Pickup Hockey · Ice in Paradise
@@ -165,7 +129,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270103-1115-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270103T111500
 DTEND;TZID=America/Los_Angeles:20270103T121500
 SUMMARY:Freestyle · Ice in Paradise
@@ -177,7 +141,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270103-1215-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270103T121500
 DTEND;TZID=America/Los_Angeles:20270103T131500
 SUMMARY:Freestyle · Ice in Paradise
@@ -188,32 +152,8 @@ DESCRIPTION:Freestyle. Confirm with the rink before you go. https://apps.d
 URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
-UID:ice-in-paradise-w471363437-20270103-1500-pickup@rinkradar
-DTSTAMP:20270101T131421Z
-DTSTART;TZID=America/Los_Angeles:20270103T150000
-DTEND;TZID=America/Los_Angeles:20270103T163000
-SUMMARY:Pickup Hockey · Ice in Paradise
-LOCATION:Ice in Paradise\, 6985 Santa Felicia Drive\, Goleta\, CA
-DESCRIPTION:Varsity Pick Up. Confirm with the rink before you go. https://
- apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar Found on Ri
- nk Radar: https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:ice-in-paradise-w471363437-20270103-1700-pickup@rinkradar
-DTSTAMP:20270101T131421Z
-DTSTART;TZID=America/Los_Angeles:20270103T170000
-DTEND;TZID=America/Los_Angeles:20270103T184500
-SUMMARY:Pickup Hockey · Ice in Paradise
-LOCATION:Ice in Paradise\, 6985 Santa Felicia Drive\, Goleta\, CA
-DESCRIPTION:Pick Up. Confirm with the rink before you go. https://apps.day
- smartrecreation.com/dash/x/#/online/paradise/calendar Found on Rink Radar
- : https://phillipswilliam006-cmyk.github.io/Rink-Radar/
-URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
-END:VEVENT
-BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270104-0600-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270104T060000
 DTEND;TZID=America/Los_Angeles:20270104T070000
 SUMMARY:Freestyle · Ice in Paradise
@@ -225,7 +165,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270104-0700-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270104T070000
 DTEND;TZID=America/Los_Angeles:20270104T080000
 SUMMARY:Freestyle · Ice in Paradise
@@ -237,7 +177,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270104-0800-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270104T080000
 DTEND;TZID=America/Los_Angeles:20270104T090000
 SUMMARY:Freestyle · Ice in Paradise
@@ -249,7 +189,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270105-0600-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270105T060000
 DTEND;TZID=America/Los_Angeles:20270105T070000
 SUMMARY:Freestyle · Ice in Paradise
@@ -261,7 +201,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270105-0700-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270105T070000
 DTEND;TZID=America/Los_Angeles:20270105T080000
 SUMMARY:Freestyle · Ice in Paradise
@@ -273,7 +213,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270105-0800-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270105T080000
 DTEND;TZID=America/Los_Angeles:20270105T090000
 SUMMARY:Freestyle · Ice in Paradise
@@ -285,7 +225,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270105-1115-pickup@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270105T111500
 DTEND;TZID=America/Los_Angeles:20270105T131500
 SUMMARY:Pickup Hockey · Ice in Paradise
@@ -297,7 +237,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270105-1715-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270105T171500
 DTEND;TZID=America/Los_Angeles:20270105T174500
 SUMMARY:Public Skate · Ice in Paradise
@@ -309,7 +249,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270105-1800-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270105T180000
 DTEND;TZID=America/Los_Angeles:20270105T183000
 SUMMARY:Freestyle · Ice in Paradise
@@ -321,7 +261,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270107-0600-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270107T060000
 DTEND;TZID=America/Los_Angeles:20270107T070000
 SUMMARY:Freestyle · Ice in Paradise
@@ -333,7 +273,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270107-0700-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270107T070000
 DTEND;TZID=America/Los_Angeles:20270107T080000
 SUMMARY:Freestyle · Ice in Paradise
@@ -345,7 +285,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270107-0800-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270107T080000
 DTEND;TZID=America/Los_Angeles:20270107T090000
 SUMMARY:Freestyle · Ice in Paradise
@@ -357,7 +297,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270107-1715-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270107T171500
 DTEND;TZID=America/Los_Angeles:20270107T174500
 SUMMARY:Public Skate · Ice in Paradise
@@ -369,7 +309,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270107-2145-pickup@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270107T214500
 DTEND;TZID=America/Los_Angeles:20270107T231500
 SUMMARY:Pickup Hockey · Ice in Paradise
@@ -381,7 +321,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270108-0600-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270108T060000
 DTEND;TZID=America/Los_Angeles:20270108T070000
 SUMMARY:Freestyle · Ice in Paradise
@@ -393,7 +333,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270108-0700-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270108T070000
 DTEND;TZID=America/Los_Angeles:20270108T080000
 SUMMARY:Freestyle · Ice in Paradise
@@ -405,7 +345,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270108-0800-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270108T080000
 DTEND;TZID=America/Los_Angeles:20270108T090000
 SUMMARY:Freestyle · Ice in Paradise
@@ -417,7 +357,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270108-1115-snp@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270108T111500
 DTEND;TZID=America/Los_Angeles:20270108T131500
 SUMMARY:Stick & Puck · Ice in Paradise
@@ -429,7 +369,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270109-0915-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270109T091500
 DTEND;TZID=America/Los_Angeles:20270109T101500
 SUMMARY:Freestyle · Ice in Paradise
@@ -441,7 +381,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270109-1015-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270109T101500
 DTEND;TZID=America/Los_Angeles:20270109T111500
 SUMMARY:Freestyle · Ice in Paradise
@@ -453,7 +393,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270109-1130-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270109T113000
 DTEND;TZID=America/Los_Angeles:20270109T120000
 SUMMARY:Freestyle · Ice in Paradise
@@ -465,7 +405,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270109-1215-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270109T121500
 DTEND;TZID=America/Los_Angeles:20270109T124500
 SUMMARY:Public Skate · Ice in Paradise
@@ -477,7 +417,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270110-1325-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270110T132500
 DTEND;TZID=America/Los_Angeles:20270110T134500
 SUMMARY:Public Skate · Ice in Paradise
@@ -489,7 +429,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270111-0600-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270111T060000
 DTEND;TZID=America/Los_Angeles:20270111T070000
 SUMMARY:Freestyle · Ice in Paradise
@@ -501,7 +441,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270111-0700-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270111T070000
 DTEND;TZID=America/Los_Angeles:20270111T080000
 SUMMARY:Freestyle · Ice in Paradise
@@ -513,7 +453,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270111-0800-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270111T080000
 DTEND;TZID=America/Los_Angeles:20270111T090000
 SUMMARY:Freestyle · Ice in Paradise
@@ -525,7 +465,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270112-0600-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270112T060000
 DTEND;TZID=America/Los_Angeles:20270112T070000
 SUMMARY:Freestyle · Ice in Paradise
@@ -537,7 +477,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270112-0700-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270112T070000
 DTEND;TZID=America/Los_Angeles:20270112T080000
 SUMMARY:Freestyle · Ice in Paradise
@@ -549,7 +489,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270112-0800-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270112T080000
 DTEND;TZID=America/Los_Angeles:20270112T090000
 SUMMARY:Freestyle · Ice in Paradise
@@ -561,7 +501,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270112-1115-pickup@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270112T111500
 DTEND;TZID=America/Los_Angeles:20270112T131500
 SUMMARY:Pickup Hockey · Ice in Paradise
@@ -573,7 +513,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270112-1715-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270112T171500
 DTEND;TZID=America/Los_Angeles:20270112T174500
 SUMMARY:Public Skate · Ice in Paradise
@@ -585,7 +525,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270112-1800-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270112T180000
 DTEND;TZID=America/Los_Angeles:20270112T183000
 SUMMARY:Freestyle · Ice in Paradise
@@ -597,7 +537,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270114-0600-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270114T060000
 DTEND;TZID=America/Los_Angeles:20270114T070000
 SUMMARY:Freestyle · Ice in Paradise
@@ -609,7 +549,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270114-0700-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270114T070000
 DTEND;TZID=America/Los_Angeles:20270114T080000
 SUMMARY:Freestyle · Ice in Paradise
@@ -621,7 +561,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270114-0800-freestyle@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270114T080000
 DTEND;TZID=America/Los_Angeles:20270114T090000
 SUMMARY:Freestyle · Ice in Paradise
@@ -633,7 +573,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270114-1715-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270114T171500
 DTEND;TZID=America/Los_Angeles:20270114T174500
 SUMMARY:Public Skate · Ice in Paradise
@@ -645,7 +585,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/paradise/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ice-in-paradise-w471363437-20270114-2145-pickup@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/Los_Angeles:20270114T214500
 DTEND;TZID=America/Los_Angeles:20270114T231500
 SUMMARY:Pickup Hockey · Ice in Paradise

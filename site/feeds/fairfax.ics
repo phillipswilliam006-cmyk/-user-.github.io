@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:fairfax-20270101-1930-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270101T193000
 DTEND;TZID=America/New_York:20270101T223000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -22,7 +22,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270102-1930-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270102T193000
 DTEND;TZID=America/New_York:20270102T223000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -35,7 +35,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270104-1115-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270104T111500
 DTEND;TZID=America/New_York:20270104T131500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -48,7 +48,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270105-1115-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270105T111500
 DTEND;TZID=America/New_York:20270105T131500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -61,7 +61,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270105-1715-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270105T171500
 DTEND;TZID=America/New_York:20270105T183000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -74,7 +74,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270105-2030-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270105T203000
 DTEND;TZID=America/New_York:20270105T214500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -87,7 +87,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270106-1115-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270106T111500
 DTEND;TZID=America/New_York:20270106T131500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -100,7 +100,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270106-1715-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270106T171500
 DTEND;TZID=America/New_York:20270106T183000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -113,7 +113,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270106-2030-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270106T203000
 DTEND;TZID=America/New_York:20270106T214500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -126,7 +126,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270107-1115-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270107T111500
 DTEND;TZID=America/New_York:20270107T131500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -139,7 +139,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270107-1715-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270107T171500
 DTEND;TZID=America/New_York:20270107T183000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -152,7 +152,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270107-2030-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270107T203000
 DTEND;TZID=America/New_York:20270107T214500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -165,7 +165,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270108-1115-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270108T111500
 DTEND;TZID=America/New_York:20270108T131500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -178,7 +178,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270108-1715-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270108T171500
 DTEND;TZID=America/New_York:20270108T183000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -191,7 +191,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270108-2030-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270108T203000
 DTEND;TZID=America/New_York:20270108T223000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -204,7 +204,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270109-1200-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270109T120000
 DTEND;TZID=America/New_York:20270109T154500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -217,7 +217,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270109-2030-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270109T203000
 DTEND;TZID=America/New_York:20270109T223000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -230,7 +230,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270110-1200-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270110T120000
 DTEND;TZID=America/New_York:20270110T154500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -243,7 +243,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270111-1115-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270111T111500
 DTEND;TZID=America/New_York:20270111T131500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -256,7 +256,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270112-1115-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270112T111500
 DTEND;TZID=America/New_York:20270112T131500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -269,7 +269,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270112-1715-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270112T171500
 DTEND;TZID=America/New_York:20270112T183000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -282,7 +282,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270112-2030-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270112T203000
 DTEND;TZID=America/New_York:20270112T214500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -295,7 +295,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270113-1115-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270113T111500
 DTEND;TZID=America/New_York:20270113T131500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -308,7 +308,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270113-1715-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270113T171500
 DTEND;TZID=America/New_York:20270113T183000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -321,7 +321,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270113-2030-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270113T203000
 DTEND;TZID=America/New_York:20270113T214500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -334,7 +334,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270114-1115-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270114T111500
 DTEND;TZID=America/New_York:20270114T131500
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -347,7 +347,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270114-1715-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270114T171500
 DTEND;TZID=America/New_York:20270114T183000
 SUMMARY:Public Skate · Fairfax Ice Arena
@@ -360,7 +360,7 @@ URL:https://www.fairfaxicearena.com/public-skate-hours.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fairfax-20270114-2030-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270114T203000
 DTEND;TZID=America/New_York:20270114T214500
 SUMMARY:Public Skate · Fairfax Ice Arena

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:tennity-20270103-1200-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270103T120000
 DTEND;TZID=America/New_York:20270103T170000
 SUMMARY:Public Skate · Tennity Ice Skating Pavilion (Syracuse University)
@@ -25,7 +25,7 @@ URL:https://experience.syracuse.edu/bewell/tennity-ice-skating-pavilion/
 END:VEVENT
 BEGIN:VEVENT
 UID:tennity-20270104-1200-skate@rinkradar
-DTSTAMP:20270101T131421Z
+DTSTAMP:20270101T190447Z
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T180000
 SUMMARY:Public Skate · Tennity Ice Skating Pavilion (Syracuse University)
