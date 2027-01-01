@@ -8,22 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:herbert-wells-20261231-1200-skate@rinkradar
-DTSTAMP:20270101T012923Z
-DTSTART;TZID=America/New_York:20261231T120000
-DTEND;TZID=America/New_York:20261231T140000
-SUMMARY:Public Skate · Herbert Wells Ice Rink
-LOCATION:Herbert Wells Ice Rink\, 5211 Paint Branch Pkwy\, College Park\, 
- MD
-DESCRIPTION:Public Skating · Adult (18-59) $7 resident / $9 non-resident\;
-  Child $6 / $8\; . Confirm with the rink before you go. https://www.pgpar
- ks.com/?p=1625 Found on Rink Radar: https://phillipswilliam006-cmyk.githu
- b.io/Rink-Radar/
-URL:https://www.pgparks.com/?p=1625
-END:VEVENT
-BEGIN:VEVENT
 UID:herbert-wells-20270102-1400-skate@rinkradar
-DTSTAMP:20270101T012923Z
+DTSTAMP:20270101T073410Z
 DTSTART;TZID=America/New_York:20270102T140000
 DTEND;TZID=America/New_York:20270102T160000
 SUMMARY:Public Skate · Herbert Wells Ice Rink
@@ -37,7 +23,7 @@ URL:https://www.pgparks.com/?p=1625
 END:VEVENT
 BEGIN:VEVENT
 UID:herbert-wells-20270103-1430-skate@rinkradar
-DTSTAMP:20270101T012923Z
+DTSTAMP:20270101T073410Z
 DTSTART;TZID=America/New_York:20270103T143000
 DTEND;TZID=America/New_York:20270103T163000
 SUMMARY:Public Skate · Herbert Wells Ice Rink
@@ -51,7 +37,7 @@ URL:https://www.pgparks.com/?p=1625
 END:VEVENT
 BEGIN:VEVENT
 UID:herbert-wells-20270106-1200-skate@rinkradar
-DTSTAMP:20270101T012923Z
+DTSTAMP:20270101T073410Z
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T140000
 SUMMARY:Public Skate · Herbert Wells Ice Rink
@@ -65,7 +51,7 @@ URL:https://www.pgparks.com/?p=1625
 END:VEVENT
 BEGIN:VEVENT
 UID:herbert-wells-20270108-1500-skate@rinkradar
-DTSTAMP:20270101T012923Z
+DTSTAMP:20270101T073410Z
 DTSTART;TZID=America/New_York:20270108T150000
 DTEND;TZID=America/New_York:20270108T170000
 SUMMARY:Public Skate · Herbert Wells Ice Rink
@@ -79,7 +65,7 @@ URL:https://www.pgparks.com/?p=1625
 END:VEVENT
 BEGIN:VEVENT
 UID:herbert-wells-20270108-2130-skate@rinkradar
-DTSTAMP:20270101T012923Z
+DTSTAMP:20270101T073410Z
 DTSTART;TZID=America/New_York:20270108T213000
 DTEND;TZID=America/New_York:20270108T233000
 SUMMARY:Public Skate · Herbert Wells Ice Rink
@@ -93,7 +79,7 @@ URL:https://www.pgparks.com/?p=1625
 END:VEVENT
 BEGIN:VEVENT
 UID:herbert-wells-20270109-1400-skate@rinkradar
-DTSTAMP:20270101T012923Z
+DTSTAMP:20270101T073410Z
 DTSTART;TZID=America/New_York:20270109T140000
 DTEND;TZID=America/New_York:20270109T160000
 SUMMARY:Public Skate · Herbert Wells Ice Rink
@@ -107,7 +93,7 @@ URL:https://www.pgparks.com/?p=1625
 END:VEVENT
 BEGIN:VEVENT
 UID:herbert-wells-20270110-1430-skate@rinkradar
-DTSTAMP:20270101T012923Z
+DTSTAMP:20270101T073410Z
 DTSTART;TZID=America/New_York:20270110T143000
 DTEND;TZID=America/New_York:20270110T163000
 SUMMARY:Public Skate · Herbert Wells Ice Rink
