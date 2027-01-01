@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270101-1610-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270101T161000
 DTEND;TZID=America/New_York:20270101T173000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -23,7 +23,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270101-1740-snp@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270101T174000
 DTEND;TZID=America/New_York:20270101T185000
 SUMMARY:Stick & Puck · City Ice Pavilion
@@ -37,7 +37,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270101-1900-pickup@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T202000
 SUMMARY:Pickup Hockey · City Ice Pavilion
@@ -51,7 +51,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270102-0730-snp@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270102T073000
 DTEND;TZID=America/New_York:20270102T085000
 SUMMARY:Stick & Puck · City Ice Pavilion
@@ -65,7 +65,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270102-0900-pickup@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T102000
 SUMMARY:Pickup Hockey · City Ice Pavilion
@@ -79,7 +79,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270102-1030-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270102T103000
 DTEND;TZID=America/New_York:20270102T115000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -93,7 +93,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270102-1610-snp@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270102T161000
 DTEND;TZID=America/New_York:20270102T173000
 SUMMARY:Stick & Puck · City Ice Pavilion
@@ -107,7 +107,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270102-1740-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270102T174000
 DTEND;TZID=America/New_York:20270102T190000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -121,7 +121,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270102-1910-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270102T191000
 DTEND;TZID=America/New_York:20270102T203000
 SUMMARY:Public Skate · City Ice Pavilion
@@ -135,7 +135,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270103-0540-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270103T054000
 DTEND;TZID=America/New_York:20270103T064000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -149,7 +149,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270103-0930-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270103T093000
 DTEND;TZID=America/New_York:20270103T103000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -163,7 +163,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270103-1040-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270103T104000
 DTEND;TZID=America/New_York:20270103T114000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -177,7 +177,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270104-0500-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270104T050000
 DTEND;TZID=America/New_York:20270104T055000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -191,7 +191,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270104-0710-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270104T071000
 DTEND;TZID=America/New_York:20270104T081000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -205,7 +205,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270104-0820-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270104T082000
 DTEND;TZID=America/New_York:20270104T092000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -219,7 +219,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270104-0930-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270104T093000
 DTEND;TZID=America/New_York:20270104T103000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -233,7 +233,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270104-1040-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270104T104000
 DTEND;TZID=America/New_York:20270104T115000
 SUMMARY:Public Skate · City Ice Pavilion
@@ -247,7 +247,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270104-1540-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270104T154000
 DTEND;TZID=America/New_York:20270104T170000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -261,7 +261,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270105-0500-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270105T050000
 DTEND;TZID=America/New_York:20270105T055000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -275,7 +275,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270105-0710-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270105T071000
 DTEND;TZID=America/New_York:20270105T081000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -289,7 +289,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270105-0820-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270105T082000
 DTEND;TZID=America/New_York:20270105T092000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -303,7 +303,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270105-0930-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270105T093000
 DTEND;TZID=America/New_York:20270105T103000
 SUMMARY:Public Skate · City Ice Pavilion
@@ -317,7 +317,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270105-1040-snp@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270105T104000
 DTEND;TZID=America/New_York:20270105T115000
 SUMMARY:Stick & Puck · City Ice Pavilion
@@ -331,7 +331,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270105-1200-pickup@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T132000
 SUMMARY:Pickup Hockey · City Ice Pavilion
@@ -345,7 +345,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270106-0500-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270106T050000
 DTEND;TZID=America/New_York:20270106T055000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -359,7 +359,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270106-0600-snp@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270106T060000
 DTEND;TZID=America/New_York:20270106T072000
 SUMMARY:Stick & Puck · City Ice Pavilion
@@ -373,7 +373,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270106-0730-snp@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270106T073000
 DTEND;TZID=America/New_York:20270106T085000
 SUMMARY:Stick & Puck · City Ice Pavilion
@@ -387,7 +387,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270106-0900-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270106T090000
 DTEND;TZID=America/New_York:20270106T100000
 SUMMARY:Public Skate · City Ice Pavilion
@@ -401,7 +401,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270106-1010-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270106T101000
 DTEND;TZID=America/New_York:20270106T111000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -415,7 +415,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270106-1120-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270106T112000
 DTEND;TZID=America/New_York:20270106T124000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -429,7 +429,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270107-0500-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270107T050000
 DTEND;TZID=America/New_York:20270107T055000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -443,7 +443,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270107-0710-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270107T071000
 DTEND;TZID=America/New_York:20270107T081000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -457,7 +457,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270107-0820-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270107T082000
 DTEND;TZID=America/New_York:20270107T092000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -471,7 +471,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270107-0930-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270107T093000
 DTEND;TZID=America/New_York:20270107T103000
 SUMMARY:Public Skate · City Ice Pavilion
@@ -485,7 +485,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270107-1040-snp@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270107T104000
 DTEND;TZID=America/New_York:20270107T115000
 SUMMARY:Stick & Puck · City Ice Pavilion
@@ -499,7 +499,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270107-1200-pickup@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270107T120000
 DTEND;TZID=America/New_York:20270107T132000
 SUMMARY:Pickup Hockey · City Ice Pavilion
@@ -513,7 +513,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270108-0500-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270108T050000
 DTEND;TZID=America/New_York:20270108T055000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -527,7 +527,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270108-0710-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270108T071000
 DTEND;TZID=America/New_York:20270108T081000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -541,7 +541,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270108-0820-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270108T082000
 DTEND;TZID=America/New_York:20270108T092000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -555,7 +555,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270108-0930-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270108T093000
 DTEND;TZID=America/New_York:20270108T103000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -569,7 +569,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270108-1040-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270108T104000
 DTEND;TZID=America/New_York:20270108T115000
 SUMMARY:Public Skate · City Ice Pavilion
@@ -583,7 +583,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270108-1200-pickup@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270108T120000
 DTEND;TZID=America/New_York:20270108T132000
 SUMMARY:Pickup Hockey · City Ice Pavilion
@@ -597,7 +597,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270108-1430-snp@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270108T143000
 DTEND;TZID=America/New_York:20270108T155000
 SUMMARY:Stick & Puck · City Ice Pavilion
@@ -611,7 +611,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270110-0540-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270110T054000
 DTEND;TZID=America/New_York:20270110T064000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -625,7 +625,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270110-0930-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270110T093000
 DTEND;TZID=America/New_York:20270110T102000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -639,7 +639,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270110-1030-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270110T103000
 DTEND;TZID=America/New_York:20270110T112000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -653,7 +653,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270111-0500-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270111T050000
 DTEND;TZID=America/New_York:20270111T055000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -667,7 +667,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270111-0600-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270111T060000
 DTEND;TZID=America/New_York:20270111T070000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -681,7 +681,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270111-0710-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270111T071000
 DTEND;TZID=America/New_York:20270111T081000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -695,7 +695,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270111-0820-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270111T082000
 DTEND;TZID=America/New_York:20270111T092000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -709,7 +709,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270111-0930-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270111T093000
 DTEND;TZID=America/New_York:20270111T103000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -723,7 +723,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270111-1040-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270111T104000
 DTEND;TZID=America/New_York:20270111T115000
 SUMMARY:Public Skate · City Ice Pavilion
@@ -737,7 +737,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270112-0500-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270112T050000
 DTEND;TZID=America/New_York:20270112T055000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -751,7 +751,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270112-0710-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270112T071000
 DTEND;TZID=America/New_York:20270112T081000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -765,7 +765,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270112-0820-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270112T082000
 DTEND;TZID=America/New_York:20270112T092000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -779,7 +779,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270112-0930-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270112T093000
 DTEND;TZID=America/New_York:20270112T103000
 SUMMARY:Public Skate · City Ice Pavilion
@@ -793,7 +793,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270112-1040-snp@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270112T104000
 DTEND;TZID=America/New_York:20270112T115000
 SUMMARY:Stick & Puck · City Ice Pavilion
@@ -807,7 +807,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270112-1200-pickup@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270112T120000
 DTEND;TZID=America/New_York:20270112T132000
 SUMMARY:Pickup Hockey · City Ice Pavilion
@@ -821,7 +821,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270113-0500-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270113T050000
 DTEND;TZID=America/New_York:20270113T055000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -835,7 +835,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270113-0600-snp@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270113T060000
 DTEND;TZID=America/New_York:20270113T072000
 SUMMARY:Stick & Puck · City Ice Pavilion
@@ -849,7 +849,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270113-0730-snp@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270113T073000
 DTEND;TZID=America/New_York:20270113T085000
 SUMMARY:Stick & Puck · City Ice Pavilion
@@ -863,7 +863,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270113-0900-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270113T090000
 DTEND;TZID=America/New_York:20270113T100000
 SUMMARY:Public Skate · City Ice Pavilion
@@ -877,7 +877,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270113-1010-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270113T101000
 DTEND;TZID=America/New_York:20270113T111000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -891,7 +891,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270113-1120-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270113T112000
 DTEND;TZID=America/New_York:20270113T124000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -905,7 +905,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270114-0500-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270114T050000
 DTEND;TZID=America/New_York:20270114T055000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -919,7 +919,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270114-0710-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270114T071000
 DTEND;TZID=America/New_York:20270114T081000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -933,7 +933,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270114-0820-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270114T082000
 DTEND;TZID=America/New_York:20270114T092000
 SUMMARY:Freestyle · City Ice Pavilion
@@ -947,7 +947,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270114-0930-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270114T093000
 DTEND;TZID=America/New_York:20270114T103000
 SUMMARY:Public Skate · City Ice Pavilion
@@ -961,7 +961,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270114-1040-snp@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270114T104000
 DTEND;TZID=America/New_York:20270114T115000
 SUMMARY:Stick & Puck · City Ice Pavilion
@@ -975,7 +975,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/icepavilion/calend
 END:VEVENT
 BEGIN:VEVENT
 UID:city-ice-pavilion-w265159325-20270114-1200-pickup@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270114T120000
 DTEND;TZID=America/New_York:20270114T132000
 SUMMARY:Pickup Hockey · City Ice Pavilion

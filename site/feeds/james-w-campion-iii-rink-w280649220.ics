@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270101-1340-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270101T134000
 DTEND;TZID=America/New_York:20270101T151000
 SUMMARY:Public Skate · James W. Campion III Rink
@@ -22,7 +22,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/hanover/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270102-2000-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T213000
 SUMMARY:Public Skate · James W. Campion III Rink
@@ -35,7 +35,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/hanover/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270104-1200-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T133000
 SUMMARY:Public Skate · James W. Campion III Rink
@@ -48,7 +48,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/hanover/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270105-1340-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270105T134000
 DTEND;TZID=America/New_York:20270105T152000
 SUMMARY:Freestyle · James W. Campion III Rink
@@ -61,7 +61,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/hanover/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270106-1100-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270106T110000
 DTEND;TZID=America/New_York:20270106T123000
 SUMMARY:Public Skate · James W. Campion III Rink
@@ -74,7 +74,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/hanover/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270107-1200-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270107T120000
 DTEND;TZID=America/New_York:20270107T133000
 SUMMARY:Public Skate · James W. Campion III Rink
@@ -87,7 +87,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/hanover/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270107-1340-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270107T134000
 DTEND;TZID=America/New_York:20270107T152000
 SUMMARY:Freestyle · James W. Campion III Rink
@@ -100,7 +100,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/hanover/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270108-1340-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270108T134000
 DTEND;TZID=America/New_York:20270108T151000
 SUMMARY:Public Skate · James W. Campion III Rink
@@ -113,7 +113,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/hanover/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270111-1200-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270111T120000
 DTEND;TZID=America/New_York:20270111T133000
 SUMMARY:Public Skate · James W. Campion III Rink
@@ -126,7 +126,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/hanover/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270112-1340-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270112T134000
 DTEND;TZID=America/New_York:20270112T152000
 SUMMARY:Freestyle · James W. Campion III Rink
@@ -139,7 +139,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/hanover/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270113-1100-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270113T110000
 DTEND;TZID=America/New_York:20270113T123000
 SUMMARY:Public Skate · James W. Campion III Rink
@@ -152,7 +152,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/hanover/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270114-1200-skate@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270114T120000
 DTEND;TZID=America/New_York:20270114T133000
 SUMMARY:Public Skate · James W. Campion III Rink
@@ -165,7 +165,7 @@ URL:https://apps.daysmartrecreation.com/dash/x/#/online/hanover/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:james-w-campion-iii-rink-w280649220-20270114-1340-freestyle@rinkradar
-DTSTAMP:20270101T073410Z
+DTSTAMP:20270101T131421Z
 DTSTART;TZID=America/New_York:20270114T134000
 DTEND;TZID=America/New_York:20270114T152000
 SUMMARY:Freestyle · James W. Campion III Rink
