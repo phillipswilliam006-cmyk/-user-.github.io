@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:rockville-20270102-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270102T120000
 DTEND;TZID=America/New_York:20270102T140000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -23,7 +23,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20270102-1920-snp@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270102T192000
 DTEND;TZID=America/New_York:20270102T212000
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -37,7 +37,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20270103-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270103T120000
 DTEND;TZID=America/New_York:20270103T140000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -51,7 +51,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20270104-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T140000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -65,7 +65,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20270104-1200-snp@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T140000
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -79,7 +79,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20270108-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270108T120000
 DTEND;TZID=America/New_York:20270108T140000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -93,7 +93,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20270108-1200-snp@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270108T120000
 DTEND;TZID=America/New_York:20270108T140000
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -107,7 +107,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20270109-1140-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270109T114000
 DTEND;TZID=America/New_York:20270109T133000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -121,7 +121,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20270111-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270111T120000
 DTEND;TZID=America/New_York:20270111T140000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -135,7 +135,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20270111-1200-snp@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270111T120000
 DTEND;TZID=America/New_York:20270111T140000
 SUMMARY:Stick & Puck · Rockville Ice Arena
@@ -149,7 +149,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20270115-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270115T120000
 DTEND;TZID=America/New_York:20270115T140000
 SUMMARY:Public Skate · Rockville Ice Arena
@@ -163,7 +163,7 @@ URL:https://www.rockvilleicearena.com/page/show/2944804-public-and-stick-t
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-20270115-1200-snp@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270115T120000
 DTEND;TZID=America/New_York:20270115T140000
 SUMMARY:Stick & Puck · Rockville Ice Arena

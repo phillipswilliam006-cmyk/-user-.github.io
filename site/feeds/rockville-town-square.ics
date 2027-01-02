@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:rockville-town-square-20270102-1000-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270102T100000
 DTEND;TZID=America/New_York:20270102T230000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -22,7 +22,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270103-1000-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -35,7 +35,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270104-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270104T120000
 DTEND;TZID=America/New_York:20270104T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -48,7 +48,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270105-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270105T120000
 DTEND;TZID=America/New_York:20270105T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -61,7 +61,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270106-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270106T120000
 DTEND;TZID=America/New_York:20270106T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -74,7 +74,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270107-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270107T120000
 DTEND;TZID=America/New_York:20270107T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -87,7 +87,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270108-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270108T120000
 DTEND;TZID=America/New_York:20270108T230000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -100,7 +100,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270109-1000-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270109T100000
 DTEND;TZID=America/New_York:20270109T230000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -113,7 +113,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270110-1000-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270110T100000
 DTEND;TZID=America/New_York:20270110T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -126,7 +126,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270111-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270111T120000
 DTEND;TZID=America/New_York:20270111T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -139,7 +139,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270112-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270112T120000
 DTEND;TZID=America/New_York:20270112T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -152,7 +152,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270113-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270113T120000
 DTEND;TZID=America/New_York:20270113T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -165,7 +165,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270114-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270114T120000
 DTEND;TZID=America/New_York:20270114T220000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink
@@ -178,7 +178,7 @@ URL:https://www.rockvilleiceskating.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:rockville-town-square-20270115-1200-skate@rinkradar
-DTSTAMP:20270102T071657Z
+DTSTAMP:20270102T130506Z
 DTSTART;TZID=America/New_York:20270115T120000
 DTEND;TZID=America/New_York:20270115T230000
 SUMMARY:Public Skate · Rockville Town Square Ice Rink

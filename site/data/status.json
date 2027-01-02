@@ -1,27 +1,27 @@
 {
- "generatedAt": "2027-01-02T07:12:00.978Z",
+ "generatedAt": "2027-01-02T13:00:14.933Z",
  "rinks": {
   "skatequest": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 239,
    "fetched": 651
   },
   "capitals": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 233,
    "fetched": 889
   },
   "ashburn": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 264,
    "fetched": 912
   },
@@ -130,202 +130,202 @@
   },
   "haymarket-iceplex-w225078630": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 40,
    "fetched": 193
   },
   "aerodrome-ice-skating-complex-w568431861": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 154,
    "fetched": 385
   },
   "breakaway-ice-center-w212475810": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 0,
    "fetched": 693
   },
   "bremerton-ice-center-r5321281": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
-   "count": 38,
-   "fetched": 168
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
+   "count": 35,
+   "fetched": 195
   },
   "city-ice-pavilion-w265159325": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 74,
    "fetched": 327
   },
   "flyers-training-center-w385459976": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 54,
    "fetched": 569
   },
   "ford-ice-center-bellevue-n7832954151": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 248,
    "fetched": 1256
   },
   "ford-ice-center-w513189581": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 248,
    "fetched": 1256
   },
   "gallo-ice-arena-w212140875": {
    "adapter": "ics",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 0,
    "fetched": 1298
   },
   "ice-in-paradise-w471363437": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
-   "count": 49,
-   "fetched": 267
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
+   "count": 51,
+   "fetched": 277
   },
   "james-mcvann-louis-okeefe-memorial-skating-rink-w215000123": {
    "adapter": "ics",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 28,
    "fetched": 2959
   },
   "james-w-campion-iii-rink-w280649220": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 12,
    "fetched": 149
   },
   "junge-pavilion-w468824371": {
    "adapter": "ics",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 17,
    "fetched": 985
   },
   "la-kings-ice-n9121210556": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 41,
-   "fetched": 82
+   "fetched": 81
   },
   "norfolk-ice-arena-w214826017": {
    "adapter": "ics",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 9,
    "fetched": 3462
   },
   "oakland-ice-center-w36978310": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
-   "count": 395,
-   "fetched": 1839
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
+   "count": 397,
+   "fetched": 1884
   },
   "peter-w-foote-vietnam-veterans-memorial-skating-rink-w224704776": {
    "adapter": "ics",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 0,
    "fetched": 1693
   },
   "polar-ice-garner-w442583960": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 394,
-   "fetched": 3654
+   "fetched": 3720
   },
   "sherwood-ice-arena-w356300476": {
    "adapter": "ics",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 0,
    "fetched": 107
   },
   "skatium-w78288344": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 49,
    "fetched": 318
   },
   "sky-rink-n3914890882": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
    "count": 0,
    "fetched": 3253
   },
   "sno-king-ice-arena-n4470299294": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
-   "count": 527,
-   "fetched": 2239
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
+   "count": 557,
+   "fetched": 2351
   },
   "sno-king-ice-arena-n5463399611": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
-   "count": 527,
-   "fetched": 2239
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
+   "count": 557,
+   "fetched": 2351
   },
   "sno-king-ice-arena-w1066628551": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
-   "count": 527,
-   "fetched": 2239
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
+   "count": 557,
+   "fetched": 2351
   },
   "the-rinks-lakewood-ice-w295958152": {
    "adapter": "daysmart",
-   "lastAttempt": "2027-01-02T07:12:00.978Z",
+   "lastAttempt": "2027-01-02T13:00:14.933Z",
    "state": "ok",
-   "lastSuccess": "2027-01-02T07:12:00.978Z",
-   "count": 905,
+   "lastSuccess": "2027-01-02T13:00:14.933Z",
+   "count": 900,
    "fetched": 4000
   },
   "tennity": {
